@@ -1,7 +1,61 @@
 {
- "asOf": "2026-11-29T10:08+07:00",
- "asOfLabel": "29 Nov 2026, 10:08 BKK",
+ "asOf": "2026-11-30T10:37+07:00",
+ "asOfLabel": "30 Nov 2026, 10:37 BKK",
  "changes": [
+  {
+   "d": "30 Nov",
+   "href": "bitcoin.html#tally",
+   "key": "btc.vote.exflow",
+   "sec": "bitcoin",
+   "t": "2026-11-30T10:37+07:00",
+   "text": "Exchange net flow, 30 days, share of supply flipped from bull to neutral.",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Nov",
+   "href": "#calendar",
+   "key": "cal.opec:2026-11-29",
+   "sec": "calendar",
+   "t": "2026-11-30T10:37+07:00",
+   "text": "Coming Sun 29 Nov, 05:15 ET: OPEC+ meeting.",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Nov",
+   "href": "#calendar",
+   "key": "cal.china_pmi:2026-11-29",
+   "sec": "calendar",
+   "t": "2026-11-30T10:37+07:00",
+   "text": "Coming Sun 29 Nov, 20:30 ET: China official PMIs (consensus manufacturing 49.4; non-manufacturing 49.6).",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Nov",
+   "href": "#calendar",
+   "key": "cal.china_pmi_private:2026-11-30",
+   "sec": "calendar",
+   "t": "2026-11-30T10:37+07:00",
+   "text": "Coming Mon 30 Nov, 20:45 ET: China RatingDog manufacturing PMI (formerly Caixin) (consensus manufacturing 51.5).",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Nov",
+   "href": "#calendar",
+   "key": "cal.ez_cpi:2026-12-01",
+   "sec": "calendar",
+   "t": "2026-11-30T10:37+07:00",
+   "text": "Coming Tue 1 Dec, 05:00 ET: Euro area CPI flash (consensus headline y/y 3.8%; core y/y 2.6%).",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Nov",
+   "href": "#calendar",
+   "key": "cal.payrolls:2026-12-04",
+   "sec": "calendar",
+   "t": "2026-11-30T10:37+07:00",
+   "text": "Coming Fri 4 Dec, 08:30 ET: Nonfarm payrolls (consensus payrolls 92k; unemployment 4.1%; wages m/m 0.3%).",
+   "tier": "note"
+  },
   {
    "d": "29 Nov",
    "href": "#calendar",
@@ -3358,60 +3412,6 @@
    "t": "2026-09-02T07:23+07:00",
    "text": "US small caps read changed: Aligned up to Conditions ahead, up (conditions +0.9, price +0.4).",
    "tier": "must"
-  },
-  {
-   "d": "1 Sep",
-   "href": "#rotation",
-   "key": "near.xlu",
-   "sec": "rotation",
-   "t": "2026-09-01T08:20+07:00",
-   "text": "Near a flip: Utilities sits at 0.5 of 5; Macro would move it to Watch.",
-   "tier": "fyi"
-  },
-  {
-   "d": "1 Sep",
-   "href": "#regime",
-   "key": "flag.breadth",
-   "sec": "regime",
-   "t": "2026-09-01T08:20+07:00",
-   "text": "Breadth flag changed: broadening to mixed.",
-   "tier": "note"
-  },
-  {
-   "d": "31 Aug",
-   "href": "#ranking",
-   "key": "nearrank.gold_miners",
-   "sec": "regime",
-   "t": "2026-08-31T18:27+07:00",
-   "text": "Near a flip: Gold miners price score +0.4 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "31 Aug",
-   "href": "#calendar",
-   "key": "cal.jolts:2026-09-01",
-   "sec": "calendar",
-   "t": "2026-08-31T18:27+07:00",
-   "text": "Coming Tue 1 Sep, 10:00 ET: JOLTS job openings (consensus openings 7.33M); options price a 0.5% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "31 Aug",
-   "href": "#markets",
-   "key": "sector.xlk",
-   "sec": "markets",
-   "t": "2026-08-31T18:27+07:00",
-   "text": "Technology moved from Weakening to Leading on the rotation map (relative strength 109.5, momentum 100.4).",
-   "tier": "note"
-  },
-  {
-   "d": "31 Aug",
-   "href": "#ranking",
-   "key": "rank.gold_miners",
-   "sec": "regime",
-   "t": "2026-08-31T18:27+07:00",
-   "text": "Gold miners read changed: Price ahead, up to Neutral (conditions +0.0, price +0.4).",
-   "tier": "note"
   }
  ]
 }

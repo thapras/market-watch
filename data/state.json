@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29T10:08+07:00",
+ "asOf": "2026-11-30T10:37+07:00",
  "date": "2026-11-27",
  "detector": {
   "btc": {
@@ -644,6 +644,10 @@
    "2026-11-29": [
     57.72,
     2063.2
+   ],
+   "2026-11-30": [
+    58.69,
+    2063.0
    ]
   },
   "fomc": {
@@ -5370,7 +5374,7 @@
     ],
     "silver": [
      0.4,
-     -1.4
+     -1.6
     ],
     "thailand": [
      -0.2,
@@ -5378,7 +5382,7 @@
     ],
     "us_hy": [
      0.3,
-     -1.0
+     -0.8
     ],
     "us_large": [
      -0.2,
@@ -5419,6 +5423,10 @@
      "ref": "2026-10-01",
      "scale": "prior",
      "z": 1.0
+    },
+    "2026-12-04": {
+     "f": 0.3,
+     "p": 0.4
     }
    },
    "core_cpi_mm": {
@@ -5551,6 +5559,10 @@
      "ref": "2026-09-01",
      "scale": "prior",
      "z": 1.23
+    },
+    "2026-12-01": {
+     "f": 7.49,
+     "p": 7.52
     }
    },
    "nfp": {
@@ -5577,6 +5589,10 @@
      "ref": "2026-10-01",
      "scale": "prior",
      "z": 1.33
+    },
+    "2026-12-04": {
+     "f": 92.0,
+     "p": 165.0
     }
    },
    "retail_mm": {
@@ -5629,6 +5645,10 @@
      "ref": "2026-10-01",
      "scale": "prior",
      "z": -1.0
+    },
+    "2026-12-04": {
+     "f": 4.1,
+     "p": 4.1
     }
    }
   },
@@ -5711,7 +5731,7 @@
   "silver": {
    "cond": 0.4,
    "name": "Silver and silver miners",
-   "price": -1.4,
+   "price": -1.6,
    "read": "Price ahead, down"
   },
   "thailand": {
@@ -5723,7 +5743,7 @@
   "us_hy": {
    "cond": 0.3,
    "name": "US high yield credit",
-   "price": -1.0,
+   "price": -0.8,
    "read": "Price ahead, down"
   },
   "us_large": {
@@ -5868,17 +5888,24 @@
   }
  },
  "v4": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "surprises": [],
-  "tier1_soon": [],
+  "tier1_soon": [
+   "payrolls:2026-12-04"
+  ],
   "tier2_soon": [
-   "blackout:2026-11-28",
+   "opec:2026-11-29",
+   "china_pmi:2026-11-29",
+   "china_pmi_private:2026-11-30",
+   "ez_cpi:2026-12-01",
    "ism_mfg:2026-12-01",
+   "jolts:2026-12-01",
+   "eia:2026-12-02",
    "ism_svc:2026-12-03"
   ]
  },
  "v5": {
-  "asof": "2026-11-28",
+  "asof": "2026-11-29",
   "lean": {
    "raw": "split",
    "raw_count": 42,
@@ -5888,8 +5915,8 @@
   },
   "tally": {
    "bear": 5,
-   "bull": 8,
-   "neutral": 9
+   "bull": 7,
+   "neutral": 10
   },
   "votes": {
    "apprank": null,
@@ -5901,7 +5928,7 @@
    "dominance": null,
    "drawdown": 0,
    "etf": null,
-   "exflow": 1,
+   "exflow": 0,
    "fng": 1,
    "funding": 0,
    "liquidity": 0,
