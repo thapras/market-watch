@@ -1,7 +1,97 @@
 {
- "asOf": "2026-11-30T10:37+07:00",
- "asOfLabel": "30 Nov 2026, 10:37 BKK",
+ "asOf": "2026-12-01T18:03+07:00",
+ "asOfLabel": "1 Dec 2026, 18:03 BKK",
  "changes": [
+  {
+   "d": "1 Dec",
+   "href": "#markets",
+   "key": "sector.xlu",
+   "sec": "markets",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Utilities moved from Lagging to Improving on the rotation map (relative strength 92.0, momentum 100.2).",
+   "tier": "fyi"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#rotation",
+   "key": "near.smh",
+   "sec": "rotation",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Near a flip: Semiconductors sits at 0.5 of 5; Macro would move it to Watch.",
+   "tier": "fyi"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#rotation",
+   "key": "near.xhb",
+   "sec": "rotation",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Near a flip: Homebuilders sits at 1.5 of 5; Breadth would move it to Early.",
+   "tier": "fyi"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#ranking",
+   "key": "nearrank.silver",
+   "sec": "regime",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Near a flip: Silver and silver miners conditions score +0.3 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#calendar",
+   "key": "cal.jolts:2026-12-01",
+   "sec": "calendar",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Coming Tue 1 Dec, 10:00 ET: JOLTS job openings (consensus openings 7.44M).",
+   "tier": "fyi"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#calendar",
+   "key": "cal.eia:2026-12-02",
+   "sec": "calendar",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Coming Wed 2 Dec, 10:30 ET: EIA crude inventories.",
+   "tier": "fyi"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#ranking",
+   "key": "rank.reits",
+   "sec": "regime",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Real estate (REITs) read changed: Conditions ahead, down to Divergence (conditions -0.9, price +0.6).",
+   "tier": "note"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#sentiment",
+   "key": "div.spx",
+   "sec": "sentiment",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Divergence alert: S&P 500 crossed -1.5 for a second week (the crowd is long, smart money is leaving).",
+   "tier": "must"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#sentiment",
+   "key": "div.gold",
+   "sec": "sentiment",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Divergence alert: Gold crossed +1.5 for a second week (the crowd is fearful, smart money is buying).",
+   "tier": "must"
+  },
+  {
+   "d": "1 Dec",
+   "href": "#sentiment",
+   "key": "div.copper",
+   "sec": "sentiment",
+   "t": "2026-12-01T18:03+07:00",
+   "text": "Divergence alert: Copper crossed +1.5 for a second week (the crowd is fearful, smart money is buying).",
+   "tier": "must"
+  },
   {
    "d": "30 Nov",
    "href": "bitcoin.html#tally",
@@ -3376,42 +3466,6 @@
    "t": "2026-09-03T07:28+07:00",
    "text": "Coming Sat 5 Sep: Fed communications blackout begins (to 17 Sep).",
    "tier": "fyi"
-  },
-  {
-   "d": "2 Sep",
-   "href": "#ranking",
-   "key": "nearrank.us_small",
-   "sec": "regime",
-   "t": "2026-09-02T07:23+07:00",
-   "text": "Near a flip: US small caps price score +0.4 is inside the 0.5 band; one more step up changes the read from Conditions ahead, up.",
-   "tier": "fyi"
-  },
-  {
-   "d": "2 Sep",
-   "href": "#ranking",
-   "key": "nearrank.silver",
-   "sec": "regime",
-   "t": "2026-09-02T07:23+07:00",
-   "text": "Near a flip: Silver and silver miners price score -0.4 is inside the 0.5 band; one more step down changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "2 Sep",
-   "href": "#calendar",
-   "key": "cal.eia:2026-09-02",
-   "sec": "calendar",
-   "t": "2026-09-02T07:23+07:00",
-   "text": "Coming Wed 2 Sep, 10:30 ET: EIA crude inventories (consensus change, mb -0.4M); options price a 0.8% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "2 Sep",
-   "href": "#ranking",
-   "key": "rank.us_small",
-   "sec": "regime",
-   "t": "2026-09-02T07:23+07:00",
-   "text": "US small caps read changed: Aligned up to Conditions ahead, up (conditions +0.9, price +0.4).",
-   "tier": "must"
   }
  ]
 }
