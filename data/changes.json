@@ -1,7 +1,52 @@
 {
- "asOf": "2026-12-01T18:03+07:00",
- "asOfLabel": "1 Dec 2026, 18:03 BKK",
+ "asOf": "2026-12-03T00:41+07:00",
+ "asOfLabel": "3 Dec 2026, 00:41 BKK",
  "changes": [
+  {
+   "d": "3 Dec",
+   "href": "#ranking",
+   "key": "nearrank.copper",
+   "sec": "regime",
+   "t": "2026-12-03T00:41+07:00",
+   "text": "Near a flip: Copper and industrial metals price score -0.4 is inside the 0.5 band; one more step down changes the read from Conditions ahead, up.",
+   "tier": "fyi"
+  },
+  {
+   "d": "3 Dec",
+   "href": "#ranking",
+   "key": "nearrank.europe",
+   "sec": "regime",
+   "t": "2026-12-03T00:41+07:00",
+   "text": "Near a flip: Europe equities conditions score -0.3 is inside the 0.5 band; one more step down changes the read from Neutral.",
+   "tier": "fyi"
+  },
+  {
+   "d": "3 Dec",
+   "href": "#rotation",
+   "key": "theme.cibr",
+   "sec": "rotation",
+   "t": "2026-12-03T00:41+07:00",
+   "text": "Cybersecurity moved from Watch (exit) to Watch (2 of 5): Relative strength, Seasonal.",
+   "tier": "note"
+  },
+  {
+   "d": "3 Dec",
+   "href": "#markets",
+   "key": "sector.xlp",
+   "sec": "markets",
+   "t": "2026-12-03T00:41+07:00",
+   "text": "Consumer staples moved from Improving to Leading on the rotation map (relative strength 100.2, momentum 104.1).",
+   "tier": "note"
+  },
+  {
+   "d": "3 Dec",
+   "href": "#regime",
+   "key": "flag.credit",
+   "sec": "regime",
+   "t": "2026-12-03T00:41+07:00",
+   "text": "Credit stress flag changed: stress to rising.",
+   "tier": "must"
+  },
   {
    "d": "1 Dec",
    "href": "#markets",
@@ -3448,24 +3493,6 @@
    "t": "2026-09-04T07:14+07:00",
    "text": "Biotech moved from Early to Watch (1 of 5): Relative strength.",
    "tier": "note"
-  },
-  {
-   "d": "3 Sep",
-   "href": "#calendar",
-   "key": "cal.ism_svc:2026-09-03",
-   "sec": "calendar",
-   "t": "2026-09-03T07:28+07:00",
-   "text": "Coming Thu 3 Sep, 10:00 ET: ISM services (consensus headline 54.2); options price a 0.8% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "3 Sep",
-   "href": "#calendar",
-   "key": "cal.blackout:2026-09-05",
-   "sec": "calendar",
-   "t": "2026-09-03T07:28+07:00",
-   "text": "Coming Sat 5 Sep: Fed communications blackout begins (to 17 Sep).",
-   "tier": "fyi"
   }
  ]
 }
