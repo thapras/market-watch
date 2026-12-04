@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T04:40+07:00",
+ "asOf": "2026-12-04T18:09+07:00",
  "date": "2026-12-03",
  "detector": {
   "btc": {
@@ -660,6 +660,10 @@
    "2026-12-03": [
     55.7,
     1945.3
+   ],
+   "2026-12-04": [
+    55.97,
+    1837.0
    ]
   },
   "fomc": {
@@ -3202,6 +3206,11 @@
     "equity": 0.55,
     "index": 1.0,
     "total": 0.81
+   },
+   "2026-12-03": {
+    "equity": 0.47,
+    "index": 0.93,
+    "total": 0.8
    }
   },
   "scores": {
@@ -5358,7 +5367,7 @@
     ],
     "bitcoin": [
      -0.8,
-     -1.2
+     -1.4
     ],
     "cash": [
      0.3,
@@ -5397,7 +5406,7 @@
      0.6
     ],
     "semis": [
-     -0.2,
+     -0.3,
      -0.2
     ],
     "silver": [
@@ -5697,7 +5706,7 @@
   "bitcoin": {
    "cond": -0.8,
    "name": "Bitcoin",
-   "price": -1.2,
+   "price": -1.4,
    "read": "Aligned down"
   },
   "cash": {
@@ -5755,7 +5764,7 @@
    "read": "Divergence"
   },
   "semis": {
-   "cond": -0.2,
+   "cond": -0.3,
    "name": "Semiconductors and mega-cap tech",
    "price": -0.2,
    "read": "Neutral"
@@ -5812,7 +5821,7 @@
     "value": -0.12
    },
    "risk": {
-    "value": 0.3
+    "value": 0.23
    }
   },
   "flags": {
@@ -5824,7 +5833,7 @@
    "dollar": "strengthening",
    "liquidity": "flat",
    "momentum": "rolling over",
-   "risk": "on"
+   "risk": "neutral"
   }
  },
  "sectors": {
@@ -5920,18 +5929,18 @@
   }
  },
  "v4": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "surprises": [],
   "tier1_soon": [
-   "payrolls:2026-12-04"
+   "payrolls:2026-12-04",
+   "fomc:2026-12-09"
   ],
   "tier2_soon": [
-   "ism_svc:2026-12-03",
    "auction:10Y:2026-12-08"
   ]
  },
  "v5": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-03",
   "lean": {
    "raw": "split",
    "raw_count": 45,
@@ -5941,8 +5950,8 @@
   },
   "tally": {
    "bear": 5,
-   "bull": 7,
-   "neutral": 10
+   "bull": 8,
+   "neutral": 9
   },
   "votes": {
    "apprank": null,
@@ -5960,7 +5969,7 @@
    "liquidity": 0,
    "ma200w": 1,
    "ma50w": -1,
-   "mayer": 0,
+   "mayer": 1,
    "mvrv": 0,
    "pi": 0,
    "position": -1,

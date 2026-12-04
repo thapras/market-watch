@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-04T04:40+07:00",
- "asOfLabel": "4 Dec 2026, 04:40 BKK",
+ "asOf": "2026-12-04T18:09+07:00",
+ "asOfLabel": "4 Dec 2026, 18:09 BKK",
  "cells": {
   "cb.boe.last": {
    "s": 0,
@@ -110,7 +110,7 @@
   },
   "cta.copper.flip": {
    "s": 0,
-   "t": "6.40 (+12.6%)"
+   "t": "6.29 (+12.8%)"
   },
   "cta.copper.signal": {
    "h": "<span class=\"chip serious\"><span class=\"g\">▼</span>Short</span>",
@@ -123,7 +123,7 @@
   },
   "cta.dxy.flip": {
    "s": 0,
-   "t": "101 (-3.9%)"
+   "t": "100 (-4.5%)"
   },
   "cta.dxy.signal": {
    "h": "<span class=\"chip up\"><span class=\"g\">▲</span>Long</span>",
@@ -136,7 +136,7 @@
   },
   "cta.gold.flip": {
    "s": 0,
-   "t": "4,318 (+14.7%)"
+   "t": "4,298 (+17.1%)"
   },
   "cta.gold.signal": {
    "h": "<span class=\"chip serious\"><span class=\"g\">▼</span>Short</span>",
@@ -188,7 +188,7 @@
   },
   "cta.wti.flip": {
    "s": 0,
-   "t": "79 (-5.9%)"
+   "t": "80 (-3.7%)"
   },
   "cta.wti.signal": {
    "h": "<span class=\"chip up\"><span class=\"g\">▲</span>Long</span>",
@@ -205,7 +205,7 @@
   },
   "div.btc.cr": {
    "s": 0,
-   "t": "Leveraged funds net -1k, pct 100; crypto fear and greed 13, pct 11"
+   "t": "Leveraged funds net -1k, pct 100; crypto fear and greed 6, pct 0"
   },
   "div.btc.read": {
    "s": 0,
@@ -213,7 +213,7 @@
   },
   "div.btc.score": {
    "s": -1,
-   "t": "-2.2"
+   "t": "-2.1"
   },
   "div.btc.sm": {
    "s": 0,
@@ -305,7 +305,7 @@
   },
   "div.semis.cr": {
    "s": 0,
-   "t": "Leveraged funds net -4k, pct 94; equity put/call z -0.5 (inverted); AAII spread +8 (logging, 15 weeks)"
+   "t": "Leveraged funds net -4k, pct 94; equity put/call z -0.0 (inverted); AAII spread +8 (logging, 15 weeks)"
   },
   "div.semis.read": {
    "s": 0,
@@ -313,7 +313,7 @@
   },
   "div.semis.score": {
    "s": -1,
-   "t": "-0.2"
+   "t": "-0.4"
   },
   "div.semis.sm": {
    "s": 0,
@@ -341,11 +341,11 @@
   },
   "div.spx.before": {
    "s": 0,
-   "t": "Inside the band; nothing to compare."
+   "t": "3 crossings below -1.5 in three years: next 8 weeks median +4.5%, positive 100% of the time."
   },
   "div.spx.cr": {
    "s": 0,
-   "t": "Leveraged funds net -217k, pct 95; margin debt z +1.1; equity put/call z -0.5 (inverted); AAII spread +8 (logging, 15 weeks)"
+   "t": "Leveraged funds net -217k, pct 95; margin debt z +1.1; equity put/call z -0.0 (inverted); AAII spread +8 (logging, 15 weeks)"
   },
   "div.spx.read": {
    "s": 0,
@@ -353,11 +353,11 @@
   },
   "div.spx.score": {
    "s": -1,
-   "t": "-0.3"
+   "t": "-0.6"
   },
   "div.spx.sm": {
    "s": 0,
-   "t": "Asset managers net +919k, pct 40; DIX pct 36; index put/call z +2.0"
+   "t": "Asset managers net +919k, pct 40; DIX pct 36; index put/call z +1.5"
   },
   "div.ust10.before": {
    "s": 0,
@@ -381,55 +381,55 @@
   },
   "en.brent.1m": {
    "s": -1,
-   "t": "-13.1%"
+   "t": "-3.9%"
   },
   "en.brent.1w": {
    "s": -1,
-   "t": "-4.8%"
+   "t": "-4.7%"
   },
   "en.brent.level": {
    "s": 0,
-   "t": "90.08"
+   "t": "90.93"
   },
   "en.brent.vs200": {
    "s": -1,
-   "t": "-6%"
+   "t": "-5%"
   },
   "en.brent.ytd": {
    "s": 1,
-   "t": "+48.0%"
+   "t": "+49.4%"
   },
   "en.crack.1m": {
    "s": -1,
-   "t": "-13.34"
+   "t": "-11.03"
   },
   "en.crack.1w": {
    "s": -1,
-   "t": "-0.35"
+   "t": "-1.22"
   },
   "en.crack.level": {
    "s": 0,
-   "t": "36.19"
+   "t": "36.13"
   },
   "en.natgas.1m": {
    "s": 1,
-   "t": "+27.7%"
+   "t": "+23.8%"
   },
   "en.natgas.1w": {
    "s": 1,
-   "t": "+13.1%"
+   "t": "+4.9%"
   },
   "en.natgas.level": {
    "s": 0,
-   "t": "3.70"
+   "t": "3.66"
   },
   "en.natgas.vs200": {
    "s": 1,
-   "t": "+24%"
+   "t": "+23%"
   },
   "en.natgas.ytd": {
-   "s": 1,
-   "t": "+0.3%"
+   "s": -1,
+   "t": "-0.6%"
   },
   "en.rigs.1m": {
    "s": 1,
@@ -493,23 +493,23 @@
   },
   "en.wti.1m": {
    "s": -1,
-   "t": "-12.3%"
+   "t": "-6.2%"
   },
   "en.wti.1w": {
-   "s": 1,
-   "t": "+0.7%"
+   "s": -1,
+   "t": "-0.5%"
   },
   "en.wti.level": {
    "s": 0,
-   "t": "84.28"
+   "t": "82.67"
   },
   "en.wti.vs200": {
    "s": -1,
-   "t": "-5%"
+   "t": "-7%"
   },
   "en.wti.ytd": {
    "s": 1,
-   "t": "+46.8%"
+   "t": "+44.0%"
   },
   "fac.beta_lowvol.1m": {
    "s": -1,
@@ -606,7 +606,7 @@
   },
   "flow2.gamma.read": {
    "s": 0,
-   "t": "Gamma exposure $3.6B, 3-year percentile 23: dealers sell rallies and buy dips, which dampens moves."
+   "t": "Gamma exposure $2.9B, 3-year percentile 16: dealers sell rallies and buy dips, which dampens moves."
   },
   "flow2.gamma.state": {
    "s": 0,
@@ -654,7 +654,7 @@
   },
   "fx.cew.1m": {
    "s": -1,
-   "t": "-1.6%"
+   "t": "-1.5%"
   },
   "fx.cew.3m": {
    "s": -1,
@@ -670,15 +670,15 @@
   },
   "fx.dxy.1m": {
    "s": 1,
-   "t": "+3.1%"
+   "t": "+3.7%"
   },
   "fx.dxy.3m": {
    "s": 1,
-   "t": "+6.1%"
+   "t": "+6.2%"
   },
   "fx.dxy.level": {
    "s": 0,
-   "t": "105.0"
+   "t": "105.3"
   },
   "fx.dxy.trend": {
    "s": 1,
@@ -686,15 +686,15 @@
   },
   "fx.eurusd.1m": {
    "s": -1,
-   "t": "-3.4%"
+   "t": "-3.9%"
   },
   "fx.eurusd.3m": {
    "s": -1,
-   "t": "-6.8%"
+   "t": "-7.1%"
   },
   "fx.eurusd.level": {
    "s": 0,
-   "t": "1.082"
+   "t": "1.080"
   },
   "fx.eurusd.trend": {
    "s": -1,
@@ -702,15 +702,15 @@
   },
   "fx.usdcny.1m": {
    "s": -1,
-   "t": "-0.3%"
+   "t": "-0.2%"
   },
   "fx.usdcny.3m": {
    "s": -1,
-   "t": "-0.9%"
+   "t": "-0.8%"
   },
   "fx.usdcny.level": {
    "s": 0,
-   "t": "6.65"
+   "t": "6.66"
   },
   "fx.usdcny.trend": {
    "s": -1,
@@ -718,15 +718,15 @@
   },
   "fx.usdjpy.1m": {
    "s": 1,
-   "t": "+1.5%"
+   "t": "+1.7%"
   },
   "fx.usdjpy.3m": {
    "s": 1,
-   "t": "+3.0%"
+   "t": "+4.7%"
   },
   "fx.usdjpy.level": {
    "s": 0,
-   "t": "160.9"
+   "t": "161.1"
   },
   "fx.usdjpy.trend": {
    "s": 1,
@@ -734,15 +734,15 @@
   },
   "fx.usdthb.1m": {
    "s": 1,
-   "t": "+0.1%"
+   "t": "+1.3%"
   },
   "fx.usdthb.3m": {
    "s": 1,
-   "t": "+2.6%"
+   "t": "+3.6%"
   },
   "fx.usdthb.level": {
    "s": 0,
-   "t": "33.79"
+   "t": "34.04"
   },
   "fx.usdthb.trend": {
    "s": 1,
@@ -920,51 +920,51 @@
   },
   "idx.hsi.1m": {
    "s": -1,
-   "t": "-3.7%"
+   "t": "-10.2%"
   },
   "idx.hsi.1w": {
-   "s": 1,
-   "t": "+3.2%"
+   "s": -1,
+   "t": "-1.9%"
   },
   "idx.hsi.3m": {
    "s": -1,
-   "t": "-10.5%"
+   "t": "-13.2%"
   },
   "idx.hsi.level": {
    "s": 0,
-   "t": "22,663"
+   "t": "22,273"
   },
   "idx.hsi.vs200": {
    "s": -1,
-   "t": "-9%"
+   "t": "-11%"
   },
   "idx.hsi.ytd": {
    "s": -1,
-   "t": "-11.6%"
+   "t": "-13.1%"
   },
   "idx.n225.1m": {
    "s": -1,
-   "t": "-4.2%"
+   "t": "-3.6%"
   },
   "idx.n225.1w": {
    "s": 1,
-   "t": "+6.4%"
+   "t": "+2.1%"
   },
   "idx.n225.3m": {
    "s": -1,
-   "t": "-8.3%"
+   "t": "-9.6%"
   },
   "idx.n225.level": {
    "s": 0,
-   "t": "60,633"
+   "t": "59,945"
   },
   "idx.n225.vs200": {
    "s": -1,
-   "t": "-3%"
+   "t": "-4%"
   },
   "idx.n225.ytd": {
    "s": 1,
-   "t": "+20.4%"
+   "t": "+19.1%"
   },
   "idx.ndx.1m": {
    "s": -1,
@@ -1093,16 +1093,16 @@
    "t": "+14.6%"
   },
   "idx.stoxx.1m": {
-   "s": -1,
-   "t": "-0.1%"
+   "s": 1,
+   "t": "+0.3%"
   },
   "idx.stoxx.1w": {
    "s": 1,
-   "t": "+3.1%"
+   "t": "+2.0%"
   },
   "idx.stoxx.3m": {
    "s": 1,
-   "t": "+1.0%"
+   "t": "+1.1%"
   },
   "idx.stoxx.level": {
    "s": 0,
@@ -1118,35 +1118,35 @@
   },
   "im.copper.1m": {
    "s": -1,
-   "t": "-10.9%"
+   "t": "-12.9%"
   },
   "im.copper.1w": {
    "s": 1,
-   "t": "+6.6%"
+   "t": "+1.1%"
   },
   "im.copper.level": {
    "s": 0,
-   "t": "5.69"
+   "t": "5.58"
   },
   "im.copper.vs200": {
    "s": -1,
-   "t": "-8%"
+   "t": "-10%"
   },
   "im.copper.ytd": {
-   "s": 1,
-   "t": "+1.0%"
+   "s": -1,
+   "t": "-0.9%"
   },
   "im.corn.1m": {
    "s": 1,
-   "t": "+5.0%"
+   "t": "+3.9%"
   },
   "im.corn.1w": {
    "s": 1,
-   "t": "+5.7%"
+   "t": "+3.4%"
   },
   "im.corn.level": {
    "s": 0,
-   "t": "4.65"
+   "t": "4.62"
   },
   "im.corn.vs200": {
    "s": 1,
@@ -1154,75 +1154,75 @@
   },
   "im.corn.ytd": {
    "s": 1,
-   "t": "+5.6%"
+   "t": "+4.9%"
   },
   "im.cu_au.1m": {
    "s": -1,
-   "t": "-6.7%"
+   "t": "-3.3%"
   },
   "im.cu_au.1w": {
    "s": 1,
-   "t": "+0.2%"
+   "t": "+0.3%"
   },
   "im.cu_au.level": {
    "s": 0,
-   "t": "1.51"
+   "t": "1.52"
   },
   "im.cu_au.ytd": {
    "s": 1,
-   "t": "+16.5%"
+   "t": "+17.2%"
   },
   "im.ironore.1m": {
    "s": 1,
-   "t": "+0.8%"
+   "t": "+1.7%"
   },
   "im.ironore.1w": {
    "s": 1,
-   "t": "+1.4%"
+   "t": "+2.1%"
   },
   "im.ironore.level": {
    "s": 0,
-   "t": "92"
+   "t": "93"
   },
   "im.ironore.vs200": {
    "s": -1,
-   "t": "-8%"
+   "t": "-7%"
   },
   "im.ironore.ytd": {
    "s": -1,
-   "t": "-14.2%"
+   "t": "-13.6%"
   },
   "im.soy.1m": {
    "s": 1,
-   "t": "+4.8%"
+   "t": "+4.7%"
   },
   "im.soy.1w": {
-   "s": 1,
-   "t": "+1.3%"
+   "s": -1,
+   "t": "-1.3%"
   },
   "im.soy.level": {
    "s": 0,
-   "t": "12.60"
+   "t": "12.49"
   },
   "im.soy.vs200": {
    "s": 1,
-   "t": "+5%"
+   "t": "+4%"
   },
   "im.soy.ytd": {
    "s": 1,
-   "t": "+22.3%"
+   "t": "+21.2%"
   },
   "im.uranium.1m": {
    "s": -1,
-   "t": "-5.6%"
+   "t": "-5.2%"
   },
   "im.uranium.1w": {
    "s": 1,
-   "t": "+2.6%"
+   "t": "+3.0%"
   },
   "im.uranium.level": {
    "s": 0,
-   "t": "$18.17"
+   "t": "$18.25"
   },
   "im.uranium.vs200": {
    "s": -1,
@@ -1230,19 +1230,19 @@
   },
   "im.uranium.ytd": {
    "s": -1,
-   "t": "-6.7%"
+   "t": "-6.3%"
   },
   "im.wheat.1m": {
    "s": -1,
-   "t": "-1.7%"
+   "t": "-1.9%"
   },
   "im.wheat.1w": {
    "s": 1,
-   "t": "+4.2%"
+   "t": "+3.7%"
   },
   "im.wheat.level": {
    "s": 0,
-   "t": "5.89"
+   "t": "5.87"
   },
   "im.wheat.vs200": {
    "s": -1,
@@ -1250,7 +1250,7 @@
   },
   "im.wheat.ytd": {
    "s": 1,
-   "t": "+16.3%"
+   "t": "+15.8%"
   },
   "liq.bankcredit": {
    "date": "2026-11-18",
@@ -1618,115 +1618,115 @@
   },
   "pm.baht_gold.1m": {
    "s": -1,
-   "t": "-4.2%"
+   "t": "-9.1%"
   },
   "pm.baht_gold.1w": {
    "s": 1,
-   "t": "+6.1%"
+   "t": "+0.9%"
   },
   "pm.baht_gold.level": {
    "s": 0,
-   "t": "60,146"
+   "t": "59,071"
   },
   "pm.baht_gold.ytd": {
    "s": -1,
-   "t": "-6.9%"
+   "t": "-8.5%"
   },
   "pm.gold.1m": {
    "s": -1,
-   "t": "-4.5%"
+   "t": "-9.9%"
   },
   "pm.gold.1w": {
    "s": 1,
-   "t": "+6.4%"
+   "t": "+0.8%"
   },
   "pm.gold.level": {
    "s": 0,
-   "t": "3,764"
+   "t": "3,669"
   },
   "pm.gold.vs200": {
    "s": -1,
-   "t": "-14%"
+   "t": "-16%"
   },
   "pm.gold.ytd": {
    "s": -1,
-   "t": "-13.3%"
+   "t": "-15.5%"
   },
   "pm.gs_ratio.1m": {
    "s": 0,
-   "t": "+2.0"
+   "t": "+6.1"
   },
   "pm.gs_ratio.1w": {
    "s": 0,
-   "t": "-6.8"
+   "t": "-0.1"
   },
   "pm.gs_ratio.level": {
    "s": 0,
-   "t": "81.4"
+   "t": "84.2"
   },
   "pm.gs_ratio.ytd": {
    "s": 0,
-   "t": "+19.5"
+   "t": "+22.3"
   },
   "pm.pall.1m": {
-   "s": 1,
-   "t": "+1.9%"
+   "s": -1,
+   "t": "-7.0%"
   },
   "pm.pall.1w": {
    "s": 1,
-   "t": "+14.1%"
+   "t": "+5.8%"
   },
   "pm.pall.level": {
    "s": 0,
-   "t": "948"
+   "t": "930"
   },
   "pm.pall.vs200": {
    "s": -1,
-   "t": "-28%"
+   "t": "-29%"
   },
   "pm.pall.ytd": {
    "s": -1,
-   "t": "-41.8%"
+   "t": "-42.9%"
   },
   "pm.plat.1m": {
    "s": -1,
-   "t": "-5.9%"
+   "t": "-12.9%"
   },
   "pm.plat.1w": {
-   "s": 1,
-   "t": "+8.6%"
+   "s": -1,
+   "t": "-0.5%"
   },
   "pm.plat.level": {
    "s": 0,
-   "t": "1,348"
+   "t": "1,308"
   },
   "pm.plat.vs200": {
    "s": -1,
-   "t": "-25%"
+   "t": "-27%"
   },
   "pm.plat.ytd": {
    "s": -1,
-   "t": "-33.7%"
+   "t": "-35.7%"
   },
   "pm.silver.1m": {
    "s": -1,
-   "t": "-6.8%"
+   "t": "-16.4%"
   },
   "pm.silver.1w": {
    "s": 1,
-   "t": "+15.4%"
+   "t": "+0.9%"
   },
   "pm.silver.level": {
    "s": 0,
-   "t": "46.21"
+   "t": "43.56"
   },
   "pm.silver.vs200": {
    "s": -1,
-   "t": "-30%"
+   "t": "-34%"
   },
   "pm.silver.ytd": {
    "s": -1,
-   "t": "-34.1%"
+   "t": "-37.9%"
   },
   "pos.cr_aaii.now": {
    "s": 1,
@@ -1738,19 +1738,19 @@
   },
   "pos.cr_crypto.now": {
    "s": 0,
-   "t": "13"
+   "t": "6"
   },
   "pos.cr_crypto.pct": {
    "s": 0,
-   "t": "11"
+   "t": "0"
   },
   "pos.cr_equity_pc.now": {
    "s": 0,
-   "t": "0.61"
+   "t": "0.59"
   },
   "pos.cr_equity_pc.pct": {
    "s": 0,
-   "t": "68"
+   "t": "49"
   },
   "pos.cr_margin.now": {
    "s": 0,
@@ -1794,11 +1794,11 @@
   },
   "pos.sm_gamma.now": {
    "s": 1,
-   "t": "long, $3.6B"
+   "t": "long, $2.9B"
   },
   "pos.sm_gamma.pct": {
    "s": 0,
-   "t": "23"
+   "t": "16"
   },
   "pos.sm_gold.now": {
    "s": -1,
@@ -1810,11 +1810,11 @@
   },
   "pos.sm_index_pc.now": {
    "s": 0,
-   "t": "1.12"
+   "t": "1.10"
   },
   "pos.sm_index_pc.pct": {
    "s": 0,
-   "t": "99"
+   "t": "93"
   },
   "pos.sm_silver.now": {
    "s": -1,
@@ -1842,11 +1842,11 @@
   },
   "ratio.ag_au.1m": {
    "s": -1,
-   "t": "-2.4%"
+   "t": "-7.2%"
   },
   "ratio.ag_au.level": {
    "s": 0,
-   "t": "0.0123"
+   "t": "0.0119"
   },
   "ratio.ag_au.trend": {
    "s": -1,
@@ -1854,11 +1854,11 @@
   },
   "ratio.au_spx.1m": {
    "s": -1,
-   "t": "-2.4%"
+   "t": "-2.2%"
   },
   "ratio.au_spx.level": {
    "s": 0,
-   "t": "0.508"
+   "t": "0.509"
   },
   "ratio.au_spx.trend": {
    "s": -1,
@@ -1866,11 +1866,11 @@
   },
   "ratio.btc_au.1m": {
    "s": -1,
-   "t": "-27.6%"
+   "t": "-29.4%"
   },
   "ratio.btc_au.level": {
    "s": 0,
-   "t": "14.2 oz"
+   "t": "13.9 oz"
   },
   "ratio.btc_au.trend": {
    "s": -1,
@@ -1878,11 +1878,11 @@
   },
   "ratio.cu_au.1m": {
    "s": -1,
-   "t": "-6.7%"
+   "t": "-3.3%"
   },
   "ratio.cu_au.level": {
    "s": 0,
-   "t": "1.51"
+   "t": "1.52"
   },
   "ratio.cu_au.trend": {
    "s": 0,
@@ -1913,12 +1913,12 @@
    "t": "▼"
   },
   "ratio.oil_au.1m": {
-   "s": -1,
-   "t": "-8.2%"
+   "s": 1,
+   "t": "+4.1%"
   },
   "ratio.oil_au.level": {
    "s": 0,
-   "t": "0.0224"
+   "t": "0.0225"
   },
   "ratio.oil_au.trend": {
    "s": 0,
@@ -1949,13 +1949,13 @@
    "t": "■"
   },
   "rt.be10": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "delta": {
     "dir": "down",
-    "t": "-18 bp",
+    "t": "-16 bp",
     "vs": "1 month"
    },
-   "dl": "2 Dec",
+   "dl": "3 Dec",
    "freq": "d",
    "kind": "tile",
    "spark": [
@@ -1970,11 +1970,11 @@
     2.36,
     2.34,
     2.15,
-    2.16
+    2.13
    ],
    "src": "FRED T10YIE",
    "unit": "%",
-   "val": "2.16%"
+   "val": "2.13%"
   },
   "rt.ccc": {
    "date": "2026-12-02",
@@ -2005,13 +2005,13 @@
    "val": "1,346 <small>bp</small>"
   },
   "rt.cuts": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "delta": {
     "dir": "down",
     "t": "-1.1 cuts",
-    "vs": "vs 1 month ago; 85 bp of hikes by Dec 2027"
+    "vs": "vs 1 month ago; 83 bp of hikes by Dec 2027"
    },
-   "dl": "3 Dec",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "tile",
    "spark": [
@@ -2026,11 +2026,11 @@
     -3.48,
     -2.16,
     -2.58,
-    -3.4
+    -3.34
    ],
    "src": "Yahoo ZQZ27.CBT, FRED EFFR",
    "unit": "",
-   "val": "3.4 <small>hikes</small>"
+   "val": "3.3 <small>hikes</small>"
   },
   "rt.dgs10": {
    "date": "2026-12-02",
@@ -2089,13 +2089,13 @@
    "val": "4.86%"
   },
   "rt.f5y5y": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "delta": {
     "dir": "flat",
     "t": "anchored",
-    "vs": "-9 bp, 1m"
+    "vs": "-8 bp, 1m"
    },
-   "dl": "2 Dec",
+   "dl": "3 Dec",
    "freq": "d",
    "kind": "tile",
    "spark": [
@@ -2110,11 +2110,11 @@
     2.36,
     2.22,
     2.13,
-    2.13
+    2.11
    ],
    "src": "FRED T5YIFR",
    "unit": "%",
-   "val": "2.13%"
+   "val": "2.11%"
   },
   "rt.ffu": {
    "date": "2026-12-03",
@@ -2229,13 +2229,13 @@
    "val": "94 <small>bp</small>"
   },
   "rt.impcorr": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "delta": {
     "dir": "down",
-    "t": "-1.8",
+    "t": "-3.2",
     "vs": "1 month, COR3M"
    },
-   "dl": "2 Dec",
+   "dl": "3 Dec",
    "freq": "d",
    "kind": "tile",
    "spark": [
@@ -2250,11 +2250,11 @@
     13.12,
     29.71,
     19.11,
-    13.93
+    12.89
    ],
    "src": "Cboe COR3M",
    "unit": "",
-   "val": "13.9"
+   "val": "12.9"
   },
   "rt.move": {
    "date": "2026-12-03",
@@ -2278,7 +2278,7 @@
     110.45,
     100.2,
     94.37,
-    92.725
+    92.72
    ],
    "src": "Yahoo ^MOVE",
    "unit": "",
@@ -2369,13 +2369,13 @@
    "val": "2.91%"
   },
   "rt.s2s10": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "delta": {
     "dir": "down",
     "t": "flattening",
-    "vs": "-17 bp, 1m"
+    "vs": "-10 bp, 1m"
    },
-   "dl": "2 Dec",
+   "dl": "3 Dec",
    "freq": "d",
    "kind": "tile",
    "spark": [
@@ -2390,20 +2390,20 @@
     41.0,
     38.0,
     19.0,
-    21.0
+    22.0
    ],
    "src": "FRED T10Y2Y",
    "unit": " bp",
-   "val": "+21 <small>bp</small>"
+   "val": "+22 <small>bp</small>"
   },
   "rt.s3m10": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "delta": {
-    "dir": "down",
-    "t": "flattening",
-    "vs": "-4 bp, 1m"
+    "dir": "up",
+    "t": "steepening",
+    "vs": "+4 bp, 1m"
    },
-   "dl": "2 Dec",
+   "dl": "3 Dec",
    "freq": "d",
    "kind": "tile",
    "spark": [
@@ -2510,23 +2510,23 @@
   },
   "sc.btc.12m": {
    "s": -1,
-   "t": "-22.2%"
+   "t": "-22.9%"
   },
   "sc.btc.1m": {
    "s": -1,
-   "t": "-25.0%"
+   "t": "-25.1%"
   },
   "sc.btc.1w": {
    "s": -1,
-   "t": "-9.8%"
+   "t": "-14.7%"
   },
   "sc.btc.3m": {
    "s": -1,
-   "t": "-36.9%"
+   "t": "-39.5%"
   },
   "sc.btc.level": {
    "s": 0,
-   "t": "53.5k"
+   "t": "51.1k"
   },
   "sc.btc.pct": {
    "s": 0,
@@ -2538,7 +2538,7 @@
   },
   "sc.btc.vol": {
    "s": 0,
-   "t": "36%"
+   "t": "38%"
   },
   "sc.btc.z": {
    "s": 0,
@@ -2550,7 +2550,7 @@
   },
   "sc.cew.1m": {
    "s": -1,
-   "t": "-1.6%"
+   "t": "-1.5%"
   },
   "sc.cew.1w": {
    "s": 1,
@@ -2582,27 +2582,27 @@
   },
   "sc.copper.12m": {
    "s": 1,
-   "t": "+10.2%"
+   "t": "+5.1%"
   },
   "sc.copper.1m": {
    "s": -1,
-   "t": "-10.9%"
+   "t": "-12.9%"
   },
   "sc.copper.1w": {
    "s": 1,
-   "t": "+6.6%"
+   "t": "+1.1%"
   },
   "sc.copper.3m": {
    "s": -1,
-   "t": "-13.6%"
+   "t": "-15.4%"
   },
   "sc.copper.level": {
    "s": 0,
-   "t": "5.69"
+   "t": "5.58"
   },
   "sc.copper.pct": {
    "s": 0,
-   "t": "18"
+   "t": "13"
   },
   "sc.copper.trend": {
    "s": 0,
@@ -2614,27 +2614,27 @@
   },
   "sc.copper.z": {
    "s": 0,
-   "t": "-1.7"
+   "t": "-2.0"
   },
   "sc.dxy.12m": {
    "s": 1,
-   "t": "+5.7%"
+   "t": "+6.5%"
   },
   "sc.dxy.1m": {
    "s": 1,
-   "t": "+3.1%"
+   "t": "+3.7%"
   },
   "sc.dxy.1w": {
    "s": 1,
-   "t": "+1.3%"
+   "t": "+1.2%"
   },
   "sc.dxy.3m": {
    "s": 1,
-   "t": "+6.1%"
+   "t": "+6.2%"
   },
   "sc.dxy.level": {
    "s": 0,
-   "t": "105.0"
+   "t": "105.3"
   },
   "sc.dxy.pct": {
    "s": 0,
@@ -2650,7 +2650,7 @@
   },
   "sc.dxy.z": {
    "s": 0,
-   "t": "+1.8"
+   "t": "+2.1"
   },
   "sc.eem.12m": {
    "s": 1,
@@ -2690,27 +2690,27 @@
   },
   "sc.gold.12m": {
    "s": -1,
-   "t": "-10.8%"
+   "t": "-13.3%"
   },
   "sc.gold.1m": {
    "s": -1,
-   "t": "-4.5%"
+   "t": "-9.9%"
   },
   "sc.gold.1w": {
    "s": 1,
-   "t": "+6.4%"
+   "t": "+0.8%"
   },
   "sc.gold.3m": {
    "s": -1,
-   "t": "-17.1%"
+   "t": "-18.0%"
   },
   "sc.gold.level": {
    "s": 0,
-   "t": "3,764"
+   "t": "3,669"
   },
   "sc.gold.pct": {
    "s": 0,
-   "t": "4"
+   "t": "3"
   },
   "sc.gold.trend": {
    "s": 0,
@@ -2722,7 +2722,7 @@
   },
   "sc.gold.z": {
    "s": 0,
-   "t": "-1.1"
+   "t": "-2.1"
   },
   "sc.hyg.12m": {
    "s": 0,
@@ -2762,27 +2762,27 @@
   },
   "sc.n225.12m": {
    "s": 1,
-   "t": "+20.5%"
+   "t": "+23.5%"
   },
   "sc.n225.1m": {
    "s": -1,
-   "t": "-4.2%"
+   "t": "-3.6%"
   },
   "sc.n225.1w": {
    "s": 1,
-   "t": "+6.4%"
+   "t": "+2.1%"
   },
   "sc.n225.3m": {
    "s": -1,
-   "t": "-8.3%"
+   "t": "-9.6%"
   },
   "sc.n225.level": {
    "s": 0,
-   "t": "60,633"
+   "t": "59,945"
   },
   "sc.n225.pct": {
    "s": 0,
-   "t": "50"
+   "t": "47"
   },
   "sc.n225.trend": {
    "s": 0,
@@ -2790,11 +2790,11 @@
   },
   "sc.n225.vol": {
    "s": 0,
-   "t": "30%"
+   "t": "31%"
   },
   "sc.n225.z": {
    "s": 0,
-   "t": "-1.0"
+   "t": "-0.9"
   },
   "sc.ndx.12m": {
    "s": 1,
@@ -2870,27 +2870,27 @@
   },
   "sc.silver.12m": {
    "s": -1,
-   "t": "-20.3%"
+   "t": "-24.8%"
   },
   "sc.silver.1m": {
    "s": -1,
-   "t": "-6.8%"
+   "t": "-16.4%"
   },
   "sc.silver.1w": {
    "s": 1,
-   "t": "+15.4%"
+   "t": "+0.9%"
   },
   "sc.silver.3m": {
    "s": -1,
-   "t": "-31.0%"
+   "t": "-34.0%"
   },
   "sc.silver.level": {
    "s": 0,
-   "t": "46.21"
+   "t": "43.56"
   },
   "sc.silver.pct": {
    "s": 0,
-   "t": "4"
+   "t": "3"
   },
   "sc.silver.trend": {
    "s": 0,
@@ -2898,11 +2898,11 @@
   },
   "sc.silver.vol": {
    "s": 0,
-   "t": "46%"
+   "t": "47%"
   },
   "sc.silver.z": {
    "s": 0,
-   "t": "-0.8"
+   "t": "-1.6"
   },
   "sc.spx.12m": {
    "s": 1,
@@ -2945,16 +2945,16 @@
    "t": "+14.1%"
   },
   "sc.stoxx.1m": {
-   "s": -1,
-   "t": "-0.1%"
+   "s": 1,
+   "t": "+0.3%"
   },
   "sc.stoxx.1w": {
    "s": 1,
-   "t": "+3.1%"
+   "t": "+2.0%"
   },
   "sc.stoxx.3m": {
    "s": 1,
-   "t": "+1.0%"
+   "t": "+1.1%"
   },
   "sc.stoxx.level": {
    "s": 0,
@@ -2974,7 +2974,7 @@
   },
   "sc.stoxx.z": {
    "s": 0,
-   "t": "-0.4"
+   "t": "-0.2"
   },
   "sc.us10y.12m": {
    "s": 1,
@@ -3014,23 +3014,23 @@
   },
   "sc.usdjpy.12m": {
    "s": 1,
-   "t": "+3.4%"
+   "t": "+3.3%"
   },
   "sc.usdjpy.1m": {
    "s": 1,
-   "t": "+1.5%"
+   "t": "+1.7%"
   },
   "sc.usdjpy.1w": {
    "s": 1,
-   "t": "+1.0%"
+   "t": "+1.1%"
   },
   "sc.usdjpy.3m": {
    "s": 1,
-   "t": "+3.0%"
+   "t": "+4.7%"
   },
   "sc.usdjpy.level": {
    "s": 0,
-   "t": "160.9"
+   "t": "161.1"
   },
   "sc.usdjpy.pct": {
    "s": 0,
@@ -3042,7 +3042,7 @@
   },
   "sc.usdjpy.vol": {
    "s": 0,
-   "t": "6%"
+   "t": "5%"
   },
   "sc.usdjpy.z": {
    "s": 0,
@@ -3050,27 +3050,27 @@
   },
   "sc.wti.12m": {
    "s": 1,
-   "t": "+43.7%"
+   "t": "+40.2%"
   },
   "sc.wti.1m": {
    "s": -1,
-   "t": "-12.3%"
+   "t": "-6.2%"
   },
   "sc.wti.1w": {
-   "s": 1,
-   "t": "+0.7%"
+   "s": -1,
+   "t": "-0.5%"
   },
   "sc.wti.3m": {
    "s": -1,
-   "t": "-7.7%"
+   "t": "-9.6%"
   },
   "sc.wti.level": {
    "s": 0,
-   "t": "84.28"
+   "t": "82.67"
   },
   "sc.wti.pct": {
    "s": 0,
-   "t": "45"
+   "t": "40"
   },
   "sc.wti.trend": {
    "s": 0,
@@ -3082,7 +3082,7 @@
   },
   "sc.wti.z": {
    "s": 0,
-   "t": "-1.1"
+   "t": "-0.6"
   },
   "sec.xlb.1m": {
    "s": -1,
@@ -3406,46 +3406,46 @@
   "strip.btc": {
    "d": {
     "dir": "down",
-    "t": "-25.0%, 1m"
+    "t": "-25.1%, 1m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "Yahoo BTC-USD",
-   "val": "53.5k"
+   "val": "51.1k"
   },
   "strip.cu_au": {
    "d": {
     "dir": "down",
-    "t": "-6.7%, 1m"
+    "t": "-3.3%, 1m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "Yahoo HG=F, GC=F",
-   "val": "1.51"
+   "val": "1.52"
   },
   "strip.dxy": {
    "d": {
     "dir": "up",
-    "t": "+3.1%, 1m"
+    "t": "+3.7%, 1m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "Yahoo DXY",
-   "val": "105.0"
+   "val": "105.3"
   },
   "strip.ff": {
    "d": {
     "dir": "flat",
-    "t": "3.4 hikes priced, 12m"
+    "t": "3.3 hikes priced, 12m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "FRED, Yahoo",
@@ -3454,14 +3454,14 @@
   "strip.gold": {
    "d": {
     "dir": "down",
-    "t": "-4.5%, 1m"
+    "t": "-9.9%, 1m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "Yahoo GC=F",
-   "val": "3,764"
+   "val": "3,669"
   },
   "strip.hy": {
    "d": {
@@ -3537,15 +3537,15 @@
   },
   "strip.risk": {
    "d": {
-    "dir": "up",
-    "t": "risk-on, not extreme"
+    "dir": "flat",
+    "t": "neutral, not extreme"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "six inputs, 3-year z-scores",
-   "val": "+0.3"
+   "val": "+0.2"
   },
   "strip.spx": {
    "d": {
@@ -3586,14 +3586,14 @@
   "strip.usdjpy": {
    "d": {
     "dir": "up",
-    "t": "+1.5%, 1m"
+    "t": "+1.7%, 1m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "Yahoo JPY=X",
-   "val": "160.9"
+   "val": "161.1"
   },
   "strip.vix": {
    "d": {
@@ -3610,26 +3610,26 @@
   "strip.wti": {
    "d": {
     "dir": "down",
-    "t": "-12.3%, 1m"
+    "t": "-6.2%, 1m"
    },
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "kind": "strip",
    "src": "Yahoo CL=F",
-   "val": "84.3"
+   "val": "82.7"
   },
   "th.btc.1m": {
    "s": -1,
-   "t": "-25.0%"
+   "t": "-25.1%"
   },
   "th.btc.1w": {
    "s": -1,
-   "t": "-9.8%"
+   "t": "-14.7%"
   },
   "th.btc.3m": {
    "s": -1,
-   "t": "-36.9%"
+   "t": "-39.5%"
   },
   "th.btc.breadth": {
    "s": 0,
@@ -4261,26 +4261,26 @@
    "src": "BIS WS_CBPOL CN (one-year loan prime rate)"
   },
   "ce": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "calendar rules: NYSE holidays, third Fridays, quarter ends, the tax calendar, the FOMC dates"
   },
   "cta.copper": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Trend model on the closes: sign of 20, 50, 100 and 200-day returns, majority rule"
   },
   "cta.dxy": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Trend model on the closes: sign of 20, 50, 100 and 200-day returns, majority rule"
   },
   "cta.gold": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Trend model on the closes: sign of 20, 50, 100 and 200-day returns, majority rule"
   },
@@ -4303,8 +4303,8 @@
    "src": "Trend model on the closes: sign of 20, 50, 100 and 200-day returns, majority rule"
   },
   "cta.wti": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Trend model on the closes: sign of 20, 50, 100 and 200-day returns, majority rule"
   },
@@ -4363,20 +4363,20 @@
    "src": "CFTC TFF plus the daily inputs listed in the cells"
   },
   "en.brent": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo BZ=F"
   },
   "en.crack": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo RB=F, HO=F, CL=F (3-2-1, computed)"
   },
   "en.natgas": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo NG=F"
   },
@@ -4399,8 +4399,8 @@
    "src": "EIA WCESTUS1 (commercial crude, excluding SPR)"
   },
   "en.wti": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo CL=F"
   },
@@ -4453,8 +4453,8 @@
    "src": "ICI weekly money market fund assets"
   },
   "flow2.gamma": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-03",
+   "dl": "3 Dec",
    "freq": "d",
    "src": "SqueezeMetrics GEX"
   },
@@ -4489,32 +4489,32 @@
    "src": "Yahoo CEW"
   },
   "fx.dxy": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo DX-Y.NYB"
   },
   "fx.eurusd": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo EURUSD=X"
   },
   "fx.usdcny": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo CNY=X"
   },
   "fx.usdjpy": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo JPY=X"
   },
   "fx.usdthb": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo THB=X"
   },
@@ -4555,8 +4555,8 @@
    "src": "FRED SAHMREALTIME"
   },
   "gp.surprise": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "in-house: Forex Factory consensus against FRED first prints, mean standardized surprise over 90 days (US only; no free consensus feed with actuals for the euro area or China)"
   },
@@ -4597,14 +4597,14 @@
    "src": "Yahoo EEM"
   },
   "idx.hsi": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ^HSI"
   },
   "idx.n225": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ^N225"
   },
@@ -4639,38 +4639,38 @@
    "src": "Yahoo ^SPXEW"
   },
   "idx.stoxx": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ^STOXX"
   },
   "im.copper": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo HG=F"
   },
   "im.corn": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ZC=F"
   },
   "im.cu_au": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo HG=F, GC=F"
   },
   "im.ironore": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-03",
+   "dl": "3 Dec",
    "freq": "d",
    "src": "Yahoo TIO=F"
   },
   "im.soy": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ZS=F"
   },
@@ -4681,44 +4681,44 @@
    "src": "Yahoo SRUUF (Sprott Physical Uranium Trust, a spot proxy)"
   },
   "im.wheat": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ZW=F"
   },
   "pm.baht_gold": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo GC=F, THB=X (computed)"
   },
   "pm.gold": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo GC=F"
   },
   "pm.gs_ratio": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo GC=F, SI=F"
   },
   "pm.pall": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo PA=F"
   },
   "pm.plat": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo PL=F"
   },
   "pm.silver": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo SI=F"
   },
@@ -4729,14 +4729,14 @@
    "src": "AAII survey page (bulls 42.7%, bears 34.7%)"
   },
   "pos.cr_crypto": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "alternative.me crypto fear and greed"
   },
   "pos.cr_equity_pc": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-03",
+   "dl": "3 Dec",
    "freq": "d",
    "src": "Cboe daily statistics, equity put/call, 10-day average"
   },
@@ -4759,8 +4759,8 @@
    "src": "CFTC legacy report, commercials"
   },
   "pos.sm_dix": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-03",
+   "dl": "3 Dec",
    "freq": "d",
    "src": "SqueezeMetrics DIX"
   },
@@ -4771,8 +4771,8 @@
    "src": "CFTC legacy report, commercials"
   },
   "pos.sm_gamma": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-03",
+   "dl": "3 Dec",
    "freq": "d",
    "src": "SqueezeMetrics GEX (gamma exposure)"
   },
@@ -4783,8 +4783,8 @@
    "src": "CFTC legacy report, commercials"
   },
   "pos.sm_index_pc": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-03",
+   "dl": "3 Dec",
    "freq": "d",
    "src": "Cboe daily statistics, index put/call, 10-day average"
   },
@@ -4807,8 +4807,8 @@
    "src": "CFTC TFF report, asset managers"
   },
   "ratio.ag_au": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo SI=F, GC=F"
   },
@@ -4819,14 +4819,14 @@
    "src": "Yahoo GC=F, ^GSPC"
   },
   "ratio.btc_au": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo BTC-USD, GC=F"
   },
   "ratio.cu_au": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo HG=F, GC=F"
   },
@@ -4843,8 +4843,8 @@
    "src": "Yahoo HYG, IEF"
   },
   "ratio.oil_au": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo CL=F, GC=F"
   },
@@ -4861,8 +4861,8 @@
    "src": "Yahoo XLY, XLP"
   },
   "sc.btc": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo BTC-USD"
   },
@@ -4873,14 +4873,14 @@
    "src": "Yahoo CEW"
   },
   "sc.copper": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo HG=F"
   },
   "sc.dxy": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo DX-Y.NYB"
   },
@@ -4891,8 +4891,8 @@
    "src": "Yahoo EEM"
   },
   "sc.gold": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo GC=F"
   },
@@ -4903,8 +4903,8 @@
    "src": "Yahoo HYG"
   },
   "sc.n225": {
-   "date": "2026-12-02",
-   "dl": "2 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ^N225"
   },
@@ -4921,8 +4921,8 @@
    "src": "Yahoo ^RUT"
   },
   "sc.silver": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo SI=F"
   },
@@ -4933,8 +4933,8 @@
    "src": "Yahoo ^GSPC"
   },
   "sc.stoxx": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo ^STOXX"
   },
@@ -4945,14 +4945,14 @@
    "src": "FRED DGS10"
   },
   "sc.usdjpy": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo JPY=X"
   },
   "sc.wti": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo CL=F"
   },
@@ -5023,8 +5023,8 @@
    "src": "Yahoo XLY, SPY"
   },
   "th.btc": {
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
    "src": "Yahoo BTC-USD, SPY"
   },
@@ -5183,11 +5183,11 @@
   "bitcoin": {
    "cond": -0.8,
    "cond_wow": 0.0,
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
-   "level": 53506.078125,
-   "mom": "+3.7%",
+   "level": 51135.25,
+   "mom": "+2.9%",
    "n_pillars": 5,
    "pillars": {
     "C": {
@@ -5219,8 +5219,8 @@
      "v": 0.0
     }
    },
-   "price": -1.2,
-   "price_wow": -0.4,
+   "price": -1.4,
+   "price_wow": -0.6,
    "read": "Aligned down",
    "read_html": "<span class=\"chip serious\"><span class=\"g\">▼</span>Aligned down</span>",
    "rules": {
@@ -5228,7 +5228,7 @@
     "H": -2,
     "M": -1,
     "T": -2,
-    "X": 1
+    "X": 0
    },
    "src": "Yahoo BTC-USD",
    "tags": "",
@@ -5276,11 +5276,11 @@
   "copper": {
    "cond": 0.7,
    "cond_wow": 0.0,
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
-   "level": 5.685500144958496,
-   "mom": "+23.6%",
+   "level": 5.578499794006348,
+   "mom": "+20.6%",
    "n_pillars": 5,
    "pillars": {
     "C": {
@@ -5492,11 +5492,11 @@
   "gold": {
    "cond": 0.4,
    "cond_wow": 0.0,
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
-   "level": 3763.60009765625,
-   "mom": "-6.6%",
+   "level": 3669.199951171875,
+   "mom": "-3.8%",
    "n_pillars": 5,
    "pillars": {
     "C": {
@@ -5706,8 +5706,8 @@
    "wow_ref": "2026-11-25"
   },
   "semis": {
-   "cond": -0.2,
-   "cond_wow": 0.0,
+   "cond": -0.3,
+   "cond_wow": -0.1,
    "date": "2026-12-03",
    "dl": "3 Dec",
    "freq": "d",
@@ -5728,8 +5728,8 @@
      "v": 0.0
     },
     "P": {
-     "title": "Positioning 0.0: section 6 divergence score, smart money minus the crowd",
-     "v": 0.0
+     "title": "Positioning -0.5: section 6 divergence score, smart money minus the crowd",
+     "v": -0.5
     },
     "S": {
      "title": "Seasonal +2.0: next 3 months, 20 years: average +5.2%, hit rate 70%",
@@ -5762,11 +5762,11 @@
   "silver": {
    "cond": 0.4,
    "cond_wow": 0.0,
-   "date": "2026-12-03",
-   "dl": "3 Dec",
+   "date": "2026-12-04",
+   "dl": "4 Dec",
    "freq": "d",
-   "level": 46.209999084472656,
-   "mom": "-14.5%",
+   "level": 43.564998626708984,
+   "mom": "-10.0%",
    "n_pillars": 5,
    "pillars": {
     "C": {
@@ -6072,8 +6072,8 @@
  "schema": 1,
  "v2": {
   "bitcoin": {
-   "asof": "2026-12-02",
-   "asofLabel": "2 Dec 2026",
+   "asof": "2026-12-03",
+   "asofLabel": "3 Dec 2026",
    "charts": {
     "band": [
      [
@@ -6766,7 +6766,7 @@
       "2013-11-17",
       485.34,
       97,
-      54,
+      53,
       168
      ],
      [
@@ -6795,7 +6795,7 @@
       864.06,
       105,
       58,
-      183
+      184
      ],
      [
       "2013-12-22",
@@ -7012,7 +7012,7 @@
       625.25,
       200,
       111,
-      347
+      348
      ],
      [
       "2014-07-27",
@@ -7061,7 +7061,7 @@
       478.37,
       228,
       127,
-      397
+      398
      ],
      [
       "2014-09-14",
@@ -7124,7 +7124,7 @@
       363.61,
       270,
       150,
-      470
+      471
      ],
      [
       "2014-11-16",
@@ -7173,7 +7173,7 @@
       317.01,
       307,
       170,
-      534
+      535
      ],
      [
       "2015-01-04",
@@ -7264,7 +7264,7 @@
       242.97,
       386,
       214,
-      672
+      673
      ],
      [
       "2015-04-05",
@@ -7292,7 +7292,7 @@
       220.5,
       414,
       229,
-      720
+      721
      ],
      [
       "2015-05-03",
@@ -7306,7 +7306,7 @@
       240.73,
       428,
       237,
-      745
+      746
      ],
      [
       "2015-05-17",
@@ -7347,7 +7347,7 @@
       "2015-06-21",
       244.3,
       474,
-      263,
+      262,
       825
      ],
      [
@@ -7409,14 +7409,14 @@
      [
       "2015-08-23",
       228.67,
-      550,
+      549,
       304,
-      956
+      957
      ],
      [
       "2015-08-30",
       229.02,
-      559,
+      558,
       309,
       972
      ],
@@ -7424,7 +7424,7 @@
       "2015-09-06",
       240.81,
       568,
-      315,
+      314,
       988
      ],
      [
@@ -7439,7 +7439,7 @@
       231.36,
       586,
       325,
-      1020
+      1021
      ],
      [
       "2015-09-27",
@@ -7516,14 +7516,14 @@
       393.32,
       698,
       387,
-      1214
+      1215
      ],
      [
       "2015-12-13",
       434.4,
       709,
       393,
-      1233
+      1234
      ],
      [
       "2015-12-20",
@@ -7537,7 +7537,7 @@
       422.71,
       731,
       405,
-      1272
+      1273
      ],
      [
       "2016-01-03",
@@ -7556,9 +7556,9 @@
      [
       "2016-01-17",
       382.48,
-      766,
+      765,
       424,
-      1332
+      1333
      ],
      [
       "2016-01-24",
@@ -7614,7 +7614,7 @@
       411.81,
       864,
       479,
-      1504
+      1505
      ],
      [
       "2016-03-20",
@@ -7626,7 +7626,7 @@
      [
       "2016-03-27",
       425.45,
-      891,
+      890,
       493,
       1550
      ],
@@ -7635,7 +7635,7 @@
       420.07,
       904,
       501,
-      1573
+      1574
      ],
      [
       "2016-04-10",
@@ -7663,7 +7663,7 @@
       455.01,
       959,
       531,
-      1669
+      1670
      ],
      [
       "2016-05-08",
@@ -7684,13 +7684,13 @@
       440.56,
       1002,
       555,
-      1744
+      1745
      ],
      [
       "2016-05-29",
       527.55,
       1017,
-      564,
+      563,
       1770
      ],
      [
@@ -7705,13 +7705,13 @@
       670.39,
       1047,
       580,
-      1822
+      1823
      ],
      [
       "2016-06-19",
       766.77,
       1062,
-      589,
+      588,
       1849
      ],
      [
@@ -7732,7 +7732,7 @@
       "2016-07-10",
       649.96,
       1109,
-      615,
+      614,
       1931
      ],
      [
@@ -7740,7 +7740,7 @@
       681.09,
       1125,
       623,
-      1958
+      1959
      ],
      [
       "2016-07-24",
@@ -7753,7 +7753,7 @@
       "2016-07-31",
       624.8,
       1158,
-      642,
+      641,
       2015
      ],
      [
@@ -7768,7 +7768,7 @@
       571.39,
       1191,
       660,
-      2073
+      2074
      ],
      [
       "2016-08-21",
@@ -7787,8 +7787,8 @@
      [
       "2016-09-04",
       610.54,
-      1243,
-      689,
+      1242,
+      688,
       2163
      ],
      [
@@ -7803,7 +7803,7 @@
       611.53,
       1278,
       708,
-      2224
+      2225
      ],
      [
       "2016-09-25",
@@ -7817,12 +7817,12 @@
       611.75,
       1314,
       728,
-      2287
+      2288
      ],
      [
       "2016-10-09",
       617.1,
-      1333,
+      1332,
       738,
       2320
      ],
@@ -7852,61 +7852,61 @@
       715.9,
       1408,
       780,
-      2451
+      2452
      ],
      [
       "2016-11-13",
       703.63,
       1428,
       791,
-      2485
+      2486
      ],
      [
       "2016-11-20",
       730.35,
-      1448,
+      1447,
       802,
       2520
      ],
      [
       "2016-11-27",
       727.74,
-      1468,
+      1467,
       813,
-      2554
+      2555
      ],
      [
       "2016-12-04",
       766.38,
-      1488,
+      1487,
       824,
-      2589
+      2590
      ],
      [
       "2016-12-11",
       770.5,
       1508,
-      836,
+      835,
       2625
      ],
      [
       "2016-12-18",
       790.63,
-      1529,
+      1528,
       847,
       2661
      ],
      [
       "2016-12-25",
       896.0,
-      1550,
-      859,
+      1549,
+      858,
       2697
      ],
      [
       "2017-01-01",
       997.26,
-      1571,
+      1570,
       870,
       2734
      ],
@@ -7922,14 +7922,14 @@
       824.55,
       1613,
       894,
-      2808
+      2809
      ],
      [
       "2017-01-22",
       922.47,
       1635,
       906,
-      2846
+      2847
      ],
      [
       "2017-01-29",
@@ -7941,16 +7941,16 @@
      [
       "2017-02-05",
       1014.57,
-      1680,
-      931,
-      2923
+      1679,
+      930,
+      2924
      ],
      [
       "2017-02-12",
       1006.3,
       1702,
       943,
-      2962
+      2963
      ],
      [
       "2017-02-19",
@@ -7976,7 +7976,7 @@
      [
       "2017-03-12",
       1231.75,
-      1795,
+      1794,
       994,
       3124
      ],
@@ -7984,7 +7984,7 @@
       "2017-03-19",
       1020.22,
       1818,
-      1008,
+      1007,
       3165
      ],
      [
@@ -7997,7 +7997,7 @@
      [
       "2017-04-02",
       1105.56,
-      1867,
+      1866,
       1034,
       3249
      ],
@@ -8012,21 +8012,21 @@
       "2017-04-16",
       1173.69,
       1916,
-      1062,
+      1061,
       3335
      ],
      [
       "2017-04-23",
       1250.0,
       1941,
-      1076,
+      1075,
       3379
      ],
      [
       "2017-04-30",
       1381.96,
-      1967,
-      1090,
+      1966,
+      1089,
       3423
      ],
      [
@@ -8034,7 +8034,7 @@
       1526.27,
       1992,
       1104,
-      3467
+      3468
      ],
      [
       "2017-05-14",
@@ -8047,15 +8047,15 @@
       "2017-05-21",
       2045.22,
       2044,
-      1133,
+      1132,
       3558
      ],
      [
       "2017-05-28",
       2225.7,
-      2071,
+      2070,
       1147,
-      3604
+      3605
      ],
      [
       "2017-06-04",
@@ -8074,16 +8074,16 @@
      [
       "2017-06-18",
       2508.21,
-      2152,
+      2151,
       1192,
-      3745
+      3746
      ],
      [
       "2017-06-25",
       2497.73,
       2179,
-      1208,
-      3793
+      1207,
+      3794
      ],
      [
       "2017-07-02",
@@ -8096,7 +8096,7 @@
       "2017-07-09",
       2506.17,
       2235,
-      1239,
+      1238,
       3891
      ],
      [
@@ -8109,72 +8109,72 @@
      [
       "2017-07-23",
       2753.24,
-      2293,
+      2292,
       1270,
       3991
      ],
      [
       "2017-07-30",
       2749.38,
-      2322,
-      1287,
-      4041
+      2321,
+      1286,
+      4042
      ],
      [
       "2017-08-06",
       3230.12,
       2351,
-      1303,
-      4092
+      1302,
+      4093
      ],
      [
       "2017-08-13",
       4063.8,
-      2381,
+      2380,
       1319,
       4144
      ],
      [
       "2017-08-20",
       4085.81,
-      2411,
+      2410,
       1336,
-      4196
+      4197
      ],
      [
       "2017-08-27",
       4344.9,
       2441,
-      1353,
+      1352,
       4249
      ],
      [
       "2017-09-03",
       4625.3,
-      2472,
-      1370,
-      4302
+      2471,
+      1369,
+      4303
      ],
      [
       "2017-09-10",
       4261.84,
-      2503,
-      1387,
+      2502,
+      1386,
       4356
      ],
      [
       "2017-09-17",
       3711.86,
-      2534,
+      2533,
       1404,
-      4410
+      4411
      ],
      [
       "2017-09-24",
       3676.9,
       2565,
-      1422,
-      4465
+      1421,
+      4466
      ],
      [
       "2017-10-01",
@@ -8186,7 +8186,7 @@
      [
       "2017-10-08",
       4600.74,
-      2630,
+      2629,
       1457,
       4577
      ],
@@ -8200,7 +8200,7 @@
      [
       "2017-10-22",
       5996.6,
-      2695,
+      2694,
       1493,
       4691
      ],
@@ -8208,27 +8208,27 @@
       "2017-10-29",
       6174.73,
       2728,
-      1512,
+      1511,
       4749
      ],
      [
       "2017-11-05",
       7371.14,
-      2762,
+      2761,
       1530,
       4807
      ],
      [
       "2017-11-12",
       5829.1,
-      2796,
+      2795,
       1549,
       4866
      ],
      [
       "2017-11-19",
       8018.32,
-      2830,
+      2829,
       1568,
       4926
      ],
@@ -8243,13 +8243,13 @@
       "2017-12-03",
       11213.94,
       2899,
-      1607,
-      5046
+      1606,
+      5047
      ],
      [
       "2017-12-10",
       15475.0,
-      2935,
+      2934,
       1626,
       5108
      ],
@@ -8257,21 +8257,21 @@
       "2017-12-17",
       19250.47,
       2970,
-      1646,
+      1645,
       5170
      ],
      [
       "2017-12-24",
       14026.35,
       3006,
-      1666,
-      5232
+      1665,
+      5233
      ],
      [
       "2017-12-31",
       13921.48,
       3042,
-      1686,
+      1685,
       5296
      ],
      [
@@ -8279,19 +8279,19 @@
       16231.69,
       3079,
       1706,
-      5359
+      5360
      ],
      [
       "2018-01-14",
       13681.07,
       3116,
-      1727,
+      1726,
       5424
      ],
      [
       "2018-01-21",
       11422.39,
-      3154,
+      3153,
       1747,
       5489
      ],
@@ -8305,21 +8305,21 @@
      [
       "2018-02-04",
       8250.53,
-      3230,
-      1790,
-      5621
+      3229,
+      1789,
+      5622
      ],
      [
       "2018-02-11",
       8096.73,
-      3268,
-      1811,
-      5688
+      3267,
+      1810,
+      5689
      ],
      [
       "2018-02-18",
       10452.09,
-      3307,
+      3306,
       1832,
       5756
      ],
@@ -8328,19 +8328,19 @@
       9603.23,
       3346,
       1854,
-      5824
+      5825
      ],
      [
       "2018-03-04",
       11462.58,
-      3386,
+      3385,
       1876,
-      5893
+      5894
      ],
      [
       "2018-03-11",
       9513.54,
-      3426,
+      3425,
       1898,
       5963
      ],
@@ -8348,8 +8348,8 @@
       "2018-03-18",
       8189.02,
       3466,
-      1921,
-      6033
+      1920,
+      6034
      ],
      [
       "2018-03-25",
@@ -8363,26 +8363,26 @@
       6804.52,
       3548,
       1966,
-      6176
+      6177
      ],
      [
       "2018-04-08",
       7010.0,
-      3590,
+      3589,
       1989,
       6249
      ],
      [
       "2018-04-15",
       8342.27,
-      3632,
-      2013,
+      3631,
+      2012,
       6322
      ],
      [
       "2018-04-22",
       8800.96,
-      3675,
+      3674,
       2036,
       6396
      ],
@@ -8390,21 +8390,21 @@
       "2018-04-29",
       9397.0,
       3717,
-      2060,
-      6470
+      2059,
+      6471
      ],
      [
       "2018-05-06",
       9595.09,
-      3761,
-      2084,
+      3760,
+      2083,
       6546
      ],
      [
       "2018-05-13",
       8695.83,
-      3804,
-      2108,
+      3803,
+      2107,
       6622
      ],
      [
@@ -8412,3129 +8412,3129 @@
       8511.45,
       3848,
       2132,
-      6698
+      6699
      ],
      [
       "2018-05-27",
       7338.19,
-      3893,
-      2157,
+      3892,
+      2156,
       6776
      ],
      [
       "2018-06-03",
       7702.16,
-      3938,
-      2182,
+      3937,
+      2181,
       6854
      ],
      [
       "2018-06-10",
       6744.74,
-      3983,
-      2207,
+      3982,
+      2206,
       6933
      ],
      [
       "2018-06-17",
       6450.69,
-      4029,
+      4028,
       2232,
-      7012
+      7013
      ],
      [
       "2018-06-24",
       6146.49,
-      4075,
-      2258,
+      4074,
+      2257,
       7093
      ],
      [
       "2018-07-01",
       6361.4,
-      4122,
-      2284,
+      4121,
+      2283,
       7174
      ],
      [
       "2018-07-08",
       6704.92,
-      4169,
-      2310,
+      4168,
+      2309,
       7256
      ],
      [
       "2018-07-15",
       6347.6,
-      4216,
+      4215,
       2336,
       7339
      ],
      [
       "2018-07-22",
       7399.48,
-      4264,
-      2363,
-      7422
+      4263,
+      2362,
+      7423
      ],
      [
       "2018-07-29",
       8229.61,
-      4313,
-      2390,
-      7506
+      4312,
+      2389,
+      7507
      ],
      [
       "2018-08-05",
       7031.59,
-      4362,
-      2417,
-      7591
+      4361,
+      2416,
+      7592
      ],
      [
       "2018-08-12",
       6314.69,
-      4411,
-      2444,
-      7677
+      4410,
+      2443,
+      7678
      ],
      [
       "2018-08-19",
       6490.72,
-      4461,
-      2472,
+      4460,
+      2471,
       7764
      ],
      [
       "2018-08-26",
       6689.87,
-      4511,
+      4510,
       2499,
-      7851
+      7852
      ],
      [
       "2018-09-02",
       7286.67,
-      4562,
-      2528,
+      4560,
+      2527,
       7940
      ],
      [
       "2018-09-09",
       6249.25,
-      4613,
-      2556,
+      4612,
+      2555,
       8029
      ],
      [
       "2018-09-16",
       6497.4,
-      4664,
-      2585,
-      8118
+      4663,
+      2584,
+      8119
      ],
      [
       "2018-09-23",
       6703.14,
-      4716,
+      4715,
       2613,
-      8209
+      8210
      ],
      [
       "2018-09-30",
       6604.49,
-      4769,
-      2643,
+      4768,
+      2642,
       8301
      ],
      [
       "2018-10-07",
       6564.57,
-      4822,
-      2672,
+      4821,
+      2671,
       8393
      ],
      [
       "2018-10-14",
       6182.88,
-      4876,
-      2702,
-      8486
+      4875,
+      2701,
+      8487
      ],
      [
       "2018-10-21",
       6415.34,
-      4930,
-      2732,
-      8580
+      4929,
+      2731,
+      8581
      ],
      [
       "2018-10-28",
       6406.63,
-      4984,
-      2762,
-      8675
+      4983,
+      2761,
+      8676
      ],
      [
       "2018-11-04",
       6420.42,
-      5039,
-      2792,
+      5038,
+      2791,
       8771
      ],
      [
       "2018-11-11",
       6335.41,
-      5095,
-      2823,
+      5094,
+      2822,
       8868
      ],
      [
       "2018-11-18",
       5555.38,
-      5151,
-      2854,
-      8965
+      5150,
+      2853,
+      8966
      ],
      [
       "2018-11-25",
       3946.85,
-      5207,
+      5206,
       2885,
       9064
      ],
      [
       "2018-12-02",
       4098.75,
-      5264,
-      2917,
+      5263,
+      2916,
       9163
      ],
      [
       "2018-12-09",
       3540.44,
-      5322,
-      2949,
+      5321,
+      2948,
       9263
      ],
      [
       "2018-12-16",
       3195.41,
-      5380,
-      2981,
+      5379,
+      2980,
       9364
      ],
      [
       "2018-12-23",
       3942.67,
-      5439,
-      3014,
+      5437,
+      3013,
       9466
      ],
      [
       "2018-12-30",
       3825.41,
-      5498,
-      3046,
+      5496,
+      3045,
       9569
      ],
      [
       "2019-01-06",
       4045.99,
-      5557,
-      3079,
+      5556,
+      3078,
       9673
      ],
      [
       "2019-01-13",
       3508.67,
-      5617,
-      3113,
-      9777
+      5616,
+      3112,
+      9778
      ],
      [
       "2019-01-20",
       3538.31,
-      5678,
-      3146,
+      5677,
+      3145,
       9883
      ],
      [
       "2019-01-27",
       3537.61,
-      5739,
-      3180,
+      5738,
+      3179,
       9990
      ],
      [
       "2019-02-03",
       3413.02,
-      5801,
+      5800,
       3214,
-      10097
+      10098
      ],
      [
       "2019-02-10",
       3642.02,
-      5864,
-      3249,
+      5862,
+      3248,
       10206
      ],
      [
       "2019-02-17",
       3622.76,
-      5926,
-      3284,
-      10315
+      5925,
+      3283,
+      10316
      ],
      [
       "2019-02-24",
       3754.18,
-      5990,
-      3319,
+      5988,
+      3318,
       10426
      ],
      [
       "2019-03-03",
       3782.38,
-      6054,
-      3354,
+      6052,
+      3353,
       10537
      ],
      [
       "2019-03-10",
       3903.91,
-      6118,
-      3390,
-      10649
+      6117,
+      3389,
+      10650
      ],
      [
       "2019-03-17",
       3967.14,
-      6184,
-      3426,
+      6182,
+      3425,
       10763
      ],
      [
       "2019-03-24",
       3970.67,
-      6249,
-      3463,
+      6248,
+      3462,
       10877
      ],
      [
       "2019-03-31",
       4094.32,
-      6315,
-      3499,
-      10992
+      6314,
+      3498,
+      10993
      ],
      [
       "2019-04-07",
       5189.11,
-      6382,
-      3536,
+      6381,
+      3535,
       11109
      ],
      [
       "2019-04-14",
       5156.8,
-      6450,
-      3574,
+      6448,
+      3573,
       11226
      ],
      [
       "2019-04-21",
       5295.73,
-      6518,
-      3612,
-      11344
+      6516,
+      3610,
+      11345
      ],
      [
       "2019-04-28",
       5148.67,
-      6586,
-      3650,
+      6585,
+      3648,
       11464
      ],
      [
       "2019-05-05",
       5728.35,
-      6655,
-      3688,
-      11584
+      6654,
+      3687,
+      11585
      ],
      [
       "2019-05-12",
       6942.62,
-      6725,
-      3727,
+      6724,
+      3725,
       11706
      ],
      [
       "2019-05-19",
       8219.74,
-      6796,
-      3766,
+      6794,
+      3764,
       11828
      ],
      [
       "2019-05-26",
       8731.52,
-      6867,
-      3805,
+      6865,
+      3804,
       11952
      ],
      [
       "2019-06-02",
       8744.35,
-      6938,
-      3845,
-      12076
+      6937,
+      3843,
+      12077
      ],
      [
       "2019-06-09",
       7634.07,
-      7010,
-      3885,
+      7009,
+      3883,
       12202
      ],
      [
       "2019-06-16",
       9019.52,
-      7083,
-      3925,
+      7081,
+      3924,
       12329
      ],
      [
       "2019-06-23",
       10794.43,
-      7157,
-      3966,
+      7155,
+      3964,
       12457
      ],
      [
       "2019-06-30",
       10842.62,
-      7231,
-      4007,
+      7229,
+      4005,
       12586
      ],
      [
       "2019-07-07",
       11456.18,
-      7305,
-      4048,
+      7304,
+      4047,
       12716
      ],
      [
       "2019-07-14",
       10283.08,
-      7381,
-      4090,
+      7379,
+      4088,
       12847
      ],
      [
       "2019-07-21",
       10589.71,
-      7457,
-      4132,
+      7455,
+      4131,
       12979
      ],
      [
       "2019-07-28",
       9529.79,
-      7533,
-      4174,
+      7531,
+      4173,
       13112
      ],
      [
       "2019-08-04",
       10986.51,
-      7611,
-      4217,
+      7609,
+      4216,
       13247
      ],
      [
       "2019-08-11",
       11530.2,
-      7689,
-      4260,
-      13382
+      7687,
+      4259,
+      13383
      ],
      [
       "2019-08-18",
       10331.31,
-      7767,
-      4304,
+      7765,
+      4302,
       13519
      ],
      [
       "2019-08-25",
       10100.36,
-      7846,
-      4348,
+      7844,
+      4346,
       13657
      ],
      [
       "2019-09-01",
       9762.94,
-      7926,
-      4392,
+      7924,
+      4391,
       13796
      ],
      [
       "2019-09-08",
       10407.27,
-      8007,
-      4437,
+      8005,
+      4435,
       13936
      ],
      [
       "2019-09-15",
       10306.17,
-      8088,
-      4482,
+      8086,
+      4480,
       14078
      ],
      [
       "2019-09-22",
       10047.01,
-      8170,
-      4527,
+      8168,
+      4526,
       14220
      ],
      [
       "2019-09-29",
       8064.51,
-      8252,
-      4573,
+      8250,
+      4571,
       14364
      ],
      [
       "2019-10-06",
       7854.61,
-      8336,
-      4619,
+      8334,
+      4617,
       14509
      ],
      [
       "2019-10-13",
       8291.25,
-      8420,
-      4665,
+      8418,
+      4664,
       14655
      ],
      [
       "2019-10-20",
       8213.71,
-      8504,
-      4712,
+      8502,
+      4711,
       14802
      ],
      [
       "2019-10-27",
       9558.16,
-      8590,
-      4760,
+      8587,
+      4758,
       14951
      ],
      [
       "2019-11-03",
       9209.64,
-      8676,
-      4807,
+      8673,
+      4806,
       15101
      ],
      [
       "2019-11-10",
       9042.89,
-      8763,
-      4855,
+      8760,
+      4854,
       15252
      ],
      [
       "2019-11-17",
       8505.16,
-      8850,
-      4904,
+      8848,
+      4902,
       15404
      ],
      [
       "2019-11-24",
       6943.38,
-      8938,
-      4953,
+      8936,
+      4951,
       15557
      ],
      [
       "2019-12-01",
       7417.73,
-      9027,
-      5002,
+      9025,
+      5000,
       15712
      ],
      [
       "2019-12-08",
       7528.94,
-      9117,
-      5052,
+      9114,
+      5050,
       15868
      ],
      [
       "2019-12-15",
       7111.29,
-      9207,
-      5102,
-      16025
+      9205,
+      5100,
+      16026
      ],
      [
       "2019-12-22",
       7479.4,
-      9298,
-      5152,
+      9296,
+      5150,
       16184
      ],
      [
       "2019-12-29",
       7391.58,
-      9390,
-      5203,
+      9388,
+      5201,
       16344
      ],
      [
       "2020-01-05",
       7345.53,
-      9483,
-      5254,
+      9480,
+      5253,
       16505
      ],
      [
       "2020-01-12",
       8164.55,
-      9576,
-      5306,
-      16667
+      9573,
+      5304,
+      16668
      ],
      [
       "2020-01-19",
       8687.35,
-      9670,
-      5358,
+      9667,
+      5356,
       16831
      ],
      [
       "2020-01-26",
       8573.87,
-      9765,
-      5411,
+      9762,
+      5409,
       16996
      ],
      [
       "2020-02-02",
       9339.39,
-      9861,
-      5464,
+      9858,
+      5462,
       17163
      ],
      [
       "2020-02-09",
       10151.08,
-      9957,
-      5517,
-      17331
+      9954,
+      5515,
+      17330
      ],
      [
       "2020-02-16",
       9952.05,
-      10054,
-      5571,
+      10051,
+      5569,
       17500
      ],
      [
       "2020-02-23",
       9972.84,
-      10152,
-      5625,
+      10149,
+      5623,
       17670
      ],
      [
       "2020-03-01",
       8541.77,
-      10251,
-      5680,
+      10248,
+      5678,
       17842
      ],
      [
       "2020-03-08",
       8109.61,
-      10350,
-      5735,
+      10347,
+      5733,
       18015
      ],
      [
       "2020-03-15",
       5358.61,
-      10450,
-      5791,
+      10448,
+      5789,
       18190
      ],
      [
       "2020-03-22",
       5830.56,
-      10552,
-      5847,
+      10549,
+      5845,
       18366
      ],
      [
       "2020-03-29",
       5904.86,
-      10653,
-      5903,
+      10651,
+      5901,
       18543
      ],
      [
       "2020-04-05",
       6790.81,
-      10756,
-      5960,
+      10753,
+      5958,
       18722
      ],
      [
       "2020-04-12",
       6978.67,
-      10860,
-      6017,
+      10857,
+      6015,
       18902
      ],
      [
       "2020-04-19",
       7150.24,
-      10964,
-      6075,
-      19084
+      10961,
+      6073,
+      19083
      ],
      [
       "2020-04-26",
       7684.07,
-      11069,
-      6134,
-      19267
+      11066,
+      6131,
+      19266
      ],
      [
       "2020-05-03",
       8896.8,
-      11175,
-      6192,
+      11172,
+      6190,
       19451
      ],
      [
       "2020-05-10",
       8715.03,
-      11282,
-      6251,
+      11279,
+      6249,
       19637
      ],
      [
       "2020-05-17",
       9682.53,
-      11390,
-      6311,
+      11386,
+      6309,
       19824
      ],
      [
       "2020-05-24",
       8806.23,
-      11498,
-      6371,
+      11495,
+      6369,
       20013
      ],
      [
       "2020-05-31",
       9433.94,
-      11608,
-      6432,
-      20204
+      11604,
+      6430,
+      20203
      ],
      [
       "2020-06-07",
       9747.58,
-      11718,
-      6493,
+      11714,
+      6491,
       20395
      ],
      [
       "2020-06-14",
       9342.96,
-      11829,
-      6554,
-      20589
+      11825,
+      6552,
+      20588
      ],
      [
       "2020-06-21",
       9284.77,
-      11941,
-      6616,
+      11937,
+      6614,
       20783
      ],
      [
       "2020-06-28",
       9108.07,
-      12054,
-      6679,
+      12050,
+      6677,
       20980
      ],
      [
       "2020-07-05",
       9079.61,
-      12167,
-      6742,
-      21178
+      12164,
+      6740,
+      21177
      ],
      [
       "2020-07-12",
       9289.1,
-      12282,
-      6805,
+      12278,
+      6803,
       21377
      ],
      [
       "2020-07-19",
       9218.84,
-      12397,
-      6869,
+      12394,
+      6867,
       21578
      ],
      [
       "2020-07-26",
       9933.91,
-      12514,
-      6934,
+      12510,
+      6931,
       21780
      ],
      [
       "2020-08-02",
       11094.02,
-      12631,
-      6999,
+      12627,
+      6996,
       21984
      ],
      [
       "2020-08-09",
       11680.52,
-      12749,
-      7064,
+      12745,
+      7062,
       22190
      ],
      [
       "2020-08-16",
       11899.64,
-      12868,
-      7130,
+      12864,
+      7128,
       22397
      ],
      [
       "2020-08-23",
       11665.61,
-      12988,
-      7197,
+      12984,
+      7194,
       22606
      ],
      [
       "2020-08-30",
       11698.98,
-      13109,
-      7264,
+      13105,
+      7261,
       22816
      ],
      [
       "2020-09-06",
       10253.3,
-      13230,
-      7331,
+      13227,
+      7329,
       23028
      ],
      [
       "2020-09-13",
       10322.52,
-      13353,
-      7399,
+      13349,
+      7396,
       23242
      ],
      [
       "2020-09-20",
       10921.22,
-      13477,
-      7468,
+      13473,
+      7465,
       23457
      ],
      [
       "2020-09-27",
       10758.82,
-      13601,
-      7537,
+      13597,
+      7534,
       23674
      ],
      [
       "2020-10-04",
       10665.62,
-      13727,
-      7606,
-      23893
+      13723,
+      7604,
+      23892
      ],
      [
       "2020-10-11",
       11378.26,
-      13853,
-      7676,
-      24113
+      13849,
+      7674,
+      24112
      ],
      [
       "2020-10-18",
       11489.62,
-      13981,
-      7747,
-      24335
+      13977,
+      7744,
+      24334
      ],
      [
       "2020-10-25",
       13041.64,
-      14109,
-      7818,
-      24558
+      14105,
+      7815,
+      24557
      ],
      [
       "2020-11-01",
       13736.9,
-      14239,
-      7890,
+      14235,
+      7887,
       24783
      ],
      [
       "2020-11-08",
       15500.0,
-      14369,
-      7962,
-      25010
+      14365,
+      7959,
+      25009
      ],
      [
       "2020-11-15",
       15986.75,
-      14500,
-      8035,
-      25239
+      14496,
+      8032,
+      25238
      ],
      [
       "2020-11-22",
       18482.69,
-      14633,
-      8108,
-      25469
+      14628,
+      8105,
+      25468
      ],
      [
       "2020-11-29",
       18190.87,
-      14766,
-      8182,
-      25701
+      14762,
+      8179,
+      25700
      ],
      [
       "2020-12-06",
       19356.31,
-      14900,
-      8256,
-      25935
+      14896,
+      8253,
+      25934
      ],
      [
       "2020-12-13",
       19156.08,
-      15036,
-      8331,
+      15031,
+      8328,
       26170
      ],
      [
       "2020-12-20",
       23528.55,
-      15172,
-      8407,
+      15167,
+      8404,
       26407
      ],
      [
       "2020-12-27",
       26430.86,
-      15309,
-      8483,
-      26647
+      15305,
+      8480,
+      26646
      ],
      [
       "2021-01-03",
       33277.84,
-      15448,
-      8560,
+      15443,
+      8556,
       26887
      ],
      [
       "2021-01-10",
       38329.34,
-      15587,
-      8637,
-      27130
+      15582,
+      8634,
+      27129
      ],
      [
       "2021-01-17",
       36069.94,
-      15727,
-      8715,
+      15723,
+      8711,
       27374
      ],
      [
       "2021-01-24",
       32216.1,
-      15869,
-      8793,
+      15864,
+      8790,
       27620
      ],
      [
       "2021-01-31",
       33157.83,
-      16011,
-      8872,
+      16006,
+      8869,
       27868
      ],
      [
       "2021-02-07",
       39003.01,
-      16155,
-      8952,
-      28118
+      16150,
+      8948,
+      28117
      ],
      [
       "2021-02-14",
       48829.83,
-      16299,
-      9032,
-      28370
+      16295,
+      9028,
+      28369
      ],
      [
       "2021-02-21",
       57500.72,
-      16445,
-      9112,
-      28624
+      16440,
+      9109,
+      28623
      ],
      [
       "2021-02-28",
       45359.46,
-      16592,
-      9194,
-      28879
+      16587,
+      9190,
+      28878
      ],
      [
       "2021-03-07",
       51086.47,
-      16740,
-      9276,
-      29136
+      16735,
+      9272,
+      29135
      ],
      [
       "2021-03-14",
       59905.62,
-      16888,
-      9358,
-      29395
+      16883,
+      9355,
+      29394
      ],
      [
       "2021-03-21",
       57447.93,
-      17038,
-      9441,
-      29656
+      17033,
+      9438,
+      29655
      ],
      [
       "2021-03-28",
       55713.04,
-      17190,
-      9525,
-      29919
+      17184,
+      9521,
+      29918
      ],
      [
       "2021-04-04",
       58202.2,
-      17342,
-      9609,
-      30184
+      17336,
+      9606,
+      30183
      ],
      [
       "2021-04-11",
       59932.93,
-      17495,
-      9694,
-      30451
+      17490,
+      9690,
+      30450
      ],
      [
       "2021-04-18",
       56389.56,
-      17649,
-      9780,
-      30720
+      17644,
+      9776,
+      30719
      ],
      [
       "2021-04-25",
       48946.94,
-      17805,
-      9866,
-      30990
+      17799,
+      9862,
+      30989
      ],
      [
       "2021-05-02",
       56572.6,
-      17961,
-      9953,
-      31263
+      17956,
+      9949,
+      31262
      ],
      [
       "2021-05-09",
       58288.43,
-      18119,
-      10040,
-      31537
+      18114,
+      10036,
+      31536
      ],
      [
       "2021-05-16",
       46022.5,
-      18278,
-      10128,
-      31814
+      18272,
+      10124,
+      31813
      ],
      [
       "2021-05-23",
       34774.21,
-      18438,
-      10217,
-      32093
+      18432,
+      10213,
+      32091
      ],
      [
       "2021-05-30",
       35652.17,
-      18599,
-      10306,
-      32373
+      18594,
+      10302,
+      32372
      ],
      [
       "2021-06-06",
       35720.6,
-      18762,
-      10396,
-      32656
+      18756,
+      10392,
+      32654
      ],
      [
       "2021-06-13",
       38925.42,
-      18925,
-      10487,
-      32940
+      18919,
+      10483,
+      32939
      ],
      [
       "2021-06-20",
       35599.94,
-      19090,
-      10578,
-      33227
+      19084,
+      10574,
+      33226
      ],
      [
       "2021-06-27",
       34506.49,
-      19256,
-      10670,
-      33516
+      19250,
+      10666,
+      33514
      ],
      [
       "2021-07-04",
       35355.61,
-      19423,
-      10762,
-      33806
+      19417,
+      10758,
+      33805
      ],
      [
       "2021-07-11",
       34258.44,
-      19591,
-      10856,
-      34099
+      19585,
+      10851,
+      34098
      ],
      [
       "2021-07-18",
       31707.7,
-      19760,
-      10949,
-      34394
+      19754,
+      10945,
+      34393
      ],
      [
       "2021-07-25",
       35119.94,
-      19931,
-      11044,
-      34691
+      19925,
+      11040,
+      34690
      ],
      [
       "2021-08-01",
       39968.97,
-      20103,
-      11139,
-      34990
+      20097,
+      11135,
+      34989
      ],
      [
       "2021-08-08",
       43972.3,
-      20276,
-      11235,
-      35291
+      20270,
+      11231,
+      35290
      ],
      [
       "2021-08-15",
       47074.37,
-      20450,
-      11332,
-      35595
+      20444,
+      11327,
+      35593
      ],
      [
       "2021-08-22",
       49363.32,
-      20626,
-      11429,
-      35900
+      20619,
+      11425,
+      35899
      ],
      [
       "2021-08-29",
       48948.35,
-      20802,
-      11527,
-      36208
+      20796,
+      11522,
+      36206
      ],
      [
       "2021-09-05",
       51747.64,
-      20980,
-      11625,
-      36518
+      20974,
+      11621,
+      36516
      ],
      [
       "2021-09-12",
       46180.61,
-      21160,
-      11725,
-      36830
+      21153,
+      11720,
+      36828
      ],
      [
       "2021-09-19",
       47218.47,
-      21340,
-      11825,
-      37144
+      21333,
+      11820,
+      37142
      ],
      [
       "2021-09-26",
       43131.29,
-      21522,
-      11926,
-      37460
+      21515,
+      11921,
+      37458
      ],
      [
       "2021-10-03",
       48202.62,
-      21705,
-      12027,
-      37779
+      21698,
+      12022,
+      37777
      ],
      [
       "2021-10-10",
       54701.28,
-      21889,
-      12129,
-      38100
+      21882,
+      12124,
+      38098
      ],
      [
       "2021-10-17",
       61462.22,
-      22075,
-      12232,
-      38423
+      22068,
+      12227,
+      38421
      ],
      [
       "2021-10-24",
       60865.45,
-      22262,
-      12335,
-      38748
+      22255,
+      12331,
+      38746
      ],
      [
       "2021-10-31",
       61432.97,
-      22450,
-      12440,
-      39075
+      22443,
+      12435,
+      39073
      ],
      [
       "2021-11-07",
       63043.83,
-      22639,
-      12545,
-      39405
+      22632,
+      12540,
+      39403
      ],
      [
       "2021-11-14",
       65032.23,
-      22830,
-      12650,
-      39737
+      22823,
+      12646,
+      39735
      ],
      [
       "2021-11-21",
       59032.62,
-      23022,
-      12757,
-      40072
+      23015,
+      12752,
+      40070
      ],
      [
       "2021-11-28",
       57248.57,
-      23216,
-      12864,
-      40408
+      23208,
+      12859,
+      40406
      ],
      [
       "2021-12-05",
       49327.09,
-      23411,
-      12972,
-      40747
+      23403,
+      12967,
+      40745
      ],
      [
       "2021-12-12",
       50136.57,
-      23607,
-      13081,
-      41089
+      23599,
+      13076,
+      41087
      ],
      [
       "2021-12-19",
       46876.43,
-      23804,
-      13190,
-      41433
+      23797,
+      13185,
+      41430
      ],
      [
       "2021-12-26",
       50798.31,
-      24003,
-      13300,
-      41779
+      23995,
+      13295,
+      41776
      ],
      [
       "2022-01-02",
       47352.56,
-      24203,
-      13411,
-      42127
+      24195,
+      13406,
+      42125
      ],
      [
       "2022-01-09",
       41886.5,
-      24405,
-      13523,
-      42478
+      24397,
+      13518,
+      42476
      ],
      [
       "2022-01-16",
       43168.86,
-      24608,
-      13635,
-      42831
+      24600,
+      13630,
+      42829
      ],
      [
       "2022-01-23",
       36271.05,
-      24812,
-      13749,
-      43187
+      24804,
+      13743,
+      43184
      ],
      [
       "2022-01-30",
       37983.51,
-      25018,
-      13863,
-      43545
+      25010,
+      13857,
+      43542
      ],
      [
       "2022-02-06",
       42358.23,
-      25225,
-      13977,
-      43905
+      25217,
+      13972,
+      43903
      ],
      [
       "2022-02-13",
       42195.59,
-      25434,
-      14093,
-      44268
+      25425,
+      14087,
+      44266
      ],
      [
       "2022-02-20",
       38551.62,
-      25643,
-      14209,
-      44634
+      25635,
+      14204,
+      44631
      ],
      [
       "2022-02-27",
       37664.78,
-      25855,
-      14326,
-      45002
+      25846,
+      14321,
+      44999
      ],
      [
       "2022-03-06",
       38399.34,
-      26068,
-      14444,
-      45372
+      26059,
+      14439,
+      45369
      ],
      [
       "2022-03-13",
       37808.32,
-      26282,
-      14563,
-      45745
+      26273,
+      14557,
+      45742
      ],
      [
       "2022-03-20",
       41294.72,
-      26498,
-      14683,
-      46120
+      26489,
+      14677,
+      46118
      ],
      [
       "2022-03-27",
       46777.21,
-      26715,
-      14803,
-      46498
+      26706,
+      14797,
+      46496
      ],
      [
       "2022-04-03",
       46440.54,
-      26933,
-      14924,
-      46879
+      26924,
+      14918,
+      46876
      ],
      [
       "2022-04-10",
       42264.46,
-      27153,
-      15046,
-      47262
+      27144,
+      15040,
+      47259
      ],
      [
       "2022-04-17",
       39704.78,
-      27375,
-      15169,
-      47648
+      27366,
+      15163,
+      47645
      ],
      [
       "2022-04-24",
       39511.65,
-      27598,
-      15292,
-      48036
+      27589,
+      15286,
+      48033
      ],
      [
       "2022-05-01",
       38459.23,
-      27823,
-      15417,
-      48427
+      27813,
+      15410,
+      48424
      ],
      [
       "2022-05-08",
       34058.91,
-      28049,
-      15542,
-      48820
+      28039,
+      15536,
+      48817
      ],
      [
       "2022-05-15",
       31182.62,
-      28276,
-      15668,
-      49216
+      28267,
+      15662,
+      49213
      ],
      [
       "2022-05-22",
       30331.88,
-      28505,
-      15795,
-      49615
+      28496,
+      15789,
+      49611
      ],
      [
       "2022-05-29",
       29430.07,
-      28736,
-      15923,
-      50016
+      28726,
+      15916,
+      50013
      ],
      [
       "2022-06-05",
       29915.41,
-      28968,
-      16051,
-      50420
+      28958,
+      16045,
+      50417
      ],
      [
       "2022-06-12",
       26830.28,
-      29201,
-      16181,
-      50827
+      29192,
+      16174,
+      50823
      ],
      [
       "2022-06-19",
       20492.3,
-      29437,
-      16311,
-      51236
+      29427,
+      16304,
+      51233
      ],
      [
       "2022-06-26",
       21066.62,
-      29673,
-      16442,
-      51648
+      29663,
+      16436,
+      51645
      ],
      [
       "2022-07-03",
       19276.51,
-      29912,
-      16574,
-      52063
+      29902,
+      16568,
+      52059
      ],
      [
       "2022-07-10",
       20831.27,
-      30152,
-      16707,
-      52480
+      30141,
+      16700,
+      52477
      ],
      [
       "2022-07-17",
       20827.89,
-      30393,
-      16841,
-      52901
+      30383,
+      16834,
+      52897
      ],
      [
       "2022-07-24",
       22653.36,
-      30636,
-      16976,
-      53324
+      30626,
+      16969,
+      53320
      ],
      [
       "2022-07-31",
       23356.17,
-      30881,
-      17111,
-      53750
+      30870,
+      17104,
+      53746
      ],
      [
       "2022-08-07",
       23153.66,
-      31127,
-      17248,
-      54178
+      31116,
+      17241,
+      54174
      ],
      [
       "2022-08-14",
       24314.2,
-      31375,
-      17385,
-      54610
+      31364,
+      17378,
+      54606
      ],
      [
       "2022-08-21",
       21554.0,
-      31624,
-      17523,
-      55044
+      31614,
+      17516,
+      55040
      ],
      [
       "2022-08-28",
       19673.54,
-      31875,
-      17662,
-      55481
+      31865,
+      17655,
+      55477
      ],
      [
       "2022-09-04",
       19961.91,
-      32128,
-      17803,
-      55921
+      32117,
+      17795,
+      55917
      ],
      [
       "2022-09-11",
       21732.77,
-      32383,
-      17943,
-      56364
+      32371,
+      17936,
+      56360
      ],
      [
       "2022-09-18",
       19427.1,
-      32639,
-      18085,
-      56809
+      32627,
+      18078,
+      56805
      ],
      [
       "2022-09-25",
       18793.16,
-      32896,
-      18228,
-      57258
+      32885,
+      18221,
+      57254
      ],
      [
       "2022-10-02",
       19015.29,
-      33156,
-      18372,
-      57709
+      33144,
+      18364,
+      57705
      ],
      [
       "2022-10-09",
       19428.37,
-      33417,
-      18517,
-      58164
+      33405,
+      18509,
+      58159
      ],
      [
       "2022-10-16",
       19261.75,
-      33680,
-      18662,
-      58621
+      33668,
+      18654,
+      58617
      ],
      [
       "2022-10-23",
       19565.41,
-      33944,
-      18809,
-      59081
+      33932,
+      18801,
+      59077
      ],
      [
       "2022-10-30",
       20616.7,
-      34210,
-      18956,
-      59545
+      34198,
+      18948,
+      59540
      ],
      [
       "2022-11-06",
       20946.8,
-      34478,
-      19105,
-      60011
+      34466,
+      19097,
+      60006
      ],
      [
       "2022-11-13",
       16320.5,
-      34748,
-      19254,
-      60480
+      34736,
+      19246,
+      60475
      ],
      [
       "2022-11-20",
       16246.84,
-      35019,
-      19404,
-      60952
+      35007,
+      19396,
+      60948
      ],
      [
       "2022-11-27",
       16436.07,
-      35292,
-      19556,
-      61428
+      35280,
+      19547,
+      61423
      ],
      [
       "2022-12-04",
       17121.71,
-      35567,
-      19708,
-      61906
+      35554,
+      19700,
+      61901
      ],
      [
       "2022-12-11",
       17094.36,
-      35843,
-      19861,
-      62387
+      35831,
+      19853,
+      62382
      ],
      [
       "2022-12-18",
       16776.12,
-      36122,
-      20015,
-      62872
+      36109,
+      20007,
+      62867
      ],
      [
       "2022-12-25",
       16824.84,
-      36402,
-      20171,
-      63359
+      36389,
+      20162,
+      63354
      ],
      [
       "2023-01-01",
       16606.75,
-      36684,
-      20327,
-      63850
+      36671,
+      20318,
+      63845
      ],
      [
       "2023-01-08",
       17059.24,
-      36967,
-      20484,
-      64344
+      36954,
+      20475,
+      64338
      ],
      [
       "2023-01-15",
       20876.01,
-      37253,
-      20642,
-      64841
+      37240,
+      20633,
+      64835
      ],
      [
       "2023-01-22",
       22716.28,
-      37540,
-      20801,
-      65341
+      37527,
+      20793,
+      65335
      ],
      [
       "2023-01-29",
       23775.0,
-      37829,
-      20962,
-      65844
+      37816,
+      20953,
+      65838
      ],
      [
       "2023-02-05",
       22957.23,
-      38120,
-      21123,
-      66350
+      38107,
+      21114,
+      66345
      ],
      [
       "2023-02-12",
       21772.14,
-      38413,
-      21285,
-      66860
+      38399,
+      21276,
+      66854
      ],
      [
       "2023-02-19",
       24366.99,
-      38708,
-      21448,
-      67373
+      38694,
+      21439,
+      67367
      ],
      [
       "2023-02-26",
       23542.1,
-      39004,
-      21613,
-      67889
+      38990,
+      21603,
+      67883
      ],
      [
       "2023-03-05",
       22419.82,
-      39302,
-      21778,
-      68408
+      39288,
+      21769,
+      68402
      ],
      [
       "2023-03-12",
       22065.98,
-      39603,
-      21944,
-      68931
+      39589,
+      21935,
+      68925
      ],
      [
       "2023-03-19",
       28185.2,
-      39905,
-      22112,
-      69456
+      39891,
+      22102,
+      69450
      ],
      [
       "2023-03-26",
       28049.39,
-      40209,
-      22280,
-      69986
+      40194,
+      22271,
+      69979
      ],
      [
       "2023-04-02",
       28162.0,
-      40515,
-      22450,
-      70518
+      40500,
+      22440,
+      70512
      ],
      [
       "2023-04-09",
       28357.81,
-      40822,
-      22620,
-      71054
+      40808,
+      22610,
+      71048
      ],
      [
       "2023-04-16",
       30312.93,
-      41132,
-      22792,
-      71593
+      41117,
+      22782,
+      71587
      ],
      [
       "2023-04-23",
       27604.69,
-      41444,
-      22964,
-      72135
+      41429,
+      22955,
+      72129
      ],
      [
       "2023-04-30",
       29362.09,
-      41757,
-      23138,
-      72681
+      41742,
+      23128,
+      72675
      ],
      [
       "2023-05-07",
       28761.74,
-      42073,
-      23313,
-      73230
+      42058,
+      23303,
+      73224
      ],
      [
       "2023-05-14",
       26918.26,
-      42391,
-      23489,
-      73783
+      42375,
+      23479,
+      73776
      ],
      [
       "2023-05-21",
       26777.1,
-      42710,
-      23666,
-      74339
+      42695,
+      23656,
+      74332
      ],
      [
       "2023-05-28",
       28097.52,
-      43031,
-      23844,
-      74899
+      43016,
+      23834,
+      74892
      ],
      [
       "2023-06-04",
       27158.25,
-      43355,
-      24023,
-      75462
+      43339,
+      24013,
+      75455
      ],
      [
       "2023-06-11",
       25906.83,
-      43680,
-      24204,
-      76028
+      43665,
+      24193,
+      76021
      ],
      [
       "2023-06-18",
       26353.96,
-      44008,
-      24385,
-      76598
+      43992,
+      24375,
+      76591
      ],
      [
       "2023-06-25",
       30467.44,
-      44337,
-      24568,
-      77171
+      44321,
+      24557,
+      77164
      ],
      [
       "2023-07-02",
       30594.22,
-      44669,
-      24751,
-      77748
+      44652,
+      24741,
+      77741
      ],
      [
       "2023-07-09",
       30163.22,
-      45002,
-      24936,
-      78329
+      44986,
+      24925,
+      78322
      ],
      [
       "2023-07-16",
       30249.77,
-      45338,
-      25122,
-      78913
+      45321,
+      25111,
+      78905
      ],
      [
       "2023-07-23",
       30066.57,
-      45675,
-      25309,
-      79500
+      45659,
+      25298,
+      79493
      ],
      [
       "2023-07-30",
       29262.84,
-      46015,
-      25497,
-      80092
+      45998,
+      25486,
+      80084
      ],
      [
       "2023-08-06",
       29048.04,
-      46357,
-      25687,
-      80687
+      46340,
+      25676,
+      80679
      ],
      [
       "2023-08-13",
       29286.12,
-      46701,
-      25877,
-      81285
+      46684,
+      25866,
+      81277
      ],
      [
       "2023-08-20",
       26176.47,
-      47047,
-      26069,
-      81887
+      47029,
+      26058,
+      81879
      ],
      [
       "2023-08-27",
       26086.36,
-      47395,
-      26262,
-      82493
+      47377,
+      26250,
+      82485
      ],
      [
       "2023-09-03",
       25962.55,
-      47745,
-      26456,
-      83102
+      47727,
+      26444,
+      83094
      ],
      [
       "2023-09-10",
       25831.46,
-      48097,
-      26651,
-      83716
+      48079,
+      26639,
+      83707
      ],
      [
       "2023-09-17",
       26502.43,
-      48452,
-      26847,
-      84332
+      48434,
+      26836,
+      84324
      ],
      [
       "2023-09-24",
       26286.64,
-      48808,
-      27045,
-      84953
+      48790,
+      27033,
+      84945
      ],
      [
       "2023-10-01",
       27950.15,
-      49167,
-      27244,
-      85577
+      49149,
+      27232,
+      85569
      ],
      [
       "2023-10-08",
       27936.33,
-      49528,
-      27444,
-      86206
+      49509,
+      27432,
+      86197
      ],
      [
       "2023-10-15",
       27130.31,
-      49891,
-      27645,
-      86837
+      49872,
+      27633,
+      86829
      ],
      [
       "2023-10-22",
       29984.16,
-      50256,
-      27847,
-      87473
+      50237,
+      27835,
+      87464
      ],
      [
       "2023-10-29",
       34574.34,
-      50623,
-      28051,
-      88113
+      50605,
+      28039,
+      88104
      ],
      [
       "2023-11-05",
       35105.04,
-      50993,
-      28256,
-      88756
+      50974,
+      28243,
+      88747
      ],
      [
       "2023-11-12",
       37053.34,
-      51365,
-      28462,
-      89403
+      51346,
+      28449,
+      89394
      ],
      [
       "2023-11-19",
       37442.73,
-      51739,
-      28669,
-      90054
+      51720,
+      28656,
+      90045
      ],
      [
       "2023-11-26",
       37482.71,
-      52115,
-      28878,
-      90709
+      52096,
+      28865,
+      90700
      ],
      [
       "2023-12-03",
       39978.22,
-      52494,
-      29087,
-      91368
+      52474,
+      29074,
+      91359
      ],
      [
       "2023-12-10",
       43732.71,
-      52875,
-      29298,
-      92031
+      52855,
+      29285,
+      92022
      ],
      [
       "2023-12-17",
       41428.67,
-      53258,
-      29511,
-      92698
+      53238,
+      29498,
+      92689
      ],
      [
       "2023-12-24",
       43097.81,
-      53643,
-      29724,
-      93369
+      53623,
+      29711,
+      93359
      ],
      [
       "2023-12-31",
       42217.16,
-      54031,
-      29939,
-      94044
+      54011,
+      29926,
+      94034
      ],
      [
       "2024-01-07",
       43844.2,
-      54421,
-      30155,
-      94722
+      54400,
+      30142,
+      94712
      ],
      [
       "2024-01-14",
       41888.15,
-      54813,
-      30372,
-      95405
+      54793,
+      30359,
+      95395
      ],
      [
       "2024-01-21",
       41537.11,
-      55208,
-      30591,
-      96092
+      55187,
+      30577,
+      96082
      ],
      [
       "2024-01-28",
       41983.02,
-      55605,
-      30811,
-      96783
+      55584,
+      30797,
+      96773
      ],
      [
       "2024-02-04",
       42576.29,
-      56004,
-      31032,
-      97478
+      55983,
+      31018,
+      97467
      ],
      [
       "2024-02-11",
       48200.8,
-      56406,
-      31255,
-      98177
+      56384,
+      31241,
+      98166
      ],
      [
       "2024-02-18",
       52148.06,
-      56810,
-      31479,
-      98880
+      56788,
+      31465,
+      98870
      ],
      [
       "2024-02-25",
       51746.48,
-      57216,
-      31704,
-      99587
+      57194,
+      31690,
+      99577
      ],
      [
       "2024-03-03",
       62991.44,
-      57625,
-      31930,
-      100299
+      57603,
+      31916,
+      100288
      ],
      [
       "2024-03-10",
       68882.25,
-      58036,
-      32158,
-      101015
+      58014,
+      32144,
+      101004
      ],
      [
       "2024-03-17",
       68285.09,
-      58449,
-      32387,
-      101734
+      58427,
+      32373,
+      101723
      ],
      [
       "2024-03-24",
       67289.57,
-      58865,
-      32618,
-      102458
+      58843,
+      32603,
+      102447
      ],
      [
       "2024-03-31",
       71227.45,
-      59284,
-      32850,
-      103187
+      59261,
+      32835,
+      103175
      ],
      [
       "2024-04-07",
       69392.68,
-      59705,
-      33083,
-      103919
+      59682,
+      33068,
+      103908
      ],
      [
       "2024-04-14",
       65648.81,
-      60128,
-      33317,
-      104656
+      60105,
+      33302,
+      104645
      ],
      [
       "2024-04-21",
       64968.19,
-      60554,
-      33553,
-      105397
+      60531,
+      33538,
+      105386
      ],
      [
       "2024-04-28",
       62978.58,
-      60982,
-      33791,
-      106143
+      60959,
+      33775,
+      106131
      ],
      [
       "2024-05-05",
       64067.6,
-      61413,
-      34029,
-      106892
+      61389,
+      34014,
+      106880
      ],
      [
       "2024-05-12",
       61431.27,
-      61846,
-      34269,
-      107646
+      61822,
+      34254,
+      107634
      ],
      [
       "2024-05-19",
       66259.47,
-      62282,
-      34511,
-      108405
+      62258,
+      34495,
+      108393
      ],
      [
       "2024-05-26",
       68445.01,
-      62720,
-      34754,
-      109168
+      62696,
+      34738,
+      109155
      ],
      [
       "2024-06-02",
       67805.49,
-      63161,
-      34998,
-      109935
+      63137,
+      34982,
+      109923
      ],
      [
       "2024-06-09",
       69644.02,
-      63604,
-      35244,
-      110707
+      63580,
+      35228,
+      110694
      ],
      [
       "2024-06-16",
       66622.6,
-      64050,
-      35491,
-      111483
+      64026,
+      35475,
+      111470
      ],
      [
       "2024-06-23",
       63345.02,
-      64499,
-      35739,
-      112264
+      64474,
+      35723,
+      112251
      ],
      [
       "2024-06-30",
       62763.28,
-      64950,
-      35989,
-      113049
+      64925,
+      35973,
+      113036
      ],
      [
       "2024-07-07",
       56112.57,
-      65403,
-      36241,
-      113838
+      65378,
+      36224,
+      113825
      ],
      [
       "2024-07-14",
       61015.03,
-      65860,
-      36493,
-      114632
+      65834,
+      36477,
+      114619
      ],
      [
       "2024-07-21",
       68056.62,
-      66319,
-      36748,
-      115431
+      66293,
+      36731,
+      115418
      ],
      [
       "2024-07-28",
       68170.67,
-      66780,
-      37003,
-      116234
+      66754,
+      36987,
+      116221
      ],
      [
       "2024-08-04",
       58306.26,
-      67244,
-      37261,
-      117042
+      67218,
+      37244,
+      117028
      ],
      [
       "2024-08-11",
       58836.1,
-      67711,
-      37519,
-      117855
+      67685,
+      37502,
+      117841
      ],
      [
       "2024-08-18",
       58793.21,
-      68180,
-      37779,
-      118672
+      68154,
+      37762,
+      118658
      ],
      [
       "2024-08-25",
       64498.02,
-      68653,
-      38041,
-      119493
+      68626,
+      38024,
+      119479
      ],
      [
       "2024-09-01",
       57349.08,
-      69127,
-      38304,
-      120320
+      69100,
+      38287,
+      120306
      ],
      [
       "2024-09-08",
       54859.26,
-      69605,
-      38569,
-      121151
+      69578,
+      38551,
+      121136
      ],
      [
       "2024-09-15",
       59129.92,
-      70085,
-      38835,
-      121987
+      70058,
+      38817,
+      121972
      ],
      [
       "2024-09-22",
       63571.95,
-      70568,
-      39102,
-      122827
+      70540,
+      39084,
+      122813
      ],
      [
       "2024-09-29",
       65617.76,
-      71054,
-      39371,
-      123673
+      71026,
+      39353,
+      123658
      ],
      [
       "2024-10-06",
       62789.88,
-      71542,
-      39642,
-      124523
+      71514,
+      39624,
+      124508
      ],
      [
       "2024-10-13",
       62759.43,
-      72033,
-      39914,
-      125378
+      72005,
+      39896,
+      125362
      ],
      [
       "2024-10-20",
       69012.35,
-      72527,
-      40188,
-      126237
+      72499,
+      40169,
+      126222
      ],
      [
       "2024-10-27",
       68000.15,
-      73024,
-      40463,
-      127102
+      72995,
+      40444,
+      127086
      ],
      [
       "2024-11-03",
       68742.75,
-      73523,
-      40740,
-      127971
+      73494,
+      40721,
+      127956
      ],
      [
       "2024-11-10",
       80409.29,
-      74026,
-      41018,
-      128846
+      73997,
+      40999,
+      128830
      ],
      [
       "2024-11-17",
       89732.97,
-      74531,
-      41298,
-      129725
+      74501,
+      41279,
+      129709
      ],
      [
       "2024-11-24",
       97980.21,
-      75039,
-      41580,
-      130609
+      75009,
+      41560,
+      130593
      ],
      [
       "2024-12-01",
       97469.6,
-      75550,
-      41863,
-      131498
+      75520,
+      41843,
+      131482
      ],
      [
       "2024-12-08",
       100798.98,
-      76063,
-      42147,
-      132392
+      76033,
+      42128,
+      132376
      ],
      [
       "2024-12-15",
       104551.37,
-      76580,
-      42434,
-      133291
+      76549,
+      42414,
+      133275
      ],
      [
       "2024-12-22",
       95149.11,
-      77099,
-      42721,
-      134195
+      77069,
+      42701,
+      134178
      ],
      [
       "2024-12-29",
       93457.58,
-      77622,
-      43011,
-      135104
+      77591,
+      42991,
+      135087
      ],
      [
       "2025-01-05",
       98414.81,
-      78147,
-      43302,
-      136019
+      78116,
+      43282,
+      136001
      ],
      [
       "2025-01-12",
       94353.78,
-      78675,
-      43594,
-      136938
+      78644,
+      43574,
+      136920
      ],
      [
       "2025-01-19",
       100954.57,
-      79206,
-      43889,
-      137862
+      79174,
+      43868,
+      137845
      ],
      [
       "2025-01-26",
       102833.37,
-      79740,
-      44185,
-      138792
+      79708,
+      44164,
+      138774
      ],
      [
       "2025-02-02",
       97424.78,
-      80277,
-      44482,
-      139726
+      80245,
+      44461,
+      139708
      ],
      [
       "2025-02-09",
       96309.75,
-      80817,
-      44781,
-      140666
+      80785,
+      44760,
+      140648
      ],
      [
       "2025-02-16",
       96182.27,
-      81360,
-      45082,
-      141611
+      81327,
+      45061,
+      141593
      ],
      [
       "2025-02-23",
       96091.63,
-      81906,
-      45385,
-      142561
+      81873,
+      45363,
+      142543
      ],
      [
       "2025-03-02",
       94328.01,
-      82455,
-      45689,
-      143517
+      82422,
+      45667,
+      143498
      ],
      [
       "2025-03-09",
       80647.8,
-      83007,
-      45995,
-      144477
+      82973,
+      45973,
+      144459
      ],
      [
       "2025-03-16",
       82492.1,
-      83562,
-      46302,
-      145443
+      83528,
+      46280,
+      145424
      ],
      [
       "2025-03-23",
       85760.88,
-      84120,
-      46611,
-      146415
+      84086,
+      46589,
+      146395
      ],
      [
       "2025-03-30",
       82216.47,
-      84681,
-      46922,
-      147391
+      84647,
+      46900,
+      147372
      ],
      [
       "2025-04-06",
       77949.09,
-      85245,
-      47235,
-      148373
+      85211,
+      47213,
+      148354
      ],
      [
       "2025-04-13",
       83568.95,
-      85812,
-      47549,
-      149361
+      85777,
+      47527,
+      149341
      ],
      [
       "2025-04-20",
       85101.75,
-      86382,
-      47865,
-      150353
+      86348,
+      47843,
+      150333
      ],
      [
       "2025-04-27",
       93812.88,
-      86956,
-      48183,
-      151351
+      86921,
+      48160,
+      151331
      ],
      [
       "2025-05-04",
       94377.79,
-      87533,
-      48503,
-      152355
+      87497,
+      48480,
+      152335
      ],
      [
       "2025-05-11",
       103976.14,
-      88112,
-      48824,
-      153364
+      88077,
+      48801,
+      153343
      ],
      [
       "2025-05-18",
       106015.69,
-      88695,
-      49147,
-      154379
+      88659,
+      49123,
+      154358
      ],
      [
       "2025-05-25",
       108914.88,
-      89281,
-      49471,
-      155399
+      89245,
+      49448,
+      155378
      ],
      [
       "2025-06-01",
       105750.16,
-      89870,
-      49798,
-      156424
+      89834,
+      49774,
+      156403
      ],
      [
       "2025-06-08",
       105727.74,
-      90463,
-      50126,
-      157455
+      90426,
+      50102,
+      157434
      ],
      [
       "2025-06-15",
       105512.8,
-      91058,
-      50456,
-      158492
+      91021,
+      50432,
+      158471
      ],
      [
       "2025-06-22",
       100899.23,
-      91657,
-      50788,
-      159534
+      91620,
+      50764,
+      159513
      ],
      [
       "2025-06-29",
       108360.9,
-      92259,
-      51122,
-      160582
+      92222,
+      51097,
+      160560
      ],
      [
       "2025-07-06",
       109180.01,
-      92865,
-      51457,
-      161636
+      92827,
+      51433,
+      161614
      ],
      [
       "2025-07-13",
       118899.74,
-      93473,
-      51794,
-      162695
+      93435,
+      51770,
+      162673
      ],
      [
       "2025-07-20",
       117305.68,
-      94085,
-      52133,
-      163760
+      94047,
+      52109,
+      163738
      ],
      [
       "2025-07-27",
       119438.16,
-      94700,
-      52474,
-      164831
+      94662,
+      52449,
+      164808
      ],
      [
       "2025-08-03",
       114263.69,
-      95319,
-      52817,
-      165908
+      95280,
+      52792,
+      165885
      ],
      [
       "2025-08-10",
       119189.2,
-      95941,
-      53162,
-      166990
+      95901,
+      53136,
+      166967
      ],
      [
       "2025-08-17",
       117601.95,
-      96566,
-      53508,
-      168078
+      96526,
+      53482,
+      168054
      ],
      [
       "2025-08-24",
       113516.12,
-      97194,
-      53856,
-      169172
+      97154,
+      53830,
+      169148
      ],
      [
       "2025-08-31",
       108316.45,
-      97826,
-      54206,
-      170272
+      97786,
+      54180,
+      170248
      ],
      [
       "2025-09-07",
       111307.78,
-      98461,
-      54558,
-      171377
+      98421,
+      54532,
+      171353
      ],
      [
       "2025-09-14",
       115395.93,
-      99100,
-      54912,
-      172489
+      99059,
+      54886,
+      172464
      ],
      [
       "2025-09-21",
       115320.86,
-      99742,
-      55268,
-      173606
+      99701,
+      55241,
+      173581
      ],
      [
       "2025-09-28",
       112170.01,
-      100387,
-      55625,
-      174729
+      100346,
+      55599,
+      174705
      ],
      [
       "2025-10-05",
       123523.77,
-      101036,
-      55985,
-      175859
+      100994,
+      55958,
+      175834
      ],
      [
       "2025-10-12",
       115152.92,
-      101688,
-      56346,
-      176994
+      101646,
+      56319,
+      176969
      ],
      [
       "2025-10-19",
       108706.66,
-      102344,
-      56710,
-      178135
+      102302,
+      56682,
+      178110
      ],
      [
       "2025-10-26",
       114557.1,
-      103003,
-      57075,
-      179283
+      102961,
+      57047,
+      179257
      ],
      [
       "2025-11-02",
       110389.17,
-      103666,
-      57442,
-      180436
+      103623,
+      57414,
+      180410
      ],
      [
       "2025-11-09",
       104685.55,
-      104332,
-      57811,
-      181596
+      104289,
+      57783,
+      181570
      ],
      [
       "2025-11-16",
       94182.31,
-      105002,
-      58183,
-      182762
+      104958,
+      58154,
+      182735
      ],
      [
       "2025-11-23",
       86872.45,
-      105675,
-      58556,
-      183933
+      105631,
+      58527,
+      183907
      ],
      [
       "2025-11-30",
       90607.7,
-      106352,
-      58931,
-      185111
+      106308,
+      58902,
+      185084
      ],
      [
       "2025-12-07",
       90067.85,
-      107032,
-      59308,
-      186296
+      106988,
+      59279,
+      186268
      ],
      [
       "2025-12-14",
       88096.38,
-      107716,
-      59687,
-      187486
+      107671,
+      59658,
+      187459
      ],
      [
       "2025-12-21",
       88533.43,
-      108404,
-      60068,
-      188683
+      108359,
+      60038,
+      188655
      ],
      [
       "2025-12-28",
       87747.65,
-      109095,
-      60450,
-      189886
+      109049,
+      60421,
+      189858
      ],
      [
       "2026-01-04",
       91359.76,
-      109790,
-      60835,
-      191095
+      109744,
+      60806,
+      191067
      ],
      [
       "2026-01-11",
       90717.21,
-      110488,
-      61222,
-      192310
+      110442,
+      61193,
+      192282
      ],
      [
       "2026-01-18",
       94261.33,
-      111190,
-      61611,
-      193532
+      111143,
+      61581,
+      193504
      ],
      [
       "2026-01-25",
       86445.67,
-      111896,
-      62002,
-      194761
+      111849,
+      61972,
+      194732
      ],
      [
       "2026-02-01",
       76911.05,
-      112605,
-      62396,
-      195995
+      112558,
+      62365,
+      195966
      ],
      [
       "2026-02-08",
       70522.59,
-      113318,
-      62791,
-      197236
+      113271,
+      62760,
+      197207
      ],
      [
       "2026-02-15",
       68629.96,
-      114035,
-      63188,
-      198484
+      113987,
+      63157,
+      198454
      ],
      [
       "2026-02-22",
       67550.02,
-      114756,
-      63587,
-      199738
+      114707,
+      63556,
+      199708
      ],
      [
       "2026-03-01",
       65733.52,
-      115480,
-      63988,
-      200999
+      115431,
+      63957,
+      200968
      ],
      [
       "2026-03-08",
       66202.7,
-      116208,
-      64392,
-      202266
+      116159,
+      64360,
+      202235
      ],
      [
       "2026-03-15",
       72712.15,
-      116939,
-      64797,
-      203539
+      116890,
+      64765,
+      203509
      ],
      [
       "2026-03-22",
       68018.15,
-      117675,
-      65205,
-      204820
+      117625,
+      65173,
+      204789
      ],
      [
       "2026-03-29",
       65966.75,
-      118414,
-      65614,
-      206107
+      118364,
+      65582,
+      206075
      ],
      [
       "2026-04-05",
       68921.81,
-      119158,
-      66026,
-      207400
+      119107,
+      65994,
+      207368
      ],
      [
       "2026-04-12",
       70685.37,
-      119905,
-      66440,
-      208700
+      119854,
+      66407,
+      208668
      ],
      [
       "2026-04-19",
       73905.2,
-      120655,
-      66856,
-      210007
+      120604,
+      66823,
+      209975
      ],
      [
       "2026-04-26",
       78538.77,
-      121410,
-      67274,
-      211321
+      121359,
+      67241,
+      211288
      ],
      [
       "2026-05-03",
       78649.17,
-      122169,
-      67695,
-      212641
+      122117,
+      67661,
+      212608
      ],
      [
       "2026-05-10",
       82256.78,
-      122931,
-      68117,
-      213968
+      122879,
+      68084,
+      213935
      ],
      [
       "2026-05-17",
       77497.7,
-      123698,
-      68542,
-      215302
+      123645,
+      68508,
+      215269
      ],
      [
       "2026-05-24",
       76950.99,
-      124468,
-      68969,
-      216643
+      124415,
+      68935,
+      216609
      ],
      [
       "2026-05-31",
       73599.56,
-      125242,
-      69398,
-      217991
+      125189,
+      69363,
+      217957
      ],
      [
       "2026-06-07",
       63158.25,
-      126020,
-      69829,
-      219345
+      125967,
+      69794,
+      219311
      ],
      [
       "2026-06-14",
       65615.33,
-      126802,
-      70262,
-      220706
+      126748,
+      70228,
+      220672
      ],
      [
       "2026-06-21",
       63365.44,
-      127589,
-      70698,
-      222075
+      127534,
+      70663,
+      222040
      ],
      [
       "2026-06-28",
       59516.67,
-      128379,
-      71136,
-      223450
+      128324,
+      71100,
+      223415
      ],
      [
       "2026-07-05",
       63619.88,
-      129173,
-      71576,
-      224832
+      129118,
+      71540,
+      224797
      ],
      [
       "2026-07-12",
       63752.27,
-      129971,
-      72018,
-      226222
+      129915,
+      71982,
+      226186
      ],
      [
       "2026-07-19",
       64653.05,
-      130773,
-      72463,
-      227618
+      130717,
+      72427,
+      227582
      ],
      [
       "2026-07-26",
       65328.79,
-      131580,
-      72910,
-      229022
+      131523,
+      72873,
+      228985
      ],
      [
       "2026-08-02",
       63445.68,
-      132390,
-      73359,
-      230432
+      132333,
+      73322,
+      230396
      ],
      [
       "2026-08-09",
       64864.93,
-      133205,
-      73810,
-      231850
+      133147,
+      73773,
+      231813
      ],
      [
       "2026-08-16",
       62818.41,
-      134023,
-      74264,
-      233275
+      133966,
+      74226,
+      233238
      ],
      [
       "2026-08-23",
       77593.03,
-      134846,
-      74719,
-      234707
+      134788,
+      74682,
+      234669
      ],
      [
       "2026-08-30",
       77689.19,
-      135673,
-      75178,
-      236146
+      135615,
+      75140,
+      236108
      ],
      [
       "2026-09-06",
       80319.97,
-      136504,
-      75638,
-      237593
+      136445,
+      75600,
+      237555
      ],
      [
       "2026-09-13",
       76759.26,
-      137339,
-      76101,
-      239047
+      137280,
+      76063,
+      239008
      ],
      [
       "2026-09-20",
       81194.74,
-      138179,
-      76566,
-      240508
+      138119,
+      76528,
+      240469
      ],
      [
       "2026-09-27",
       84392.47,
-      139023,
-      77034,
-      241976
+      138962,
+      76995,
+      241937
      ],
      [
       "2026-10-04",
       86520.8,
-      139871,
-      77504,
-      243452
+      139810,
+      77465,
+      243413
      ],
      [
       "2026-10-11",
       83636.61,
-      140723,
-      77976,
-      244935
+      140662,
+      77937,
+      244896
      ],
      [
       "2026-10-18",
       81935.17,
-      141579,
-      78450,
-      246426
+      141518,
+      78411,
+      246386
      ],
      [
       "2026-10-25",
       80038.91,
-      142440,
-      78927,
-      247924
+      142378,
+      78887,
+      247884
      ],
      [
       "2026-11-01",
       78135.08,
-      143305,
-      79406,
-      249430
+      143243,
+      79367,
+      249389
      ],
      [
       "2026-11-08",
       74967.26,
-      144174,
-      79888,
-      250943
+      144111,
+      79848,
+      250902
      ],
      [
       "2026-11-15",
       65189.11,
-      145048,
-      80372,
-      252464
+      144985,
+      80332,
+      252422
      ],
      [
       "2026-11-22",
       61103.71,
-      145926,
-      80859,
-      253992
+      145862,
+      80818,
+      253950
      ],
      [
       "2026-11-29",
       59675.08,
-      146808,
-      81348,
-      255528
+      146744,
+      81307,
+      255485
      ],
      [
-      "2026-12-02",
-      58913.25,
-      147188,
-      81558,
-      256188
+      "2026-12-03",
+      52984.74,
+      147250,
+      81587,
+      256366
      ]
     ],
     "cycles": [
@@ -14617,8 +14617,8 @@
         0.9141
        ],
        [
-        956,
-        0.9076
+        957,
+        0.8163
        ]
       ]
      }
@@ -14634,7 +14634,7 @@
    "clock": {
     "ath": 124824.453666861,
     "ath_date": "2025-10-06",
-    "drawdown": -52.8031204680086,
+    "drawdown": -57.55259842650884,
     "halving": "2024-04-20",
     "next_halving": "2028-04-15",
     "prior_drawdowns": [
@@ -14642,9 +14642,9 @@
      -84,
      -77
     ],
-    "since_ath": 422,
-    "since_halving": 956,
-    "since_low": 1472,
+    "since_ath": 423,
+    "since_halving": 957,
+    "since_low": 1473,
     "window_halving": [
      "2026-06-06",
      "2026-10-31"
@@ -14654,7 +14654,7 @@
      "2026-10-28"
     ]
    },
-   "generated": "2026-12-04T04:40+07:00",
+   "generated": "2026-12-04T18:09+07:00",
    "groups": [
     [
      "onchain",
@@ -14688,12 +14688,12 @@
     "state": "split"
    },
    "lean_gap": 4,
-   "read": "7 of 22 scored indicators lean bull, 5 bear, 10 neutral: a split, as close to a coin flip as the rules get. Bull: weekly RSI, monthly RSI, the cycle clock, the 200-week average, the regression position, fear and greed, the 50/200 cross. Bear: stablecoin supply, section 6 positioning, the dollar, the 50-week average, the support band. Resets still missing: Puell multiple, MVRV, the Mayer multiple, the drawdown, the one-year return, Pi Cycle. One reset is already in: price tagged the 200-week average at 0.86 on 2 Dec 2026, 7 weeks at or under the line. Clock: 956 days since the halving, 53% below the high of 6 Oct.",
+   "read": "8 of 22 scored indicators lean bull, 5 bear, 9 neutral: a split, as close to a coin flip as the rules get. Bull: weekly RSI, monthly RSI, the cycle clock, the Mayer multiple, the 200-week average, the regression position, fear and greed, the 50/200 cross. Bear: stablecoin supply, section 6 positioning, the dollar, the 50-week average, the support band. Resets still missing: Puell multiple, MVRV, the drawdown, the one-year return, Pi Cycle. One reset is already in: price tagged the 200-week average at 0.77 on 3 Dec 2026, 7 weeks at or under the line. Clock: 957 days since the halving, 58% below the high of 6 Oct.",
    "rows": [
     {
      "bear": "over 2.0 (the 2021 and 2025 tops; earlier tops were higher)",
      "bull": "under 0.5 (issuance value at a cycle low)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics IssTotUSD",
      "freq": "d",
      "group": "onchain",
@@ -14703,8 +14703,8 @@
       "bull": 0.5
      },
      "name": "Puell multiple",
-     "now": 0.805,
-     "now_t": "0.80",
+     "now": 0.67,
+     "now_t": "0.67",
      "read": "Between the reset band and the top zone; the 2022 low read 0.43.",
      "short": "Puell multiple",
      "spark": [
@@ -14759,7 +14759,7 @@
       1.033,
       0.899,
       0.718,
-      0.805
+      0.67
      ],
      "src": "Coin Metrics IssTotUSD",
      "unit": "x",
@@ -14769,7 +14769,7 @@
     {
      "bear": "at or over 2.5 (the 2021 tops; 2025 peaked at 2.3)",
      "bull": "at or under 1.0 (price below the average cost basis)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics CapMVRVCur",
      "freq": "d",
      "group": "onchain",
@@ -14779,8 +14779,8 @@
       "bull": 1.0
      },
      "name": "MVRV (market cap to realized cap)",
-     "now": 1.116,
-     "now_t": "1.12 (z 0.2)",
+     "now": 1.011,
+     "now_t": "1.01 (z 0.0)",
      "read": "Above cost basis, below the top zone; the lows read 0.56 to 1.00.",
      "short": "MVRV",
      "spark": [
@@ -14835,18 +14835,18 @@
       1.214,
       1.148,
       1.127,
-      1.116
+      1.011
      ],
      "src": "Coin Metrics CapMVRVCur",
      "unit": "x",
      "vote": 0,
      "word": "Neutral",
-     "z": 0.2
+     "z": 0.02
     },
     {
      "bear": "at or over 30 (the 2021 and 2025 tops)",
      "bull": "at or under 7 (the 2018 to 2022 lows)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics IssTotUSD, FeeTotNtv",
      "freq": "d",
      "group": "onchain",
@@ -14856,8 +14856,8 @@
       "bull": 7.0
      },
      "name": "ThermoCap multiple",
-     "now": 11.749,
-     "now_t": "11.7",
+     "now": 10.564,
+     "now_t": "10.6",
      "read": "Between the lows' band (5 to 7) and the tops' band (29 and up).",
      "short": "ThermoCap multiple",
      "spark": [
@@ -14912,7 +14912,7 @@
       13.057,
       12.215,
       11.909,
-      11.749
+      10.564
      ],
      "src": "Coin Metrics IssTotUSD, FeeTotNtv",
      "unit": "x",
@@ -14922,16 +14922,16 @@
     {
      "bear": "percentile 80 or over (coins moving to exchanges)",
      "bull": "three-year percentile 20 or under (coins leaving exchanges)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics FlowInExNtv, FlowOutExNtv",
      "freq": "d",
      "group": "onchain",
      "key": "exflow",
      "lines": {},
      "name": "Exchange net flow, 30 days, share of supply",
-     "now": -0.05,
-     "now_t": "-0.05% (pct 56)",
-     "pct": 56,
+     "now": 0.021,
+     "now_t": "+0.02% (pct 69)",
+     "pct": 69,
      "read": "Exchange flows are inside their usual range.",
      "short": "exchange flows",
      "spark": [
@@ -14986,7 +14986,7 @@
       -0.347,
       -0.448,
       -0.265,
-      -0.05
+      0.021
      ],
      "src": "Coin Metrics FlowInExNtv, FlowOutExNtv",
      "unit": "%",
@@ -14996,7 +14996,7 @@
     {
      "bear": "70 or over",
      "bull": "35 or under (every cycle low read 28 to 33)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics PriceUSD, weekly closes",
      "freq": "d",
      "group": "onchain",
@@ -15006,8 +15006,8 @@
       "bull": 35.0
      },
      "name": "Weekly RSI (14)",
-     "now": 33.745,
-     "now_t": "34",
+     "now": 29.808,
+     "now_t": "30",
      "read": "Weekly momentum has washed out to where every cycle low was made.",
      "short": "weekly RSI",
      "spark": [
@@ -15062,7 +15062,7 @@
       38.6,
       35.4,
       34.3,
-      33.7
+      29.8
      ],
      "src": "Coin Metrics PriceUSD, weekly closes",
      "unit": "",
@@ -15072,7 +15072,7 @@
     {
      "bear": "75 or over",
      "bull": "45 or under (2015, 2018 and 2022 lows)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics PriceUSD, monthly closes",
      "freq": "d",
      "group": "onchain",
@@ -15082,8 +15082,8 @@
       "bull": 45.0
      },
      "name": "Monthly RSI (14)",
-     "now": 42.43,
-     "now_t": "42",
+     "now": 40.274,
+     "now_t": "40",
      "read": "Monthly momentum has cooled to the 2015, 2018 and 2022 lows' level.",
      "short": "monthly RSI",
      "spark": [
@@ -15122,7 +15122,7 @@
       53.3,
       50.2,
       42.7,
-      42.4
+      40.3
      ],
      "src": "Coin Metrics PriceUSD, monthly closes",
      "unit": "",
@@ -15135,7 +15135,7 @@
      "clock": {
       "ath": 124824.453666861,
       "ath_date": "2025-10-06",
-      "drawdown": -52.8031204680086,
+      "drawdown": -57.55259842650884,
       "halving": "2024-04-20",
       "next_halving": "2028-04-15",
       "prior_drawdowns": [
@@ -15143,9 +15143,9 @@
        -84,
        -77
       ],
-      "since_ath": 422,
-      "since_halving": 956,
-      "since_low": 1472,
+      "since_ath": 423,
+      "since_halving": 957,
+      "since_low": 1473,
       "window_halving": [
        "2026-06-06",
        "2026-10-31"
@@ -15155,15 +15155,15 @@
        "2026-10-28"
       ]
      },
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "calendar rule from the halving dates",
      "freq": "d",
      "group": "cycle",
      "key": "clock",
      "lines": {},
      "name": "Cycle clock (days since the halving)",
-     "now": 956,
-     "now_t": "956 days",
+     "now": 957,
+     "now_t": "957 days",
      "read": "Past the window the prior lows fell in (6 Jun to 31 Oct 2026); a low later than every prior cycle.",
      "short": "the cycle clock",
      "spark": [],
@@ -15175,7 +15175,7 @@
     {
      "bear": "under 40%",
      "bull": "70% or more (the shallowest cycle low was 71%)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics PriceUSD",
      "freq": "d",
      "group": "cycle",
@@ -15185,63 +15185,63 @@
       "bull": 70.0
      },
      "name": "Drawdown from the all-time high",
-     "now": 52.803,
-     "now_t": "53% from 125k",
+     "now": 57.553,
+     "now_t": "58% from 125k",
      "read": "Deeper than a correction, shallower than the prior lows (85%, 84%, 77%).",
      "short": "the drawdown",
      "spark": [
-      26.1,
-      25.8,
-      31.6,
-      30.1,
-      29.0,
-      27.0,
+      28.5,
+      27.6,
+      29.4,
+      30.0,
+      27.9,
+      27.5,
       23.5,
-      28.4,
-      32.3,
-      49.1,
-      46.9,
-      46.4,
-      45.9,
-      43.1,
+      28.3,
+      32.7,
+      43.4,
+      44.8,
+      45.5,
+      47.2,
+      45.3,
+      43.2,
       43.5,
-      44.0,
-      44.9,
+      47.0,
       46.4,
-      42.5,
-      39.8,
-      37.3,
-      38.9,
-      35.9,
-      35.0,
-      37.8,
-      41.1,
-      49.0,
-      49.1,
-      49.7,
-      52.0,
-      50.8,
-      49.4,
-      48.9,
-      47.9,
-      48.1,
-      48.6,
-      49.2,
-      41.5,
-      35.7,
-      34.9,
-      38.6,
-      38.8,
-      32.4,
-      32.1,
-      34.5,
-      34.2,
-      34.9,
+      41.6,
+      38.2,
+      38.0,
       37.4,
+      35.8,
+      36.7,
+      39.5,
+      41.3,
+      51.2,
+      49.1,
+      49.3,
+      52.0,
+      49.9,
+      48.6,
+      48.8,
+      48.6,
+      49.6,
+      48.0,
+      49.6,
+      37.2,
+      37.7,
+      36.2,
+      38.2,
+      35.2,
+      32.7,
+      32.3,
+      33.9,
+      34.7,
+      35.2,
+      38.2,
       39.3,
-      42.9,
-      50.4,
-      51.6
+      45.4,
+      52.9,
+      52.1
      ],
      "src": "Coin Metrics PriceUSD",
      "unit": "%",
@@ -15251,7 +15251,7 @@
     {
      "bear": "plus 100% or better",
      "bull": "minus 50% or worse (every cycle low was under minus 70%)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics PriceUSD",
      "freq": "d",
      "group": "cycle",
@@ -15261,8 +15261,8 @@
       "bull": -50.0
      },
      "name": "One-year return",
-     "now": -35.634,
-     "now_t": "-36%",
+     "now": -43.398,
+     "now_t": "-43%",
      "read": "The one-year return is between the lows' reset (under minus 50%) and the top zone (plus 100%).",
      "short": "the one-year return",
      "spark": [
@@ -15317,7 +15317,7 @@
       -31.8,
       -27.9,
       -34.3,
-      -35.6
+      -43.4
      ],
      "src": "Coin Metrics PriceUSD",
      "unit": "%",
@@ -15327,7 +15327,7 @@
     {
      "bear": "at or over 1.5 (the April 2021 top; the last two tops read 1.47 and 1.18, so this line would have missed them)",
      "bull": "at or under 0.8 (every cycle low read 0.40 to 0.71)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics PriceUSD",
      "freq": "d",
      "group": "stretch",
@@ -15337,9 +15337,9 @@
       "bull": 0.8
      },
      "name": "Mayer multiple (price to the 200-day average)",
-     "now": 0.826,
-     "now_t": "0.83 (pct 19)",
-     "read": "Between the lows' band (every cycle low read under 0.72) and the top zone (1.5); the last two tops read 1.47 and 1.18.",
+     "now": 0.744,
+     "now_t": "0.74 (pct 12)",
+     "read": "Price is at or under 0.8 times its 200-day average, the band every cycle low was made in (0.40 to 0.71).",
      "short": "the Mayer multiple",
      "spark": [
       0.81,
@@ -15393,21 +15393,21 @@
       0.89,
       0.84,
       0.83,
-      0.83
+      0.74
      ],
      "src": "Coin Metrics PriceUSD",
      "unit": "x",
-     "vote": 0,
-     "word": "Neutral"
+     "vote": 1,
+     "word": "Bull"
     },
     {
      "bear": "at or over 2.3 (the 2025 top; earlier tops reached 3.7 to 15.4)",
      "bull": "at or under 1.00 (the cycle floor: every cycle has touched or broken it)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Coin Metrics PriceUSD, weekly closes",
      "floor": {
-      "min": 0.86,
-      "min_date": "2026-12-02",
+      "min": 0.77,
+      "min_date": "2026-12-03",
       "tagged": true,
       "weeks": 7
      },
@@ -15419,9 +15419,9 @@
       "bull": 1.0
      },
      "name": "Price against the 200-week average",
-     "now": 0.86,
-     "now_t": "0.86",
-     "read": "Price is at or under the 200-week average, the line every cycle low has touched or broken. The floor was tagged this cycle: 0.86 on 2 Dec 2026, 7 weeks at or under the line.",
+     "now": 0.774,
+     "now_t": "0.77",
+     "read": "Price is at or under the 200-week average, the line every cycle low has touched or broken. The floor was tagged this cycle: 0.77 on 3 Dec 2026, 7 weeks at or under the line.",
      "short": "the 200-week average",
      "spark": [
       1.56,
@@ -15475,7 +15475,7 @@
       0.96,
       0.9,
       0.87,
-      0.86
+      0.77
      ],
      "src": "Coin Metrics PriceUSD, weekly closes",
      "unit": "x",
@@ -15486,73 +15486,73 @@
      "b": 5.63,
      "bear": "percentile 80 or over",
      "bull": "percentile 20 or under of all residuals since 2010",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "our fit on Coin Metrics PriceUSD, not a target",
      "freq": "d",
      "group": "stretch",
      "key": "risk",
      "lines": {
-      "bear": 0.5542031229346858,
-      "bull": -0.5903943597721697
+      "bear": 0.5544740360468516,
+      "bull": -0.5904630517077987
      },
      "name": "Log regression residual since 2010",
-     "now": 2.09,
-     "now_t": "pct 2 (-0.92)",
+     "now": 1.387,
+     "now_t": "pct 1 (-1.02)",
      "read": "Price sits in the bottom fifth of its distance from the long-run fit: where prior lows sat. Our own fit, a cycle position, not a target.",
      "short": "the regression position",
      "spark": [
-      -0.15,
-      -0.15,
-      -0.24,
+      -0.18,
+      -0.17,
+      -0.2,
       -0.22,
-      -0.21,
-      -0.19,
+      -0.2,
+      -0.2,
       -0.15,
       -0.22,
-      -0.28,
-      -0.58,
-      -0.54,
-      -0.54,
-      -0.53,
-      -0.49,
+      -0.29,
+      -0.47,
       -0.5,
       -0.52,
-      -0.54,
-      -0.57,
-      -0.51,
-      -0.47,
-      -0.44,
-      -0.47,
-      -0.43,
-      -0.42,
-      -0.47,
+      -0.56,
       -0.53,
-      -0.68,
-      -0.69,
-      -0.71,
-      -0.76,
-      -0.74,
+      -0.5,
+      -0.51,
+      -0.58,
+      -0.58,
+      -0.49,
+      -0.45,
+      -0.45,
+      -0.44,
+      -0.43,
+      -0.45,
+      -0.5,
+      -0.53,
       -0.72,
+      -0.69,
+      -0.7,
+      -0.76,
       -0.72,
       -0.7,
       -0.71,
-      -0.73,
+      -0.72,
+      -0.74,
+      -0.72,
       -0.75,
-      -0.61,
-      -0.52,
-      -0.52,
-      -0.58,
-      -0.59,
-      -0.5,
-      -0.5,
-      -0.54,
       -0.54,
       -0.56,
-      -0.6,
+      -0.54,
+      -0.57,
+      -0.53,
+      -0.5,
+      -0.5,
+      -0.53,
+      -0.55,
+      -0.56,
+      -0.62,
       -0.64,
-      -0.71,
-      -0.86,
-      -0.89
+      -0.75,
+      -0.91,
+      -0.9
      ],
      "src": "our fit on Coin Metrics PriceUSD, not a target",
      "unit": "pct",
@@ -15562,15 +15562,15 @@
     {
      "bear": "negative (supply contracting, as in 2022)",
      "bull": "plus 5% or more (new dry powder)",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "feed": "DefiLlama, USD-pegged circulating",
      "freq": "d",
      "group": "market",
      "key": "stables",
      "lines": {},
      "name": "Stablecoin supply, 90-day change",
-     "now": -6.425,
-     "now_t": "-6.4% (280 bn)",
+     "now": -6.751,
+     "now_t": "-6.8% (280 bn)",
      "read": "Stablecoin supply is contracting, as it did through 2022.",
      "short": "stablecoin supply",
      "spark": [
@@ -15625,7 +15625,7 @@
       286.2,
       281.6,
       280.7,
-      280.3
+      279.5
      ],
      "src": "DefiLlama, USD-pegged circulating",
      "unit": "%",
@@ -15635,20 +15635,19 @@
     {
      "bear": "",
      "bull": "",
-     "date": "2026-12-03",
-     "eth_dom": 10.285416486547765,
+     "date": "2026-12-04",
+     "eth_dom": 10.396112328110215,
      "feed": "CoinGecko global, logged nightly",
      "freq": "d",
      "group": "market",
      "key": "dominance",
      "lines": {},
      "name": "Bitcoin dominance and total crypto market cap",
-     "now": 55.695,
-     "now_t": "55.7% of 1.95 tn",
-     "read": "Shown for context, not scored: no rule with a backtest. Logged nightly from 11 Sep (83 sessions so far).",
+     "now": 55.967,
+     "now_t": "56.0% of 1.84 tn",
+     "read": "Shown for context, not scored: no rule with a backtest. Logged nightly from 11 Sep (84 sessions so far).",
      "short": "dominance",
      "spark": [
-      59.6,
       59.4,
       59.2,
       59.3,
@@ -15699,10 +15698,11 @@
       58.7,
       58.8,
       57.6,
-      55.7
+      55.7,
+      56.0
      ],
      "src": "CoinGecko global, logged nightly",
-     "total": 1945272226304.2231,
+     "total": 1836973282518.3247,
      "unit": "%",
      "vote": null,
      "word": "Not scored"
@@ -15710,7 +15710,7 @@
     {
      "bear": "over 30% (the froth zone)",
      "bull": "negative (shorts pay, capitulation)",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "feed": "Bybit, OKX or Hyperliquid, whichever answers",
      "freq": "d",
      "group": "market",
@@ -15720,8 +15720,8 @@
       "bull": 0.0
      },
      "name": "Perpetual funding, 30-day mean, annualized",
-     "now": 3.94,
-     "now_t": "+3.9% (last +1.4%)",
+     "now": 3.772,
+     "now_t": "+3.8% (last +5.4%)",
      "read": "Funding is positive and moderate.",
      "short": "funding",
      "spark": [
@@ -15738,7 +15738,7 @@
       -1.0,
       0.7,
       4.0,
-      1.4
+      5.4
      ],
      "src": "OKX BTC-USDT-SWAP",
      "unit": "%",
@@ -15748,7 +15748,7 @@
     {
      "bear": "80 or over (extreme greed)",
      "bull": "20 or under (extreme fear)",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "feed": "alternative.me",
      "freq": "d",
      "group": "market",
@@ -15758,8 +15758,8 @@
       "bull": 20.0
      },
      "name": "Crypto fear and greed",
-     "now": 13.0,
-     "now_t": "13 (pct 7)",
+     "now": 6.0,
+     "now_t": "6 (pct 0)",
      "read": "Extreme fear: the crowd has given up.",
      "short": "fear and greed",
      "spark": [
@@ -15814,7 +15814,7 @@
       10,
       11,
       11,
-      13
+      6
      ],
      "src": "alternative.me",
      "unit": "",
@@ -15832,8 +15832,8 @@
      "key": "position",
      "lines": {},
      "name": "Smart money minus crowd (section 6)",
-     "now": -2.232,
-     "now_t": "-2.2",
+     "now": -2.084,
+     "now_t": "-2.1",
      "read": "The crowd is long while asset managers are leaving: the section 6 sell-side divergence. Alert down.",
      "short": "section 6 positioning",
      "spark": [],
@@ -15845,15 +15845,15 @@
     {
      "bear": "plus 3% or more (dollar rising)",
      "bull": "minus 3% or more (dollar falling)",
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "feed": "Yahoo DX-Y.NYB",
      "freq": "d",
      "group": "market",
      "key": "dollar",
      "lines": {},
      "name": "Dollar index, three-month change",
-     "now": 6.102,
-     "now_t": "+6.1%",
+     "now": 6.16,
+     "now_t": "+6.2%",
      "read": "A rising dollar: the headwind.",
      "short": "the dollar",
      "spark": [
@@ -15908,7 +15908,7 @@
       103.41,
       103.81,
       104.01,
-      105.04
+      105.27
      ],
      "src": "Yahoo DX-Y.NYB",
      "unit": "%",
@@ -15918,7 +15918,7 @@
     {
      "bear": "minus 0.5 or less",
      "bull": "plus 0.5 or more",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "regime composite",
      "freq": "d",
      "group": "market",
@@ -15938,7 +15938,7 @@
     {
      "bear": "below",
      "bull": "above",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "weekly closes",
      "freq": "d",
      "group": "trend",
@@ -15947,8 +15947,8 @@
       "bull": 0.0
      },
      "name": "Close against the 50-week average",
-     "now": -19.561,
-     "now_t": "-19.6%",
+     "now": -27.538,
+     "now_t": "-27.5%",
      "read": "Below the 50-week average; bear markets live under it.",
      "short": "the 50-week average",
      "spark": [
@@ -16003,7 +16003,7 @@
       -13.1,
       -17.9,
       -19.2,
-      -19.6
+      -27.5
      ],
      "src": "weekly closes",
      "unit": "%",
@@ -16013,7 +16013,7 @@
     {
      "bear": "death cross (50 below 200)",
      "bull": "golden cross (50 above 200)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "daily closes",
      "freq": "d",
      "group": "trend",
@@ -16022,64 +16022,64 @@
       "bull": 0.0
      },
      "name": "50-day against 200-day average",
-     "now": 0.834,
-     "now_t": "+0.8% since 8 Sep",
+     "now": 0.207,
+     "now_t": "+0.2% since 8 Sep",
      "read": "Golden cross: the 50-day is above the 200-day since 8 Sep 2026.",
      "short": "the 50/200 cross",
      "since": "2026-09-08",
      "spark": [
-      -8.4,
-      -10.1,
-      -12.7,
-      -14.8,
-      -16.2,
-      -16.2,
-      -15.1,
-      -14.5,
-      -14.1,
-      -14.6,
-      -15.7,
-      -17.1,
-      -19.1,
-      -21.1,
-      -23.3,
-      -24.7,
-      -24.9,
-      -23.8,
-      -22.1,
-      -19.9,
-      -17.1,
-      -14.3,
-      -11.9,
-      -9.0,
-      -5.9,
-      -3.5,
-      -2.9,
-      -4.2,
-      -5.4,
-      -7.3,
-      -9.8,
-      -11.6,
+      -8.7,
+      -10.4,
       -13.0,
-      -13.1,
+      -14.9,
+      -16.3,
+      -16.1,
+      -15.0,
+      -14.4,
+      -14.1,
+      -14.7,
+      -15.9,
+      -17.3,
+      -19.4,
+      -21.5,
+      -23.6,
+      -24.9,
+      -24.7,
+      -23.6,
+      -21.8,
+      -19.5,
+      -16.7,
+      -13.9,
       -11.5,
-      -10.3,
-      -9.0,
-      -6.9,
-      -4.1,
-      -1.6,
-      0.6,
-      2.6,
-      5.7,
-      8.9,
-      12.2,
-      12.4,
-      12.4,
+      -8.5,
+      -5.5,
+      -3.3,
+      -3.1,
+      -4.5,
+      -5.6,
+      -7.6,
+      -10.2,
+      -11.8,
+      -13.1,
+      -12.9,
+      -11.3,
+      -10.1,
+      -8.7,
+      -6.4,
+      -3.7,
+      -1.2,
+      0.9,
+      2.9,
+      6.2,
+      9.4,
+      12.3,
+      12.3,
+      12.3,
       12.0,
       12.0,
-      10.7,
-      7.6,
-      3.8
+      10.3,
+      7.0,
+      3.4
      ],
      "src": "daily closes",
      "unit": "%",
@@ -16089,7 +16089,7 @@
     {
      "bear": "below both",
      "bull": "above both",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "weekly closes",
      "freq": "d",
      "group": "trend",
@@ -16098,8 +16098,8 @@
       "bull": 0.0
      },
      "name": "Bull market support band (20-week SMA, 21-week EMA)",
-     "now": -18.644,
-     "now_t": "-18.6%",
+     "now": -26.407,
+     "now_t": "-26.4%",
      "read": "Below the band: the bear-market posture.",
      "short": "the support band",
      "spark": [
@@ -16154,7 +16154,7 @@
       -12.7,
       -17.4,
       -18.5,
-      -18.6
+      -26.4
      ],
      "src": "weekly closes",
      "unit": "%",
@@ -16165,14 +16165,14 @@
      "bear": "top cross inside a year (111-day SMA over twice the 350-day SMA)",
      "bottom": "2022-07-13",
      "bull": "bottom cross inside a year (150-day EMA under 0.745 times the 471-day SMA)",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "daily closes",
      "freq": "d",
      "group": "trend",
      "key": "pi",
      "lines": {},
      "name": "Pi Cycle top and bottom",
-     "now": 19.076,
+     "now": 18.83,
      "now_t": "bottom gap +19%, top gap -49%",
      "read": "Neither cross inside the last year (last bottom 13 Jul 2022, last top 12 Apr 2021). The bottom fires when the 150-day EMA drops 19% to meet 0.745 times the 471-day SMA.",
      "short": "Pi Cycle",
@@ -16186,15 +16186,15 @@
     {
      "bear": "",
      "bull": "",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "Wikimedia pageviews API, 30-day average",
      "freq": "d",
      "group": "social",
      "key": "attention",
      "lines": {},
      "name": "Attention: Wikipedia pageviews for Bitcoin",
-     "now": 3669.367,
-     "now_t": "3,669 a day (pct 22)",
+     "now": 3737.867,
+     "now_t": "3,738 a day (pct 24)",
      "read": "Shown for context, not scored: attention is in secular decline, so a level from one cycle says nothing about the next, and the 30-day average has sat in the bottom fifth of its three-year range on 219 of the last 365 days. The 6 Oct 2025 high printed at percentile 2 of attention to that date.",
      "short": "attention",
      "spark": [
@@ -16249,7 +16249,7 @@
       3722,
       4073,
       3822,
-      3669
+      3738
      ],
      "src": "Wikimedia pageviews API, 30-day average",
      "unit": "",
@@ -16259,7 +16259,7 @@
     {
      "bear": "",
      "bull": "",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "no free feed",
      "freq": "d",
      "group": "social",
@@ -16279,7 +16279,7 @@
     {
      "bear": "",
      "bull": "",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "no free feed (Coin Metrics balance cohorts are paid)",
      "freq": "d",
      "group": "social",
@@ -16299,7 +16299,7 @@
     {
      "bear": "",
      "bull": "",
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "feed": "no free feed (Farside is behind Cloudflare, the iShares endpoints serve HTML)",
      "freq": "d",
      "group": "social",
@@ -16318,20 +16318,20 @@
     }
    ],
    "strip": {
-    "1m": -23.2,
-    "1w": -2.2,
-    "1y": -35.6,
-    "3m": -23.7,
+    "1m": -31.8,
+    "1w": -12.3,
+    "1y": -43.4,
+    "3m": -34.8,
     "ath": 124824.453666861,
     "ath_date": "2025-10-06",
-    "date": "2026-12-02",
-    "dominance": 55.695,
-    "drawdown": -52.8,
-    "fng": 13.0,
-    "funding": 3.94,
-    "price": 58913.2470236148,
-    "since_ath": 422,
-    "since_halving": 956
+    "date": "2026-12-03",
+    "dominance": 55.967,
+    "drawdown": -57.6,
+    "fng": 6.0,
+    "funding": 3.772,
+    "price": 52984.7371098889,
+    "since_ath": 423,
+    "since_halving": 957
    },
    "tally": {
     "bear": [
@@ -16345,12 +16345,13 @@
      "rsi_w",
      "rsi_m",
      "clock",
+     "mayer",
      "ma200w",
      "risk",
      "fng",
      "cross"
     ],
-    "gap": 2,
+    "gap": 3,
     "neutral": [
      "puell",
      "mvrv",
@@ -16358,7 +16359,6 @@
      "exflow",
      "drawdown",
      "roi1y",
-     "mayer",
      "funding",
      "liquidity",
      "pi"
@@ -16465,10 +16465,10 @@
    }
   },
   "calendar": {
-   "asof": "3 Dec",
+   "asof": "4 Dec",
    "counts": {
     "reviewed": 0,
-    "rows": 28,
+    "rows": 27,
     "tier1": 12
    },
    "feeds": {
@@ -16496,7 +16496,7 @@
    "ranges": {
     "two_months": [
      "2026-12-21",
-     "2027-02-11"
+     "2027-02-12"
     ],
     "two_weeks": [
      "2026-12-07",
@@ -16510,31 +16510,9 @@
    "read": {
     "label": "Week ahead, 30 Nov to 6 Dec (rule-based)",
     "src": "rule",
-    "text": "One tier-1 event this week: Nonfarm payrolls on Fri 4 Dec. Tier 2: ISM services (Thu)."
+    "text": "One tier-1 event this week: Nonfarm payrolls on Fri 4 Dec."
    },
    "rows": [
-    {
-     "brief": {
-      "expect": "Consensus: headline 54.6 (prior 54.5).",
-      "src": "rule",
-      "stronger": "Yields and the dollar up; cyclicals, copper and banks lead; bonds, gold and utilities lag.",
-      "weaker": "Bonds, gold, staples and utilities up; small caps and cyclicals down; cut odds firm."
-     },
-     "confirmed": true,
-     "cons": "headline 54.6",
-     "date": "2026-12-03",
-     "day": "Thu 3 Dec",
-     "dim": false,
-     "id": "ism_svc:2026-12-03",
-     "implied": null,
-     "key": "ism_svc",
-     "name": "ISM services",
-     "range": "week",
-     "src": "Forex Factory, confirms the usual slot (third business day)",
-     "tier": 2,
-     "time": "10:00 / 22:00",
-     "touches": "Touches: All"
-    },
     {
      "brief": {
       "expect": "Consensus: payrolls 92k (prior 165k), unemployment 4.1% (prior 4.1%), wages m/m 0.3% (prior 0.4%). Past releases since 2011 (n=190): the S&P moves 0.6% on the day at the median, 1.7% in the worst tenth; the 10Y 5 bp; gold 0.5%.",
@@ -17252,7 +17230,7 @@
      }
     }
    ],
-   "today": "2026-12-03"
+   "today": "2026-12-04"
   },
   "positioning": {
    "asof": "24 Nov",
@@ -17290,13 +17268,13 @@
     {
      "key": "semis",
      "name": "Semiconductors",
-     "score": -0.19,
+     "score": -0.4,
      "x": true
     },
     {
      "key": "spx",
      "name": "S&P 500",
-     "score": -0.34,
+     "score": -0.64,
      "x": true
     },
     {
@@ -17308,11 +17286,11 @@
     {
      "key": "btc",
      "name": "Bitcoin",
-     "score": -2.23,
+     "score": -2.08,
      "x": true
     }
    ],
-   "read": "The crowd is optimistic, not euphoric (S&P 500 crowd score +0.8). Divergence alerts: S&P 500 (-0.3, smart money leaving), semiconductors (-0.2, smart money leaving), gold (+2.3, smart money buying), silver (+2.4, smart money buying), crude oil (+2.3, smart money buying), 10Y Treasuries (+4.7, smart money buying), us dollar (-2.1, smart money leaving), bitcoin (-2.2, smart money leaving) and copper (+2.2, smart money buying). Trend followers are long WTI crude and Dollar index and short S&P 500, Nasdaq 100, 10Y Treasury note, Gold and Copper. Vol-control allocation is low."
+   "read": "The crowd is optimistic, not euphoric (S&P 500 crowd score +0.9). Divergence alerts: S&P 500 (-0.6, smart money leaving), semiconductors (-0.4, smart money leaving), gold (+2.3, smart money buying), silver (+2.4, smart money buying), crude oil (+2.3, smart money buying), 10Y Treasuries (+4.7, smart money buying), us dollar (-2.1, smart money leaving), bitcoin (-2.1, smart money leaving) and copper (+2.2, smart money buying). Trend followers are long WTI crude and Dollar index and short S&P 500, Nasdaq 100, 10Y Treasury note, Gold and Copper. Vol-control allocation is low."
   },
   "rates": {
    "curve": {
@@ -17360,10 +17338,10 @@
     "y1_date": "2 Dec 2025"
    },
    "path": {
-    "date": "3 Dec",
+    "date": "4 Dec",
     "effr": 3.89,
     "effr_date": "2 Dec",
-    "iso": "2026-12-03",
+    "iso": "2026-12-04",
     "n": 12,
     "points": [
      {
@@ -17375,7 +17353,7 @@
      {
       "fomc": false,
       "label": "Feb 2027",
-      "rate": 4.34,
+      "rate": 4.35,
       "ym": "2027-02"
      },
      {
@@ -17393,13 +17371,13 @@
      {
       "fomc": false,
       "label": "May 2027",
-      "rate": 4.62,
+      "rate": 4.61,
       "ym": "2027-05"
      },
      {
       "fomc": true,
       "label": "Jun 2027",
-      "rate": 4.69,
+      "rate": 4.68,
       "ym": "2027-06"
      },
      {
@@ -17417,34 +17395,34 @@
      {
       "fomc": true,
       "label": "Sep 2027",
-      "rate": 4.76,
+      "rate": 4.75,
       "ym": "2027-09"
      },
      {
       "fomc": true,
       "label": "Oct 2027",
-      "rate": 4.78,
+      "rate": 4.76,
       "ym": "2027-10"
      },
      {
       "fomc": true,
       "label": "Nov 2027",
-      "rate": 4.76,
+      "rate": 4.75,
       "ym": "2027-11"
      },
      {
       "fomc": false,
       "label": "Dec 2027",
-      "rate": 4.74,
+      "rate": 4.72,
       "ym": "2027-12"
      }
     ],
     "src": "Yahoo ZQ fed funds futures, FRED EFFR",
-    "steps": -3.4
+    "steps": -3.3
    }
   },
   "regime": {
-   "asof": "3 Dec",
+   "asof": "4 Dec",
    "clock": {
     "detail": "growth up, inflation up",
     "quadrant": "Overheat",
@@ -17554,9 +17532,9 @@
      "v": -0.12
     },
     "risk": {
-     "left": 57.5,
-     "t": "+0.3",
-     "title": "6 inputs, three-year z-scores, as of 3 Dec",
+     "left": 55.8,
+     "t": "+0.2",
+     "title": "6 inputs, three-year z-scores, as of 4 Dec",
      "trail": [
       1.08,
       0.94,
@@ -17570,10 +17548,10 @@
       1.07,
       0.47,
       0.01,
-      0.3
+      0.23
      ],
      "trail_from": "Dec 2025",
-     "v": 0.3
+     "v": 0.23
     }
    },
    "flags": {
@@ -17618,13 +17596,13 @@
      "text": "Momentum factor: rolling over"
     },
     "risk": {
-     "cls": "chip accent",
+     "cls": "chip",
      "g": "●",
-     "text": "Risk appetite: on"
+     "text": "Risk appetite: neutral"
     }
    },
    "label": "The read at a glance (rule-based, live)",
-   "line": "Liquidity flat, cost of money tightening, risk appetite on, breadth broadening. Cycle: Overheat (growth up, inflation up)."
+   "line": "Liquidity flat, cost of money tightening, risk appetite neutral, breadth broadening. Cycle: Overheat (growth up, inflation up)."
   },
   "rotation": {
    "asof": "2026-12-03",
@@ -17728,7 +17706,7 @@
       {
        "cls": "lost",
        "mark": "✕",
-       "text": "Macro: against: crude -5.4% against its 200-day in a month (needs crude above its 200-day)"
+       "text": "Macro: against: crude -5.3% against its 200-day in a month (needs crude above its 200-day)"
       },
       {
        "cls": "lost",
@@ -17768,7 +17746,7 @@
       {
        "cls": "no",
        "mark": "○",
-       "text": "Macro: mixed: net liquidity +5 $B in 13 weeks, dollar +3.1% in a month (needs liquidity expanding, dollar falling)"
+       "text": "Macro: mixed: net liquidity +5 $B in 13 weeks, dollar +3.7% in a month (needs liquidity expanding, dollar falling)"
       },
       {
        "cls": "no",
@@ -18636,9 +18614,9 @@
         "v": 0.59
        },
        {
-        "t": "1.0",
+        "t": "0.9",
         "title": "hit rate 62% over 21 years",
-        "v": 1.04
+        "v": 0.92
        }
       ],
       "name": "Gold",
@@ -18768,9 +18746,9 @@
         "v": 0.56
        },
        {
-        "t": "2.2",
+        "t": "1.9",
         "title": "hit rate 57% over 21 years",
-        "v": 2.24
+        "v": 1.95
        }
       ],
       "name": "Silver",
@@ -18834,9 +18812,9 @@
         "v": -3.87
        },
        {
-        "t": "0.5",
+        "t": "0.4",
         "title": "hit rate 57% over 21 years",
-        "v": 0.46
+        "v": 0.37
        }
       ],
       "name": "WTI crude",
@@ -18902,7 +18880,7 @@
        {
         "t": "-8.3",
         "title": "hit rate 38% over 21 years",
-        "v": -8.25
+        "v": -8.3
        }
       ],
       "name": "Natural gas",
@@ -18966,9 +18944,9 @@
         "v": -0.61
        },
        {
-        "t": "1.2",
+        "t": "1.1",
         "title": "hit rate 62% over 21 years",
-        "v": 1.16
+        "v": 1.06
        }
       ],
       "name": "Copper",
@@ -19166,7 +19144,7 @@
        {
         "t": "-0.4",
         "title": "hit rate 38% over 21 years",
-        "v": -0.44
+        "v": -0.43
        }
       ],
       "name": "Dollar index",
@@ -19230,9 +19208,9 @@
         "v": 5.15
        },
        {
-        "t": "5.8",
+        "t": "5.5",
         "title": "hit rate 38% over 13 years",
-        "v": 5.81
+        "v": 5.51
        }
       ],
       "name": "Bitcoin",
