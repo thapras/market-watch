@@ -1,7 +1,43 @@
 {
- "asOf": "2026-12-06T10:22+07:00",
- "asOfLabel": "6 Dec 2026, 10:22 BKK",
+ "asOf": "2026-12-07T10:41+07:00",
+ "asOfLabel": "7 Dec 2026, 10:41 BKK",
  "changes": [
+  {
+   "d": "7 Dec",
+   "href": "#calendar",
+   "key": "cal.china_trade:2026-12-07",
+   "sec": "calendar",
+   "t": "2026-12-07T10:41+07:00",
+   "text": "Coming Mon 7 Dec, 22:03 ET: China trade balance (consensus CNY 745B; USD 118.5B).",
+   "tier": "fyi"
+  },
+  {
+   "d": "7 Dec",
+   "href": "#calendar",
+   "key": "cal.china_prices:2026-12-08",
+   "sec": "calendar",
+   "t": "2026-12-07T10:41+07:00",
+   "text": "Coming Tue 8 Dec, 20:30 ET: China CPI and PPI (consensus CPI y/y 0.6%; PPI y/y 5.2%).",
+   "tier": "fyi"
+  },
+  {
+   "d": "7 Dec",
+   "href": "#calendar",
+   "key": "cal.eia:2026-12-09",
+   "sec": "calendar",
+   "t": "2026-12-07T10:41+07:00",
+   "text": "Coming Wed 9 Dec, 10:30 ET: EIA crude inventories.",
+   "tier": "fyi"
+  },
+  {
+   "d": "7 Dec",
+   "href": "bitcoin.html#tally",
+   "key": "btc.vote.exflow",
+   "sec": "bitcoin",
+   "t": "2026-12-07T10:41+07:00",
+   "text": "Exchange net flow, 30 days, share of supply flipped from neutral to bull.",
+   "tier": "note"
+  },
   {
    "d": "6 Dec",
    "href": "#ranking",
@@ -3492,15 +3528,6 @@
    "sec": "calendar",
    "t": "2026-09-09T07:25+07:00",
    "text": "Coming Thu 10 Sep, 10:30 ET: EIA crude inventories; options price a 0.8% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "8 Sep",
-   "href": "#ranking",
-   "key": "nearrank.gold_miners",
-   "sec": "regime",
-   "t": "2026-09-08T07:35+07:00",
-   "text": "Near a flip: Gold miners price score +0.4 is inside the 0.5 band; one more step up changes the read from Neutral.",
    "tier": "fyi"
   }
  ]
