@@ -1,7 +1,70 @@
 {
- "asOf": "2026-12-07T10:41+07:00",
- "asOfLabel": "7 Dec 2026, 10:41 BKK",
+ "asOf": "2026-12-08T14:48+07:00",
+ "asOfLabel": "8 Dec 2026, 14:48 BKK",
  "changes": [
+  {
+   "d": "8 Dec",
+   "href": "#ranking",
+   "key": "nearrank.gold_miners",
+   "sec": "regime",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "Near a flip: Gold miners conditions score -0.3 is inside the 0.5 band; one more step down changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "8 Dec",
+   "href": "#calendar",
+   "key": "cal.china_credit:2026-12-10",
+   "sec": "calendar",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "Coming Thu 10 Dec, 04:03 ET: China credit data (new loans, financing, M2) (consensus new loans 220B; M2 y/y 7.1%).",
+   "tier": "fyi"
+  },
+  {
+   "d": "8 Dec",
+   "href": "#rotation",
+   "key": "theme.kbe",
+   "sec": "rotation",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "Banks moved from Watch to Watch (exit) (0 of 5): no condition on.",
+   "tier": "note"
+  },
+  {
+   "d": "8 Dec",
+   "href": "#sentiment",
+   "key": "cta.wti",
+   "sec": "sentiment",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "CTA trend signal flipped to short in WTI crude.",
+   "tier": "note"
+  },
+  {
+   "d": "8 Dec",
+   "href": "#ranking",
+   "key": "rank.copper",
+   "sec": "regime",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "Copper and industrial metals read changed: Conditions ahead, up to Divergence (conditions +0.7, price -0.6).",
+   "tier": "note"
+  },
+  {
+   "d": "8 Dec",
+   "href": "#ranking",
+   "key": "rank.us_large",
+   "sec": "regime",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "US large caps (S&P 500) read changed: Price ahead, up to Divergence (conditions -0.8, price +0.6).",
+   "tier": "note"
+  },
+  {
+   "d": "8 Dec",
+   "href": "#ranking",
+   "key": "rank.semis",
+   "sec": "regime",
+   "t": "2026-12-08T14:48+07:00",
+   "text": "Semiconductors and mega-cap tech read changed: Neutral to Conditions ahead, down (conditions -0.6, price -0.4).",
+   "tier": "note"
+  },
   {
    "d": "7 Dec",
    "href": "#calendar",
@@ -3511,24 +3574,6 @@
    "t": "2026-09-10T07:24+07:00",
    "text": "US small caps read changed: Aligned up to Conditions ahead, up (conditions +1.0, price +0.4).",
    "tier": "must"
-  },
-  {
-   "d": "9 Sep",
-   "href": "#ranking",
-   "key": "nearrank.bitcoin",
-   "sec": "regime",
-   "t": "2026-09-09T07:25+07:00",
-   "text": "Near a flip: Bitcoin price score +0.4 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "9 Sep",
-   "href": "#calendar",
-   "key": "cal.eia:2026-09-10",
-   "sec": "calendar",
-   "t": "2026-09-09T07:25+07:00",
-   "text": "Coming Thu 10 Sep, 10:30 ET: EIA crude inventories; options price a 0.8% S&P move.",
-   "tier": "fyi"
   }
  ]
 }
