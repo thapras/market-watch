@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-09T13:56+07:00",
- "date": "2026-12-08",
+ "asOf": "2026-12-10T17:36+07:00",
+ "date": "2026-12-09",
  "detector": {
   "btc": {
    "count": 0,
@@ -16,7 +16,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 26,
+   "raw_count": 27,
    "raw_since": "2026-10-30",
    "since": "2026-10-30",
    "state": "watch_exit"
@@ -37,7 +37,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 25,
+   "raw_count": 26,
    "raw_since": "2026-11-02",
    "since": "2026-11-02",
    "state": "watch"
@@ -54,7 +54,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 7,
+   "raw_count": 8,
    "raw_since": "2026-11-27",
    "since": "2026-11-27",
    "state": "watch"
@@ -73,7 +73,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 3,
+   "raw_count": 4,
    "raw_since": "2026-12-04",
    "since": "2026-12-04",
    "state": "watch"
@@ -90,7 +90,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 27,
+   "raw_count": 28,
    "raw_since": "2026-10-29",
    "since": "2026-10-29",
    "state": "watch"
@@ -109,7 +109,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 4,
+   "raw_count": 5,
    "raw_since": "2026-12-03",
    "since": "2026-12-03",
    "state": "watch_exit"
@@ -128,7 +128,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 5,
+   "raw_count": 6,
    "raw_since": "2026-12-02",
    "since": "2026-12-02",
    "state": "watch_exit"
@@ -146,27 +146,28 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 15,
+   "raw_count": 16,
    "raw_since": "2026-11-16",
    "since": "2026-10-22",
    "state": "watch_exit"
   },
   "sil": {
-   "count": 0,
-   "entry": 0.0,
-   "lost": 2.0,
+   "count": 1,
+   "entry": 1.0,
+   "lost": 1.0,
    "lostn": [
-    "Relative strength",
     "Macro"
    ],
    "name": "Silver miners",
    "off": [
     "Seasonal"
    ],
-   "on": [],
-   "raw": "watch_exit",
+   "on": [
+    "Relative strength"
+   ],
+   "raw": "watch",
    "raw_count": 1,
-   "raw_since": "2026-12-08",
+   "raw_since": "2026-12-09",
    "since": "2026-11-11",
    "state": "watch_exit"
   },
@@ -185,7 +186,7 @@
     "Seasonal"
    ],
    "raw": "watch_exit",
-   "raw_count": 15,
+   "raw_count": 16,
    "raw_since": "2026-11-16",
    "since": "2026-10-12",
    "state": "watch_exit"
@@ -206,7 +207,7 @@
     "Relative strength"
    ],
    "raw": "watch",
-   "raw_count": 16,
+   "raw_count": 17,
    "raw_since": "2026-11-13",
    "since": "2026-11-13",
    "state": "watch"
@@ -224,7 +225,7 @@
     "Seasonal"
    ],
    "raw": "watch_exit",
-   "raw_count": 57,
+   "raw_count": 58,
    "raw_since": "2026-09-11",
    "since": "2026-09-11",
    "state": "watch_exit"
@@ -243,7 +244,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 12,
+   "raw_count": 13,
    "raw_since": "2026-11-19",
    "since": "2026-11-19",
    "state": "watch"
@@ -263,7 +264,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 12,
+   "raw_count": 13,
    "raw_since": "2026-11-19",
    "since": "2026-11-19",
    "state": "watch"
@@ -283,7 +284,7 @@
     "Relative strength"
    ],
    "raw": "watch",
-   "raw_count": 15,
+   "raw_count": 16,
    "raw_since": "2026-11-16",
    "since": "2026-11-16",
    "state": "watch"
@@ -303,7 +304,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 15,
+   "raw_count": 16,
    "raw_since": "2026-11-16",
    "since": "2026-11-09",
    "state": "watch_exit"
@@ -325,7 +326,8 @@
    "2026-11-11": -20.599999999999998,
    "2026-11-18": -8.900000000000006,
    "2026-11-25": -8.299999999999997,
-   "2026-12-02": 8.0
+   "2026-12-02": 8.0,
+   "2026-12-09": 5.700000000000003
   },
   "btc_dom": {
    "2026-09-11": [
@@ -683,6 +685,10 @@
    "2026-12-09": [
     54.54,
     1749.5
+   ],
+   "2026-12-10": [
+    55.31,
+    1740.5
    ]
   },
   "fomc": {
@@ -3245,83 +3251,14 @@
     "equity": 0.61,
     "index": 1.11,
     "total": 0.92
+   },
+   "2026-12-09": {
+    "equity": 0.62,
+    "index": 1.11,
+    "total": 0.99
    }
   },
   "scores": {
-   "2026-10-23": {
-    "banks": [
-     0.1,
-     0.8
-    ],
-    "bitcoin": [
-     -0.3,
-     1.4
-    ],
-    "cash": [
-     -0.1,
-     null
-    ],
-    "copper": [
-     0.2,
-     0.6
-    ],
-    "em_ex_china": [
-     0.4,
-     0.6
-    ],
-    "energy": [
-     1.0,
-     1.8
-    ],
-    "europe": [
-     0.0,
-     -0.4
-    ],
-    "gold": [
-     0.6,
-     -1.4
-    ],
-    "gold_miners": [
-     0.1,
-     -0.2
-    ],
-    "japan": [
-     0.1,
-     0.4
-    ],
-    "reits": [
-     -0.6,
-     -0.2
-    ],
-    "semis": [
-     0.0,
-     0.4
-    ],
-    "silver": [
-     0.7,
-     -1.0
-    ],
-    "thailand": [
-     0.3,
-     null
-    ],
-    "us_hy": [
-     0.6,
-     0.0
-    ],
-    "us_large": [
-     -0.2,
-     1.2
-    ],
-    "us_small": [
-     0.1,
-     -0.2
-    ],
-    "ust10": [
-     0.3,
-     -1.0
-    ]
-   },
    "2026-10-26": {
     "banks": [
      0.1,
@@ -5467,6 +5404,80 @@
      0.1,
      -0.8
     ]
+   },
+   "2026-12-09": {
+    "banks": [
+     -0.3,
+     1.0
+    ],
+    "bitcoin": [
+     -0.9,
+     -1.8
+    ],
+    "cash": [
+     0.3,
+     null
+    ],
+    "copper": [
+     0.7,
+     -1.0
+    ],
+    "em_ex_china": [
+     -0.1,
+     -0.6
+    ],
+    "energy": [
+     1.0,
+     1.4
+    ],
+    "europe": [
+     -0.3,
+     -0.2
+    ],
+    "gold": [
+     0.4,
+     -1.6
+    ],
+    "gold_miners": [
+     -0.1,
+     -0.6
+    ],
+    "japan": [
+     0.0,
+     0.6
+    ],
+    "reits": [
+     -0.9,
+     0.6
+    ],
+    "semis": [
+     -0.3,
+     -0.8
+    ],
+    "silver": [
+     0.4,
+     -1.6
+    ],
+    "thailand": [
+     -0.3,
+     null
+    ],
+    "us_hy": [
+     0.2,
+     -0.8
+    ],
+    "us_large": [
+     -0.7,
+     0.6
+    ],
+    "us_small": [
+     -0.4,
+     -0.2
+    ],
+    "ust10": [
+     0.2,
+     -0.8
+    ]
    }
   },
   "surprises": {
@@ -5758,7 +5769,7 @@
   "banks": {
    "cond": -0.3,
    "name": "Banks and financials",
-   "price": 1.2,
+   "price": 1.0,
    "read": "Price ahead, up"
   },
   "bitcoin": {
@@ -5776,7 +5787,7 @@
   "copper": {
    "cond": 0.7,
    "name": "Copper and industrial metals",
-   "price": -0.6,
+   "price": -1.0,
    "read": "Divergence"
   },
   "em_ex_china": {
@@ -5786,7 +5797,7 @@
    "read": "Price ahead, down"
   },
   "energy": {
-   "cond": 0.9,
+   "cond": 1.0,
    "name": "Energy",
    "price": 1.4,
    "read": "Aligned up"
@@ -5806,19 +5817,19 @@
   "gold_miners": {
    "cond": -0.1,
    "name": "Gold miners",
-   "price": -0.8,
+   "price": -0.6,
    "read": "Price ahead, down"
   },
   "japan": {
    "cond": 0.0,
    "name": "Japan equities",
-   "price": 0.4,
-   "read": "Neutral"
+   "price": 0.6,
+   "read": "Price ahead, up"
   },
   "reits": {
-   "cond": -0.7,
+   "cond": -0.9,
    "name": "Real estate (REITs)",
-   "price": 0.8,
+   "price": 0.6,
    "read": "Divergence"
   },
   "semis": {
@@ -5842,23 +5853,23 @@
   "us_hy": {
    "cond": 0.2,
    "name": "US high yield credit",
-   "price": -1.0,
+   "price": -0.8,
    "read": "Price ahead, down"
   },
   "us_large": {
-   "cond": -0.6,
+   "cond": -0.7,
    "name": "US large caps (S&P 500)",
-   "price": 0.4,
-   "read": "Conditions ahead, down"
+   "price": 0.6,
+   "read": "Divergence"
   },
   "us_small": {
    "cond": -0.4,
    "name": "US small caps",
-   "price": 0.0,
+   "price": -0.2,
    "read": "Neutral"
   },
   "ust10": {
-   "cond": 0.1,
+   "cond": 0.2,
    "name": "US 10-year Treasuries",
    "price": -0.8,
    "read": "Price ahead, down"
@@ -5867,7 +5878,7 @@
  "regime": {
   "composites": {
    "cost": {
-    "value": -1.91
+    "value": -1.79
    },
    "growth": {
     "value": 0.49
@@ -5879,13 +5890,13 @@
     "value": -0.12
    },
    "risk": {
-    "value": -0.03
+    "value": 0.04
    }
   },
   "flags": {
    "breadth": "broadening",
    "cost": "tightening",
-   "credit": "stress",
+   "credit": "rising",
    "cycle": "Overheat",
    "cycle_detail": "growth up, inflation up",
    "dollar": "strengthening",
@@ -5896,16 +5907,16 @@
  },
  "sectors": {
   "xlb": {
-   "mom": 99.5,
+   "mom": 99.7,
    "name": "Materials",
    "quadrant": "Lagging",
-   "rs": 97.5
+   "rs": 97.6
   },
   "xlc": {
-   "mom": 101.4,
+   "mom": 101.5,
    "name": "Communication services",
    "quadrant": "Improving",
-   "rs": 91.8
+   "rs": 92.0
   },
   "xle": {
    "mom": 100.4,
@@ -5914,52 +5925,52 @@
    "rs": 108.3
   },
   "xlf": {
-   "mom": 100.8,
+   "mom": 101.1,
    "name": "Financials",
    "quadrant": "Leading",
-   "rs": 100.0
+   "rs": 100.2
   },
   "xli": {
-   "mom": 95.9,
+   "mom": 96.1,
    "name": "Industrials",
    "quadrant": "Lagging",
-   "rs": 94.3
+   "rs": 94.4
   },
   "xlk": {
-   "mom": 95.5,
+   "mom": 95.1,
    "name": "Technology",
    "quadrant": "Weakening",
-   "rs": 103.0
+   "rs": 102.7
   },
   "xlp": {
-   "mom": 105.6,
+   "mom": 106.0,
    "name": "Consumer staples",
    "quadrant": "Leading",
-   "rs": 101.4
+   "rs": 101.6
   },
   "xlre": {
-   "mom": 99.8,
+   "mom": 100.2,
    "name": "Real estate",
-   "quadrant": "Lagging",
-   "rs": 96.8
+   "quadrant": "Improving",
+   "rs": 97.0
   },
   "xlu": {
-   "mom": 103.6,
+   "mom": 104.1,
    "name": "Utilities",
    "quadrant": "Improving",
-   "rs": 93.8
+   "rs": 94.1
   },
   "xlv": {
-   "mom": 106.6,
+   "mom": 106.8,
    "name": "Health care",
    "quadrant": "Leading",
-   "rs": 108.0
+   "rs": 108.2
   },
   "xly": {
-   "mom": 105.2,
+   "mom": 105.6,
    "name": "Consumer discretionary",
    "quadrant": "Improving",
-   "rs": 95.8
+   "rs": 96.0
   }
  },
  "v3": {
@@ -5987,23 +5998,22 @@
   }
  },
  "v4": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "surprises": [],
   "tier1_soon": [
-   "fomc:2026-12-09",
    "cpi:2026-12-10"
   ],
   "tier2_soon": [
-   "eia:2026-12-09",
-   "china_credit:2026-12-10",
-   "auction:30Y:2026-12-10"
+   "auction:30Y:2026-12-10",
+   "china_credit:2026-12-11",
+   "tax:2026-12-15"
   ]
  },
  "v5": {
-  "asof": "2026-12-08",
+  "asof": "2026-12-09",
   "lean": {
    "raw": "split",
-   "raw_count": 48,
+   "raw_count": 49,
    "raw_since": "2026-09-29",
    "since": "2026-09-29",
    "state": "split"
@@ -6044,10 +6054,10 @@
   }
  },
  "v5_yesterday": {
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "lean": {
    "raw": "split",
-   "raw_count": 47,
+   "raw_count": 48,
    "raw_since": "2026-09-29",
    "since": "2026-09-29",
    "state": "split"
@@ -6102,7 +6112,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 25,
+   "raw_count": 26,
    "raw_since": "2026-10-30",
    "since": "2026-10-30",
    "state": "watch_exit"
@@ -6123,7 +6133,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 24,
+   "raw_count": 25,
    "raw_since": "2026-11-02",
    "since": "2026-11-02",
    "state": "watch"
@@ -6140,7 +6150,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 6,
+   "raw_count": 7,
    "raw_since": "2026-11-27",
    "since": "2026-11-27",
    "state": "watch"
@@ -6159,10 +6169,10 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 2,
+   "raw_count": 3,
    "raw_since": "2026-12-04",
-   "since": "2026-11-11",
-   "state": "watch_exit"
+   "since": "2026-12-04",
+   "state": "watch"
   },
   "ita": {
    "count": 2,
@@ -6176,7 +6186,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 26,
+   "raw_count": 27,
    "raw_since": "2026-10-29",
    "since": "2026-10-29",
    "state": "watch"
@@ -6195,7 +6205,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 3,
+   "raw_count": 4,
    "raw_since": "2026-12-03",
    "since": "2026-12-03",
    "state": "watch_exit"
@@ -6214,7 +6224,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 4,
+   "raw_count": 5,
    "raw_since": "2026-12-02",
    "since": "2026-12-02",
    "state": "watch_exit"
@@ -6232,27 +6242,27 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 14,
+   "raw_count": 15,
    "raw_since": "2026-11-16",
    "since": "2026-10-22",
    "state": "watch_exit"
   },
   "sil": {
-   "count": 2,
-   "entry": 1.5,
-   "lost": 1.0,
+   "count": 0,
+   "entry": 0.0,
+   "lost": 2.0,
    "lostn": [
+    "Relative strength",
     "Macro"
    ],
    "name": "Silver miners",
-   "off": [],
-   "on": [
-    "Relative strength",
+   "off": [
     "Seasonal"
    ],
-   "raw": "watch",
+   "on": [],
+   "raw": "watch_exit",
    "raw_count": 1,
-   "raw_since": "2026-12-07",
+   "raw_since": "2026-12-08",
    "since": "2026-11-11",
    "state": "watch_exit"
   },
@@ -6271,7 +6281,7 @@
     "Seasonal"
    ],
    "raw": "watch_exit",
-   "raw_count": 14,
+   "raw_count": 15,
    "raw_since": "2026-11-16",
    "since": "2026-10-12",
    "state": "watch_exit"
@@ -6292,7 +6302,7 @@
     "Relative strength"
    ],
    "raw": "watch",
-   "raw_count": 15,
+   "raw_count": 16,
    "raw_since": "2026-11-13",
    "since": "2026-11-13",
    "state": "watch"
@@ -6310,7 +6320,7 @@
     "Seasonal"
    ],
    "raw": "watch_exit",
-   "raw_count": 56,
+   "raw_count": 57,
    "raw_since": "2026-09-11",
    "since": "2026-09-11",
    "state": "watch_exit"
@@ -6329,7 +6339,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 11,
+   "raw_count": 12,
    "raw_since": "2026-11-19",
    "since": "2026-11-19",
    "state": "watch"
@@ -6349,7 +6359,7 @@
     "Seasonal"
    ],
    "raw": "watch",
-   "raw_count": 11,
+   "raw_count": 12,
    "raw_since": "2026-11-19",
    "since": "2026-11-19",
    "state": "watch"
@@ -6369,7 +6379,7 @@
     "Relative strength"
    ],
    "raw": "watch",
-   "raw_count": 14,
+   "raw_count": 15,
    "raw_since": "2026-11-16",
    "since": "2026-11-16",
    "state": "watch"
@@ -6389,7 +6399,7 @@
    ],
    "on": [],
    "raw": "watch_exit",
-   "raw_count": 14,
+   "raw_count": 15,
    "raw_since": "2026-11-16",
    "since": "2026-11-09",
    "state": "watch_exit"
