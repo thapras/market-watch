@@ -1,7 +1,61 @@
 {
- "asOf": "2026-12-10T17:36+07:00",
- "asOfLabel": "10 Dec 2026, 17:36 BKK",
+ "asOf": "2026-12-11T18:39+07:00",
+ "asOfLabel": "11 Dec 2026, 18:39 BKK",
  "changes": [
+  {
+   "d": "11 Dec",
+   "href": "#ranking",
+   "key": "nearrank.banks",
+   "sec": "regime",
+   "t": "2026-12-11T18:39+07:00",
+   "text": "Near a flip: Banks and financials conditions score -0.3 is inside the 0.5 band; one more step down changes the read from Price ahead, up.",
+   "tier": "fyi"
+  },
+  {
+   "d": "11 Dec",
+   "href": "#ranking",
+   "key": "nearrank.silver",
+   "sec": "regime",
+   "t": "2026-12-11T18:39+07:00",
+   "text": "Near a flip: Silver and silver miners conditions score +0.4 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "11 Dec",
+   "href": "#ranking",
+   "key": "nearrank.us_hy",
+   "sec": "regime",
+   "t": "2026-12-11T18:39+07:00",
+   "text": "Near a flip: US high yield credit conditions score +0.3 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "11 Dec",
+   "href": "#ranking",
+   "key": "nearrank.us_large",
+   "sec": "regime",
+   "t": "2026-12-11T18:39+07:00",
+   "text": "Near a flip: US large caps (S&P 500) conditions score -0.4 is inside the 0.5 band; one more step down changes the read from Price ahead, up.",
+   "tier": "fyi"
+  },
+  {
+   "d": "11 Dec",
+   "href": "#ranking",
+   "key": "rank.us_small",
+   "sec": "regime",
+   "t": "2026-12-11T18:39+07:00",
+   "text": "US small caps read changed: Neutral to Conditions ahead, down (conditions -0.6, price -0.2).",
+   "tier": "note"
+  },
+  {
+   "d": "11 Dec",
+   "href": "#ranking",
+   "key": "rank.japan",
+   "sec": "regime",
+   "t": "2026-12-11T18:39+07:00",
+   "text": "Japan equities read changed: Price ahead, up to Neutral (conditions +0.0, price +0.0).",
+   "tier": "note"
+  },
   {
    "d": "10 Dec",
    "href": "#markets",
@@ -3537,42 +3591,6 @@
    "sec": "rotation",
    "t": "2026-09-12T21:08+07:00",
    "text": "Biotech moved from Watch to Watch (exit) (0 of 5): no condition on.",
-   "tier": "note"
-  },
-  {
-   "d": "12 Sep",
-   "href": "#rotation",
-   "key": "near.xop",
-   "sec": "rotation",
-   "t": "2026-09-12T07:26+07:00",
-   "text": "Near a flip: Oil and gas producers sits at 2.5 of 5; Breadth would move it to Developing.",
-   "tier": "fyi"
-  },
-  {
-   "d": "12 Sep",
-   "href": "#regime",
-   "key": "flag.breadth",
-   "sec": "regime",
-   "t": "2026-09-12T00:07+07:00",
-   "text": "Breadth flag changed: mixed to narrowing.",
-   "tier": "note"
-  },
-  {
-   "d": "12 Sep",
-   "href": "#ranking",
-   "key": "rank.us_large",
-   "sec": "regime",
-   "t": "2026-09-12T00:07+07:00",
-   "text": "US large caps (S&P 500) read changed: Price ahead, up to Neutral (conditions +0.2, price +0.4).",
-   "tier": "note"
-  },
-  {
-   "d": "12 Sep",
-   "href": "#calendar",
-   "key": "cal.fomc:2026-09-16",
-   "sec": "calendar",
-   "t": "2026-09-12T00:07+07:00",
-   "text": "Coming Wed 16 Sep, 14:00 ET: FOMC decision, projections and dot plot; options price a 0.9% S&P move.",
    "tier": "note"
   }
  ]
