@@ -1,7 +1,52 @@
 {
- "asOf": "2026-12-12T18:54+07:00",
- "asOfLabel": "12 Dec 2026, 18:54 BKK",
+ "asOf": "2026-12-13T16:43+07:00",
+ "asOfLabel": "13 Dec 2026, 16:43 BKK",
  "changes": [
+  {
+   "d": "13 Dec",
+   "href": "#ranking",
+   "key": "nearrank.gold",
+   "sec": "regime",
+   "t": "2026-12-13T16:43+07:00",
+   "text": "Near a flip: Gold conditions score +0.4 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "13 Dec",
+   "href": "#calendar",
+   "key": "cal.tankan:2026-12-13",
+   "sec": "calendar",
+   "t": "2026-12-13T16:43+07:00",
+   "text": "Coming Sun 13 Dec, 18:50 ET: BoJ Tankan (consensus large manufacturers 26; non-manufacturers 35).",
+   "tier": "fyi"
+  },
+  {
+   "d": "13 Dec",
+   "href": "#calendar",
+   "key": "cal.china_credit:2026-12-14",
+   "sec": "calendar",
+   "t": "2026-12-13T16:43+07:00",
+   "text": "Coming Mon 14 Dec, 04:03 ET: China credit data (new loans, financing, M2) (consensus new loans 220B; M2 y/y 7.1%).",
+   "tier": "fyi"
+  },
+  {
+   "d": "13 Dec",
+   "href": "#calendar",
+   "key": "cal.china_activity:2026-12-14",
+   "sec": "calendar",
+   "t": "2026-12-13T16:43+07:00",
+   "text": "Coming Mon 14 Dec, 21:00 ET: China activity data (consensus industrial production 4.9%; retail sales 0.8%; investment -8.3%).",
+   "tier": "fyi"
+  },
+  {
+   "d": "13 Dec",
+   "href": "#calendar",
+   "key": "cal.boj:2026-12-18",
+   "sec": "calendar",
+   "t": "2026-12-13T16:43+07:00",
+   "text": "Coming Fri 18 Dec, midday Tokyo: Bank of Japan decision (consensus policy rate <1.50%).",
+   "tier": "note"
+  },
   {
    "d": "12 Dec",
    "href": "#markets",
@@ -3546,60 +3591,6 @@
    "sec": "regime",
    "t": "2026-09-15T07:45+07:00",
    "text": "Dollar flag changed: weakening to mixed.",
-   "tier": "note"
-  },
-  {
-   "d": "14 Sep",
-   "href": "#rotation",
-   "key": "near.btc",
-   "sec": "rotation",
-   "t": "2026-09-14T07:19+07:00",
-   "text": "Near a flip: Bitcoin sits at 1.5 of 5; Macro would move it to Early.",
-   "tier": "fyi"
-  },
-  {
-   "d": "14 Sep",
-   "href": "#rotation",
-   "key": "near.cash",
-   "sec": "rotation",
-   "t": "2026-09-14T07:19+07:00",
-   "text": "Near a flip: Cash leaving the sidelines sits at 0.5 of 5; Breadth would move it to Watch.",
-   "tier": "fyi"
-  },
-  {
-   "d": "14 Sep",
-   "href": "#ranking",
-   "key": "nearrank.reits",
-   "sec": "regime",
-   "t": "2026-09-14T07:19+07:00",
-   "text": "Near a flip: Real estate (REITs) conditions score +0.3 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "14 Sep",
-   "href": "#calendar",
-   "key": "cal.china_credit:2026-09-14",
-   "sec": "calendar",
-   "t": "2026-09-14T07:19+07:00",
-   "text": "Coming Mon 14 Sep, 04:03 ET: China credit data (new loans, financing, M2) (consensus new loans 480B; M2 y/y 7.6%); options price a 0.5% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "14 Sep",
-   "href": "#calendar",
-   "key": "cal.china_activity:2026-09-14",
-   "sec": "calendar",
-   "t": "2026-09-14T07:19+07:00",
-   "text": "Coming Mon 14 Sep, 22:00 ET: China activity data (consensus industrial production 4.8%; retail sales 0.8%; investment -7.0%); options price a 0.6% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "14 Sep",
-   "href": "#calendar",
-   "key": "cal.boj:2026-09-18",
-   "sec": "calendar",
-   "t": "2026-09-14T07:19+07:00",
-   "text": "Coming Fri 18 Sep, midday Tokyo: Bank of Japan decision (consensus policy rate <1.25%); options price a 0.9% S&P move.",
    "tier": "note"
   }
  ]
