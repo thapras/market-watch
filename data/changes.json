@@ -1,7 +1,16 @@
 {
- "asOf": "2026-12-13T16:43+07:00",
- "asOfLabel": "13 Dec 2026, 16:43 BKK",
+ "asOf": "2026-12-14T17:05+07:00",
+ "asOfLabel": "14 Dec 2026, 17:05 BKK",
  "changes": [
+  {
+   "d": "14 Dec",
+   "href": "#calendar",
+   "key": "cal.retail:2026-12-16",
+   "sec": "calendar",
+   "t": "2026-12-14T17:05+07:00",
+   "text": "Coming Wed 16 Dec, 08:30 ET: US retail sales (consensus m/m 0.0%; ex autos -0.1%).",
+   "tier": "fyi"
+  },
   {
    "d": "13 Dec",
    "href": "#ranking",
@@ -3574,24 +3583,6 @@
    "t": "2026-09-16T07:38+07:00",
    "text": "Europe equities read changed: Aligned up to Conditions ahead, up (conditions +0.7, price +0.4).",
    "tier": "must"
-  },
-  {
-   "d": "15 Sep",
-   "href": "#ranking",
-   "key": "nearrank.gold_miners",
-   "sec": "regime",
-   "t": "2026-09-15T07:45+07:00",
-   "text": "Near a flip: Gold miners price score +0.4 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "15 Sep",
-   "href": "#regime",
-   "key": "flag.dollar",
-   "sec": "regime",
-   "t": "2026-09-15T07:45+07:00",
-   "text": "Dollar flag changed: weakening to mixed.",
-   "tier": "note"
   }
  ]
 }
