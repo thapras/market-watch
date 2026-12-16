@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-15T23:08+07:00",
- "asOfLabel": "15 Dec 2026, 23:08 BKK",
+ "asOf": "2026-12-16T16:55+07:00",
+ "asOfLabel": "16 Dec 2026, 16:55 BKK",
  "changes": [
+  {
+   "d": "16 Dec",
+   "href": "#rotation",
+   "key": "near.sil",
+   "sec": "rotation",
+   "t": "2026-12-16T16:55+07:00",
+   "text": "Near a flip: Silver miners sits at 0.5 of 5; Macro would move it to Watch.",
+   "tier": "fyi"
+  },
+  {
+   "d": "16 Dec",
+   "href": "#ranking",
+   "key": "nearrank.japan",
+   "sec": "regime",
+   "t": "2026-12-16T16:55+07:00",
+   "text": "Near a flip: Japan equities conditions score -0.3 is inside the 0.5 band; one more step down changes the read from Neutral.",
+   "tier": "fyi"
+  },
   {
    "d": "15 Dec",
    "href": "#ranking",
@@ -3547,33 +3565,6 @@
    "t": "2026-09-18T07:35+07:00",
    "text": "Cost of money flag changed: stable to tightening (composite -0.4).",
    "tier": "must"
-  },
-  {
-   "d": "17 Sep",
-   "href": "#ranking",
-   "key": "nearrank.us_small",
-   "sec": "regime",
-   "t": "2026-09-17T07:45+07:00",
-   "text": "Near a flip: US small caps price score +0.4 is inside the 0.5 band; one more step up changes the read from Conditions ahead, up.",
-   "tier": "fyi"
-  },
-  {
-   "d": "17 Sep",
-   "href": "#rotation",
-   "key": "theme.ura",
-   "sec": "rotation",
-   "t": "2026-09-17T07:45+07:00",
-   "text": "Uranium moved from Watch to Watch (exit) (0 of 5): no condition on.",
-   "tier": "note"
-  },
-  {
-   "d": "17 Sep",
-   "href": "#markets",
-   "key": "sector.xle",
-   "sec": "markets",
-   "t": "2026-09-17T07:45+07:00",
-   "text": "Energy moved from Weakening to Leading on the rotation map (relative strength 106.9, momentum 100.4).",
-   "tier": "note"
   }
  ]
 }
