@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-16T16:55+07:00",
- "asOfLabel": "16 Dec 2026, 16:55 BKK",
+ "asOf": "2026-12-17T09:39+07:00",
+ "asOfLabel": "17 Dec 2026, 09:39 BKK",
  "changes": [
+  {
+   "d": "17 Dec",
+   "href": "#ranking",
+   "key": "nearrank.gold_miners",
+   "sec": "regime",
+   "t": "2026-12-17T09:39+07:00",
+   "text": "Near a flip: Gold miners conditions score -0.3 is inside the 0.5 band; one more step down changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "17 Dec",
+   "href": "#sentiment",
+   "key": "div.semis",
+   "sec": "sentiment",
+   "t": "2026-12-17T09:39+07:00",
+   "text": "Divergence alert: Semiconductors crossed -1.5 for a second week (the crowd is long, smart money is leaving).",
+   "tier": "must"
+  },
   {
    "d": "16 Dec",
    "href": "#rotation",
@@ -3537,33 +3555,6 @@
    "sec": "regime",
    "t": "2026-09-19T07:28+07:00",
    "text": "Liquidity flag changed: expanding to flat (composite +0.2).",
-   "tier": "must"
-  },
-  {
-   "d": "18 Sep",
-   "href": "#rotation",
-   "key": "near.smh",
-   "sec": "rotation",
-   "t": "2026-09-18T07:35+07:00",
-   "text": "Near a flip: Semiconductors sits at 0.5 of 5; Macro would move it to Watch.",
-   "tier": "fyi"
-  },
-  {
-   "d": "18 Sep",
-   "href": "#calendar",
-   "key": "cal.quad:2026-09-18",
-   "sec": "calendar",
-   "t": "2026-09-18T07:35+07:00",
-   "text": "Coming Fri 18 Sep, 16:00 ET: Quad witching and index rebalances.",
-   "tier": "fyi"
-  },
-  {
-   "d": "18 Sep",
-   "href": "#regime",
-   "key": "flag.cost",
-   "sec": "regime",
-   "t": "2026-09-18T07:35+07:00",
-   "text": "Cost of money flag changed: stable to tightening (composite -0.4).",
    "tier": "must"
   }
  ]
