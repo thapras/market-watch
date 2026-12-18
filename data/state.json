@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T09:39+07:00",
+ "asOf": "2026-12-18T08:37+07:00",
  "date": "2026-12-16",
  "detector": {
   "btc": {
@@ -24,13 +24,14 @@
   "cash": {
    "count": 2,
    "entry": 1.5,
-   "lost": 2.0,
+   "lost": 1.0,
    "lostn": [
-    "Flows",
-    "Macro"
+    "Flows"
    ],
    "name": "Cash leaving the sidelines",
-   "off": [],
+   "off": [
+    "Macro"
+   ],
    "on": [
     "Breadth",
     "Seasonal"
@@ -325,7 +326,8 @@
    "2026-11-18": -8.900000000000006,
    "2026-11-25": -8.299999999999997,
    "2026-12-02": 8.0,
-   "2026-12-09": 5.700000000000003
+   "2026-12-09": 5.700000000000003,
+   "2026-12-16": -1.0
   },
   "btc_dom": {
    "2026-09-11": [
@@ -715,6 +717,10 @@
    "2026-12-17": [
     53.37,
     1683.6
+   ],
+   "2026-12-18": [
+    53.22,
+    1710.5
    ]
   },
   "fomc": {
@@ -5473,7 +5479,7 @@
     ],
     "copper": [
      0.8,
-     -1.2
+     -1.0
     ],
     "em_ex_china": [
      -0.1,
@@ -5489,7 +5495,7 @@
     ],
     "gold": [
      0.4,
-     -1.0
+     -1.6
     ],
     "gold_miners": [
      -0.3,
@@ -5504,7 +5510,7 @@
      1.2
     ],
     "semis": [
-     -0.4,
+     -0.3,
      -0.8
     ],
     "silver": [
@@ -5520,8 +5526,8 @@
      -0.8
     ],
     "us_large": [
-     -0.6,
-     0.4
+     -0.4,
+     0.6
     ],
     "us_small": [
      -0.4,
@@ -5860,7 +5866,7 @@
   "copper": {
    "cond": 0.8,
    "name": "Copper and industrial metals",
-   "price": -1.2,
+   "price": -1.0,
    "read": "Divergence"
   },
   "em_ex_china": {
@@ -5884,7 +5890,7 @@
   "gold": {
    "cond": 0.4,
    "name": "Gold",
-   "price": -1.0,
+   "price": -1.6,
    "read": "Price ahead, down"
   },
   "gold_miners": {
@@ -5906,7 +5912,7 @@
    "read": "Divergence"
   },
   "semis": {
-   "cond": -0.4,
+   "cond": -0.3,
    "name": "Semiconductors and mega-cap tech",
    "price": -0.8,
    "read": "Price ahead, down"
@@ -5930,10 +5936,10 @@
    "read": "Price ahead, down"
   },
   "us_large": {
-   "cond": -0.6,
+   "cond": -0.4,
    "name": "US large caps (S&P 500)",
-   "price": 0.4,
-   "read": "Conditions ahead, down"
+   "price": 0.6,
+   "read": "Price ahead, up"
   },
   "us_small": {
    "cond": -0.4,
@@ -5951,10 +5957,10 @@
  "regime": {
   "composites": {
    "cost": {
-    "value": -1.3
+    "value": -1.42
    },
    "growth": {
-    "value": 0.52
+    "value": 0.6
    },
    "infl": {
     "value": 0.44
@@ -5963,7 +5969,7 @@
     "value": -0.12
    },
    "risk": {
-    "value": -0.27
+    "value": -0.11
    }
   },
   "flags": {
@@ -5975,7 +5981,7 @@
    "dollar": "strengthening",
    "liquidity": "flat",
    "momentum": "rolling over",
-   "risk": "off"
+   "risk": "neutral"
   }
  },
  "sectors": {
@@ -6071,29 +6077,20 @@
   }
  },
  "v4": {
-  "date": "2026-12-16",
-  "surprises": [
-   {
-    "a": 0.0,
-    "date": "2026-12-16",
-    "f": 0.0,
-    "series": "retail_mm",
-    "z": 0.0
-   }
-  ],
+  "date": "2026-12-17",
+  "surprises": [],
   "tier1_soon": [
    "boj:2026-12-18"
   ],
   "tier2_soon": [
-   "retail:2026-12-16",
-   "eia:2026-12-16",
    "boe:2026-12-17",
    "ecb:2026-12-17",
-   "quad:2026-12-18"
+   "quad:2026-12-18",
+   "auction:20Y:2026-12-22"
   ]
  },
  "v5": {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "lean": {
    "raw": "split",
    "raw_count": 54,
