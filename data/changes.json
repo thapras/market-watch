@@ -1,7 +1,196 @@
 {
- "asOf": "2026-12-18T08:37+07:00",
- "asOfLabel": "18 Dec 2026, 08:37 BKK",
+ "asOf": "2026-12-22T10:25+07:00",
+ "asOfLabel": "22 Dec 2026, 10:25 BKK",
  "changes": [
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "nearrank.em_ex_china",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Near a flip: Emerging markets ex China conditions score -0.3 is inside the 0.5 band; one more step down changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "nearrank.silver",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Near a flip: Silver and silver miners conditions score +0.4 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "nearrank.us_large",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Near a flip: US large caps (S&P 500) conditions score -0.4 is inside the 0.5 band; one more step down changes the read from Price ahead, up.",
+   "tier": "fyi"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "nearrank.cash",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Near a flip: Cash (T-bills) conditions score +0.3 is inside the 0.5 band; one more step up changes the read from None.",
+   "tier": "fyi"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#calendar",
+   "key": "cal.pce:2026-12-23",
+   "sec": "calendar",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Coming Wed 23 Dec, 08:30 ET: PCE inflation, income and spending (consensus core m/m 0.2%; spending 0.3%).",
+   "tier": "fyi"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#calendar",
+   "key": "cal.eia:2026-12-23",
+   "sec": "calendar",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Coming Wed 23 Dec, 10:30 ET: EIA crude inventories.",
+   "tier": "fyi"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#rotation",
+   "key": "theme.smh",
+   "sec": "rotation",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Semiconductors moved from Watch (exit) to Watch (2 of 5): Seasonal, Macro.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#rotation",
+   "key": "theme.mags",
+   "sec": "rotation",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Mega-cap tech and AI moved from Watch (exit) to Watch (1 of 5): Macro.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#rotation",
+   "key": "theme.gdx",
+   "sec": "rotation",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Gold miners moved from Watch to Watch (exit) (0 of 5): no condition on.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#rotation",
+   "key": "theme.xbi",
+   "sec": "rotation",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Biotech moved from Watch to Early (3 of 5): Relative strength, Seasonal, Macro.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#markets",
+   "key": "sector.xle",
+   "sec": "markets",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Energy moved from Leading to Weakening on the rotation map (relative strength 107.7, momentum 100.0).",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#sentiment",
+   "key": "div.gold",
+   "sec": "sentiment",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Divergence alert cleared: Gold is back inside the 1.5 band.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#sentiment",
+   "key": "div.btc",
+   "sec": "sentiment",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Divergence alert cleared: Bitcoin is back inside the 1.5 band.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#sentiment",
+   "key": "cta.ndx",
+   "sec": "sentiment",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "CTA trend signal flipped to long in Nasdaq 100.",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "rank.japan",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Japan equities read changed: Neutral to Price ahead, down (conditions +0.0, price -0.8).",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "rank.europe",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Europe equities read changed: Neutral to Price ahead, down (conditions -0.3, price -1.0).",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "rank.ust10",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "US 10-year Treasuries read changed: Neutral to Price ahead, down (conditions +0.1, price -0.8).",
+   "tier": "note"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#regime",
+   "key": "flag.credit",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Credit stress flag changed: stress to rising.",
+   "tier": "must"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "rank.us_small",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "US small caps read changed: Neutral to Aligned down (conditions -0.6, price -0.6).",
+   "tier": "must"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "rank.semis",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Semiconductors and mega-cap tech read changed: Price ahead, down to Aligned down (conditions -0.6, price -0.8).",
+   "tier": "must"
+  },
+  {
+   "d": "22 Dec",
+   "href": "#ranking",
+   "key": "rank.energy",
+   "sec": "regime",
+   "t": "2026-12-22T10:25+07:00",
+   "text": "Energy read changed: Conditions ahead, up to Aligned up (conditions +1.1, price +0.8).",
+   "tier": "must"
+  },
   {
    "d": "18 Dec",
    "href": "#rotation",
@@ -3484,78 +3673,6 @@
    "t": "2026-09-24T07:41+07:00",
    "text": "Semiconductors moved from Watch (exit) to Watch (1 of 5): Relative strength.",
    "tier": "note"
-  },
-  {
-   "d": "23 Sep",
-   "href": "#ranking",
-   "key": "nearrank.europe",
-   "sec": "regime",
-   "t": "2026-09-23T07:48+07:00",
-   "text": "Near a flip: Europe equities price score +0.4 is inside the 0.5 band; one more step up changes the read from Conditions ahead, up.",
-   "tier": "fyi"
-  },
-  {
-   "d": "23 Sep",
-   "href": "#ranking",
-   "key": "nearrank.us_large",
-   "sec": "regime",
-   "t": "2026-09-23T07:48+07:00",
-   "text": "Near a flip: US large caps (S&P 500) price score +0.4 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "23 Sep",
-   "href": "#ranking",
-   "key": "rank.gold",
-   "sec": "regime",
-   "t": "2026-09-23T07:48+07:00",
-   "text": "Gold read changed: Neutral to Price ahead, down (conditions +0.1, price -0.8).",
-   "tier": "note"
-  },
-  {
-   "d": "21 Sep",
-   "href": "#rotation",
-   "key": "near.btc",
-   "sec": "rotation",
-   "t": "2026-09-21T07:23+07:00",
-   "text": "Near a flip: Bitcoin sits at 1.5 of 5; Macro would move it to Early.",
-   "tier": "fyi"
-  },
-  {
-   "d": "21 Sep",
-   "href": "#rotation",
-   "key": "near.cash",
-   "sec": "rotation",
-   "t": "2026-09-21T07:23+07:00",
-   "text": "Near a flip: Cash leaving the sidelines sits at 0.5 of 5; Flows would move it to Watch.",
-   "tier": "fyi"
-  },
-  {
-   "d": "21 Sep",
-   "href": "#ranking",
-   "key": "nearrank.reits",
-   "sec": "regime",
-   "t": "2026-09-21T07:23+07:00",
-   "text": "Near a flip: Real estate (REITs) conditions score +0.3 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "21 Sep",
-   "href": "#calendar",
-   "key": "cal.eia:2026-09-23",
-   "sec": "calendar",
-   "t": "2026-09-21T07:23+07:00",
-   "text": "Coming Wed 23 Sep, 10:30 ET: EIA crude inventories; options price a 0.7% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "20 Sep",
-   "href": "#ranking",
-   "key": "nearrank.silver",
-   "sec": "regime",
-   "t": "2026-09-20T07:14+07:00",
-   "text": "Near a flip: Silver and silver miners conditions score +0.4 is inside the 0.5 band; one more step up changes the read from Neutral.",
-   "tier": "fyi"
   }
  ]
 }
