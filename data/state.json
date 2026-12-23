@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T10:25+07:00",
+ "asOf": "2026-12-23T09:42+07:00",
  "date": "2026-12-21",
  "detector": {
   "btc": {
@@ -723,6 +723,10 @@
    "2026-12-22": [
     53.24,
     1718.7
+   ],
+   "2026-12-23": [
+    53.85,
+    1760.8
    ]
   },
   "fomc": {
@@ -5527,7 +5531,7 @@
      1.8
     ],
     "semis": [
-     -0.6,
+     -0.4,
      -0.8
     ],
     "silver": [
@@ -5933,10 +5937,10 @@
    "read": "Divergence"
   },
   "semis": {
-   "cond": -0.6,
+   "cond": -0.4,
    "name": "Semiconductors and mega-cap tech",
    "price": -0.8,
-   "read": "Aligned down"
+   "read": "Price ahead, down"
   },
   "silver": {
    "cond": 0.4,
@@ -5978,7 +5982,7 @@
  "regime": {
   "composites": {
    "cost": {
-    "value": -1.4
+    "value": -1.32
    },
    "growth": {
     "value": 0.6
@@ -5990,7 +5994,7 @@
     "value": -0.12
    },
    "risk": {
-    "value": 0.31
+    "value": 0.33
    }
   },
   "flags": {
@@ -6098,17 +6102,16 @@
   }
  },
  "v4": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "surprises": [],
   "tier1_soon": [],
   "tier2_soon": [
-   "auction:20Y:2026-12-22",
    "pce:2026-12-23",
    "eia:2026-12-23"
   ]
  },
  "v5": {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "lean": {
    "raw": "split",
    "raw_count": 55,
