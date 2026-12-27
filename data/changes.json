@@ -1,7 +1,16 @@
 {
- "asOf": "2026-12-26T09:29+07:00",
- "asOfLabel": "26 Dec 2026, 09:29 BKK",
+ "asOf": "2026-12-27T08:45+07:00",
+ "asOfLabel": "27 Dec 2026, 08:45 BKK",
  "changes": [
+  {
+   "d": "27 Dec",
+   "href": "#calendar",
+   "key": "cal.qend:2026-12-31",
+   "sec": "calendar",
+   "t": "2026-12-27T08:45+07:00",
+   "text": "Coming Thu 31 Dec: Quarter end: pension rebalancing.",
+   "tier": "note"
+  },
   {
    "d": "26 Dec",
    "href": "bitcoin.html#tally",
@@ -3537,69 +3546,6 @@
    "sec": "sentiment",
    "t": "2026-09-29T09:09+07:00",
    "text": "CTA trend signal flipped to short in Gold.",
-   "tier": "note"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#rotation",
-   "key": "near.cash",
-   "sec": "rotation",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Near a flip: Cash leaving the sidelines sits at 0.5 of 5; Flows would move it to Watch.",
-   "tier": "fyi"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#ranking",
-   "key": "nearrank.reits",
-   "sec": "regime",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Near a flip: Real estate (REITs) price score -0.4 is inside the 0.5 band; one more step down changes the read from Neutral.",
-   "tier": "fyi"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#calendar",
-   "key": "cal.jolts:2026-09-29",
-   "sec": "calendar",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Coming Tue 29 Sep, 10:00 ET: JOLTS job openings (consensus openings 7.23M); options price a 0.7% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#calendar",
-   "key": "cal.china_pmi:2026-09-29",
-   "sec": "calendar",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Coming Tue 29 Sep, 21:30 ET: China official PMIs (consensus manufacturing 50.1; non-manufacturing 49.3); options price a 0.7% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#calendar",
-   "key": "cal.china_pmi_private:2026-09-29",
-   "sec": "calendar",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Coming Tue 29 Sep, 21:45 ET: China RatingDog manufacturing PMI (formerly Caixin) (consensus manufacturing 51.7); options price a 0.7% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#calendar",
-   "key": "cal.pce:2026-09-30",
-   "sec": "calendar",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Coming Wed 30 Sep, 08:30 ET: PCE inflation, income and spending (consensus core m/m 0.3%; spending 1.0%); options price a 0.7% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "28 Sep",
-   "href": "#calendar",
-   "key": "cal.payrolls:2026-10-02",
-   "sec": "calendar",
-   "t": "2026-09-28T08:00+07:00",
-   "text": "Coming Fri 2 Oct, 08:30 ET: Nonfarm payrolls (consensus payrolls 98k; unemployment 4.1%; wages m/m 0.3%); options price a 0.9% S&P move.",
    "tier": "note"
   }
  ]
