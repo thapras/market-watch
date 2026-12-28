@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-27T08:45+07:00",
- "asOfLabel": "27 Dec 2026, 08:45 BKK",
+ "asOf": "2026-12-28T09:16+07:00",
+ "asOfLabel": "28 Dec 2026, 09:16 BKK",
  "changes": [
+  {
+   "d": "28 Dec",
+   "href": "#calendar",
+   "key": "cal.eia:2026-12-30",
+   "sec": "calendar",
+   "t": "2026-12-28T09:16+07:00",
+   "text": "Coming Wed 30 Dec, 10:30 ET: EIA crude inventories.",
+   "tier": "fyi"
+  },
+  {
+   "d": "28 Dec",
+   "href": "#calendar",
+   "key": "cal.china_pmi:2026-12-30",
+   "sec": "calendar",
+   "t": "2026-12-28T09:16+07:00",
+   "text": "Coming Wed 30 Dec, 20:30 ET: China official PMIs (consensus manufacturing 49.3; non-manufacturing 49.7).",
+   "tier": "fyi"
+  },
   {
    "d": "27 Dec",
    "href": "#calendar",
@@ -3538,15 +3556,6 @@
    "t": "2026-09-30T08:23+07:00",
    "text": "Semiconductors and mega-cap tech read changed: Aligned up to Price ahead, up (conditions +0.4, price +1.4).",
    "tier": "must"
-  },
-  {
-   "d": "29 Sep",
-   "href": "#sentiment",
-   "key": "cta.gold",
-   "sec": "sentiment",
-   "t": "2026-09-29T09:09+07:00",
-   "text": "CTA trend signal flipped to short in Gold.",
-   "tier": "note"
   }
  ]
 }
