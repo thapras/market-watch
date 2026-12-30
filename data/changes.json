@@ -1,7 +1,79 @@
 {
- "asOf": "2026-12-29T11:19+07:00",
- "asOfLabel": "29 Dec 2026, 11:19 BKK",
+ "asOf": "2026-12-30T09:53+07:00",
+ "asOfLabel": "30 Dec 2026, 09:53 BKK",
  "changes": [
+  {
+   "d": "30 Dec",
+   "href": "#rotation",
+   "key": "near.smh",
+   "sec": "rotation",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Near a flip: Semiconductors sits at 0.5 of 5; Macro would move it to Watch.",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Dec",
+   "href": "#ranking",
+   "key": "nearrank.ust10",
+   "sec": "regime",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Near a flip: US 10-year Treasuries conditions score +0.3 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Dec",
+   "href": "bitcoin.html#tally",
+   "key": "btc.vote.position",
+   "sec": "bitcoin",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Smart money minus crowd (section 6) flipped from bear to neutral.",
+   "tier": "fyi"
+  },
+  {
+   "d": "30 Dec",
+   "href": "#rotation",
+   "key": "theme.smh",
+   "sec": "rotation",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Semiconductors moved from Watch to Watch (exit) (1 of 5): Seasonal.",
+   "tier": "note"
+  },
+  {
+   "d": "30 Dec",
+   "href": "#rotation",
+   "key": "theme.mags",
+   "sec": "rotation",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Mega-cap tech and AI moved from Watch to Watch (exit) (0 of 5): no condition on.",
+   "tier": "note"
+  },
+  {
+   "d": "30 Dec",
+   "href": "#rotation",
+   "key": "theme.xhb",
+   "sec": "rotation",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Homebuilders moved from Watch to Watch (exit) (0 of 5): no condition on.",
+   "tier": "note"
+  },
+  {
+   "d": "30 Dec",
+   "href": "#rotation",
+   "key": "theme.xbi",
+   "sec": "rotation",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "Biotech moved from Early to Watch (2 of 5): Relative strength, Seasonal.",
+   "tier": "note"
+  },
+  {
+   "d": "30 Dec",
+   "href": "#ranking",
+   "key": "rank.us_large",
+   "sec": "regime",
+   "t": "2026-12-30T09:53+07:00",
+   "text": "US large caps (S&P 500) read changed: Price ahead, up to Neutral (conditions -0.4, price +0.4).",
+   "tier": "note"
+  },
   {
    "d": "29 Dec",
    "href": "#ranking",
@@ -3547,24 +3619,6 @@
    "t": "2026-10-02T08:45+07:00",
    "text": "Credit stress flag changed: none to rising.",
    "tier": "must"
-  },
-  {
-   "d": "1 Oct",
-   "href": "#calendar",
-   "key": "cal.eia:2026-09-30",
-   "sec": "calendar",
-   "t": "2026-10-01T08:24+07:00",
-   "text": "Coming Wed 30 Sep, 10:30 ET: EIA crude inventories (consensus change, mb -0.7M).",
-   "tier": "fyi"
-  },
-  {
-   "d": "1 Oct",
-   "href": "#calendar",
-   "key": "cal.tankan:2026-09-30",
-   "sec": "calendar",
-   "t": "2026-10-01T08:24+07:00",
-   "text": "Coming Wed 30 Sep, 19:50 ET: BoJ Tankan (consensus large manufacturers 25; non-manufacturers 36); options price a 0.9% S&P move.",
-   "tier": "fyi"
   }
  ]
 }
