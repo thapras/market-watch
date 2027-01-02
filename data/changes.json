@@ -1,7 +1,16 @@
 {
- "asOf": "2027-01-01T09:59+07:00",
- "asOfLabel": "1 Jan 2027, 09:59 BKK",
+ "asOf": "2027-01-02T09:48+07:00",
+ "asOfLabel": "2 Jan 2027, 09:48 BKK",
  "changes": [
+  {
+   "d": "2 Jan",
+   "href": "#calendar",
+   "key": "cal.ism_svc:2027-01-06",
+   "sec": "calendar",
+   "t": "2027-01-02T09:48+07:00",
+   "text": "Coming Wed 6 Jan, 10:00 ET: ISM services.",
+   "tier": "fyi"
+  },
   {
    "d": "1 Jan",
    "href": "#rotation",
@@ -3573,24 +3582,6 @@
    "sec": "calendar",
    "t": "2026-10-05T08:06+07:00",
    "text": "Coming Wed 7 Oct, 10:30 ET: EIA crude inventories; options price a 0.8% S&P move.",
-   "tier": "fyi"
-  },
-  {
-   "d": "4 Oct",
-   "href": "#ranking",
-   "key": "nearrank.silver",
-   "sec": "regime",
-   "t": "2026-10-04T08:47+07:00",
-   "text": "Near a flip: Silver and silver miners conditions score +0.4 is inside the 0.5 band; one more step up changes the read from Price ahead, down.",
-   "tier": "fyi"
-  },
-  {
-   "d": "4 Oct",
-   "href": "#calendar",
-   "key": "cal.auction:30Y:2026-10-08",
-   "sec": "calendar",
-   "t": "2026-10-04T08:47+07:00",
-   "text": "Coming Thu 8 Oct, 13:00 ET: 30-year Treasury auction (reopening); options price a 0.7% S&P move.",
    "tier": "fyi"
   }
  ]
